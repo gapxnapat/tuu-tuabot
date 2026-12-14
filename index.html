@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e4a55">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ตู้ตัวบท">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+
+<title>ตู้ตัวบท · กฎหมายวิธีพิจารณาและศาล</title>
+<meta name="claude:search" content="เว็บรวมตัวบทกฎหมายและแผนผังคดี: แผนผังกระบวนพิจารณาคดีล้มละลายและคดีฟื้นฟูกิจการแบบกดดูมาตรา และตัวบทพระราชบัญญัติล้มละลาย ประมวลกฎหมายวิธีพิจารณาความแพ่ง และประมวลกฎหมายวิธีพิจารณาความอาญาฉบับปรับปรุงล่าสุด ค้นด้วยเลขมาตราหรือคำ กดเลขมาตราที่อ้างถึงเพื่อไปยังมาตรานั้น บันทึกมาตรา และโหมดทบทวนทายเลขมาตรา หน้าตาแบบตำรากฎหมายสีเขียวหัวเป็ด">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ห้องสมุดกฎหมายที่จัดหน้าอย่างประณีต สุภาพ ชัด อ่านนานได้
+   IDEA: ตู้ตัวบท — ลิ้นชักสามชั้น (ล้มละลาย วิแพ่ง วิอาญา) กับโต๊ะร่างแผนผังคดี ทุกเลขมาตราเป็นทางเชื่อมไปอีกลิ้นชัก
+   PICTURE: แถบหัวเขียวหัวเป็ดพร้อมช่องค้นใหญ่ และการ์ดลิ้นชักสามใบที่มีสันเป็นสีประจำกฎหมาย; ผังงานบนกระดาษจุด
+   COLOUR and TYPE: เขียวหัวเป็ด (ตราศาล) หลัก · ขาว/เทาอ่อนรอง · ส้มชาดเน้น · สีประจำฉบับ: ล้มละลาย=เขียวหัวเป็ด วิแพ่ง=คราม วิอาญา=แดงเลือดนก · IBM Plex Sans Thai + Sarabun
+   LAYOUT: แถบนำทางติดบน → มุมมองหน้าแรก/แผนผัง/ตัวบท/ทบทวน สลับด้วย hash → ท้ายหน้าแหล่งที่มา */
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f5f2,#0e1214);--paper:light-dark(#ffffff,#161c1f);--sunk:light-dark(#eef0ec,#12171a);
+--ink:light-dark(#14191c,#e8ecea);--mute:light-dark(#5a6468,#9aa6a9);--rule:light-dark(#dde1dc,#273034);--dot:light-dark(#d6dbd5,#253034);
+--line:light-dark(#2b3336,#b7c2c4);--teal:#0e4a55;--teal2:light-dark(#0e4a55,#5fb8c4);--tealbg:light-dark(#0e4a55,#0a2f37);--acc:light-dark(#d9480f,#ff8a57);
+--ba:light-dark(#0e6a74,#5fc2cc);--cpc:light-dark(#3346a3,#97a6ff);--crpc:light-dark(#a1263a,#ff8d9e);--cou:light-dark(#8a5a00,#f0c060);--dist:light-dark(#2e6b34,#8fd694);--juv:light-dark(#7a3c9e,#d6a8f5);
+--brown:light-dark(#f3ebe1,#30271f);--brownb:light-dark(#8a6748,#c79c76);--purple:light-dark(#ebeaf8,#26253f);--purpleb:light-dark(#5550b0,#a6a1f2);
+--green:light-dark(#e4f3e7,#1c3123);--greenb:light-dark(#2e8446,#79d08f);--pink:light-dark(#fbe7f1,#3d1f33);--pinkb:light-dark(#b8357a,#f095c6);
+--orange:light-dark(#fdeadd,#40271a);--orangeb:light-dark(#c95d1f,#ffa36d);--blue:light-dark(#e1f1f9,#142f3b);--blueb:light-dark(#1e7fae,#72c6ee);
+--gray:light-dark(#f0f2f3,#252b30);--grayb:light-dark(#6b747b,#aab3ba);--red:light-dark(#fbe3e0,#42201d);--redb:light-dark(#bf3a2c,#ff917f);
+--lime:light-dark(#f0f6d3,#2f3519);--limeb:light-dark(#7a9413,#c9e05e);
+--r:16px;--sh:0 1px 2px rgba(10,30,35,.06),0 8px 28px rgba(10,30,35,.08);--fs:17.5px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Thai",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.15;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1360px;margin:0 auto;padding-inline:max(3vw,16px)}
+.view[hidden]{display:none!important}
+.lb{display:inline-flex;align-items:center;gap:4px;font:600 12px/1 "IBM Plex Sans Thai",sans-serif;padding:4px 8px;border-radius:999px;color:#fff;background:var(--lc);white-space:nowrap}
+.lb[data-l=ba]{--lc:var(--ba)}.lb[data-l=cpc]{--lc:var(--cpc)}.lb[data-l=crpc]{--lc:var(--crpc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--paper) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;gap:10px 18px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;text-decoration:none;margin-right:auto}
+.brand small{display:block;font-weight:500;font-size:12.5px;color:var(--mute);line-height:1.2}
+.tabs{display:flex;gap:2px;padding:4px;background:var(--sunk);border:1px solid var(--rule);border-radius:999px;overflow-x:auto;scrollbar-width:none}
+.tabs a{flex:none;white-space:nowrap;min-height:40px;display:inline-flex;align-items:center;gap:6px;padding:0 16px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;color:var(--mute)}
+.tabs a[aria-current=page]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.tabs .cnt{font-size:12px;background:var(--acc);color:#fff;border-radius:999px;padding:1px 7px;line-height:1.4}
+.tabs .cnt:empty{display:none}
+@media(max-width:760px){.brand small{display:none}.tabs{order:3;width:100%}.tabs a{padding:0 12px;font-size:14px;flex:1 0 auto;justify-content:center}}
+</style>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="หน้าแรก">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#0e4a55"/><rect x="8" y="9" width="5" height="19" rx="1.5" fill="#5fc2cc"/><rect x="15" y="9" width="5" height="19" rx="1.5" fill="#97a6ff"/><rect x="22" y="11" width="5" height="17" rx="1.5" fill="#ff8d9e" transform="rotate(-10 24.5 19.5)"/><path d="M6 29h24" stroke="#ffb38a" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>ตู้ตัวบท<small>ล้มละลาย · วิแพ่ง · วิอาญา · ศาล</small></span>
+    </a>
+    <div class="tabs" role="navigation" aria-label="เมนูหลัก">
+      <a href="#home" data-v="home">หน้าแรก</a>
+      <a href="#chart" data-v="chart">แผนผังคดี</a>
+      <a href="#law-ba" data-v="law">ค้นตัวบท</a>
+      <a href="#quiz" data-v="quiz">ทบทวน</a>
+      <a href="#saved" data-v="saved">★ บันทึก <span class="cnt" id="savedcnt"></span></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ หน้าแรก ============ -->
+<style>
+.hero{background:var(--tealbg);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(900px 320px at 88% -30%,rgba(255,179,138,.24),transparent 70%),radial-gradient(700px 300px at 0% 120%,rgba(95,184,196,.28),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:#ffcfb4;margin-bottom:12px}
+.kicker::before{content:"";width:22px;height:2px;background:#ffb38a}
+.hhome .wrap{padding-block:clamp(36px,5vw,64px) clamp(84px,8vw,112px)}
+.hhome h1{font-size:clamp(32px,4.8vw,58px);font-weight:700;letter-spacing:-.01em;max-width:18ch}
+.hhome p{margin:14px 0 0;font-size:17.5px;color:rgba(255,255,255,.82);max-width:62ch}
+.gsearch{position:relative;margin-top:26px;max-width:860px}
+.gsearch svg{position:absolute;left:20px;top:50%;transform:translateY(-50%);color:#5a6468}
+.gsearch input{width:100%;min-height:66px;font:500 20px "IBM Plex Sans Thai",sans-serif;padding:10px 20px 10px 56px;border:0;border-radius:18px;background:#fff;color:#14191c;box-shadow:0 12px 36px rgba(0,0,0,.28)}
+.gsearch input:focus{outline:3px solid #ffb38a;outline-offset:2px}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.hchips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.hchips span{font-size:13.5px;color:rgba(255,255,255,.7)}
+.hchips button{min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;cursor:pointer;font-size:14px}
+.hchips button:hover{background:rgba(255,255,255,.18)}
+.cards{margin-top:clamp(-76px,-6vw,-60px);position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.drawer{position:relative;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--sh);padding:20px 20px 18px 26px;text-decoration:none;display:flex;flex-direction:column;gap:6px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.drawer::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--lc)}
+.drawer:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(10,30,35,.14)}
+.drawer .ab{font:700 30px/1 "IBM Plex Sans Thai",sans-serif;color:var(--lc)}
+.drawer h3{font-size:17px}
+.drawer .m{font-size:13.5px;color:var(--mute)}
+.drawer .row{display:flex;justify-content:space-between;align-items:end;margin-top:auto;padding-top:10px;font-size:14px}
+.drawer .row b{font-size:24px}
+.drawer .go{color:var(--lc);font-weight:600}
+.drawer[data-l=ba]{--lc:var(--ba)}.drawer[data-l=cpc]{--lc:var(--cpc)}.drawer[data-l=crpc]{--lc:var(--crpc)}
+.duo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.tile{display:flex;gap:16px;align-items:center;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:16px 18px;text-decoration:none;transition:border-color .15s}
+.tile:hover{border-color:var(--ink)}
+.tile svg{flex:none}
+.tile h3{font-size:16.5px}
+.tile p{margin:3px 0 0;font-size:13.5px;color:var(--mute)}
+.shelf{margin-top:34px}
+.shelf h2{font-size:20px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.shelf h2 a{font-size:14px;font-weight:600;color:var(--teal2)}
+.chiprow{display:flex;flex-wrap:wrap;gap:8px}
+.rchip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 12px 4px 6px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;cursor:pointer;font-size:14.5px}
+.rchip:hover{border-color:var(--ink)}
+.muted{color:var(--mute);font-size:14.5px}
+.how{margin-top:34px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.how div{padding:16px;border-top:3px solid var(--teal2);background:var(--paper);border-radius:0 0 12px 12px}
+.how b{display:block;margin-bottom:4px}
+.how span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.cards,.duo{grid-template-columns:1fr}.how{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.how{grid-template-columns:1fr}}
+</style>
+<section class="view" data-view="home" hidden>
+  <header class="hero hhome">
+    <div class="wrap">
+      <div class="kicker">ฉบับปรับปรุงล่าสุดจากสำนักงานคณะกรรมการกฤษฎีกา</div>
+      <h1>ตัวบทกฎหมายและแผนผังคดี ในตู้เดียว</h1>
+      <p>ค้นตัวบท 6 ฉบับพร้อมกัน ทั้ง พ.ร.บ.ล้มละลาย ป.วิ.พ. ป.วิ.อ. พระธรรมนูญศาลยุติธรรม วิ.แขวง และวิ.เด็ก กดเลขมาตราที่อ้างถึงในตัวบทเพื่อกระโดดไปมาตรานั้น และเปิดแผนผังคดีล้มละลายและฟื้นฟูกิจการที่ทุกขั้นตอนลิงก์กับตัวบท</p>
+      <form class="gsearch" id="gform" role="search">
+        <svg width="22" height="22" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="gq" type="search" placeholder="ค้นทุกฉบับ: เลขมาตรา หรือคำ เช่น ฟ้องแย้ง" autocomplete="off" aria-label="ค้นทุกฉบับ">
+      </form>
+      <div class="hchips" id="hchips"><span>ลองค้น:</span></div>
+    </div>
+  </header>
+  <div class="wrap" style="padding-bottom:56px">
+    <div class="cards" id="lawcards"></div>
+    <div class="duo">
+      <a class="tile" href="#chart"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="14" fill="var(--sunk)"/><rect x="8" y="10" width="16" height="9" rx="3" fill="none" stroke="var(--brownb)" stroke-width="2"/><rect x="32" y="10" width="16" height="9" rx="3" fill="none" stroke="var(--pinkb)" stroke-width="2"/><rect x="20" y="36" width="16" height="9" rx="3" fill="none" stroke="var(--purpleb)" stroke-width="2"/><path d="M24 14.5h8M16 19v8h12v9M40 19v8H28" fill="none" stroke="var(--line)" stroke-width="1.6"/></svg><div><h3>แผนผังคดีล้มละลาย</h3><p>37 ขั้นตอน ตั้งแต่ฟ้องจนหลุดพ้นจากล้มละลาย</p></div></a>
+      <a class="tile" href="#chart-rehab"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="14" fill="var(--sunk)"/><circle cx="28" cy="28" r="15" fill="none" stroke="var(--greenb)" stroke-width="2"/><path d="M28 13a15 15 0 0 1 15 15" fill="none" stroke="var(--orangeb)" stroke-width="4" stroke-linecap="round"/><path d="M22 28l4 4 8-9" fill="none" stroke="var(--line)" stroke-width="2.2" stroke-linecap="round"/></svg><div><h3>แผนผังคดีฟื้นฟูกิจการ</h3><p>ตั้งแต่ยื่นคำร้องขอ Automatic Stay จนจบแผน</p></div></a>
+      <a class="tile" href="#quiz"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="14" fill="var(--sunk)"/><rect x="12" y="14" width="26" height="32" rx="4" fill="none" stroke="var(--line)" stroke-width="2" transform="rotate(-8 25 30)"/><rect x="18" y="10" width="26" height="32" rx="4" fill="var(--paper)" stroke="var(--acc)" stroke-width="2"/><text x="31" y="32" text-anchor="middle" font-size="16" font-weight="700" fill="var(--acc)">?</text></svg><div><h3>โหมดทบทวน</h3><p>ทายเลขมาตราจากตัวบท และบัตรคำพลิกดู</p></div></a>
+    </div>
+    <div class="shelf"><h2>เปิดล่าสุด</h2><div class="chiprow" id="recent"></div></div>
+    <div class="how">
+      <div><b>กดเลขมาตราในตัวบท</b><span>คำว่า "มาตรา …" ที่ขีดเส้นใต้ กดแล้วไปมาตรานั้นทันที ชี้เมาส์เพื่อดูตัวบทก่อน</span></div>
+      <div><b>ดูว่าใครอ้างถึง</b><span>ใต้แต่ละมาตรามีรายการ "มาตราที่อ้างถึงมาตรานี้" ช่วยไล่ความสัมพันธ์ของบทบัญญัติ</span></div>
+      <div><b>ผังงานเชื่อมตัวบท</b><span>มาตราใน พ.ร.บ.ล้มละลายที่อยู่ในแผนผัง มีปุ่มพาไปดูขั้นตอนนั้นบนผัง</span></div>
+      <div><b>คีย์ลัด</b><span>กด / เพื่อค้น · ← → ไปมาตราก่อน/ถัดไป · Esc ปิดแผง · ★ บันทึกมาตราไว้ดูทีหลัง</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ แผนผัง ============ -->
+<style>
+.hchart .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;padding-block:clamp(24px,3vw,38px) clamp(70px,7vw,92px)}
+.hchart h1{font-size:clamp(28px,3.8vw,44px)}
+.hchart p{margin:10px 0 0;color:rgba(255,255,255,.8);max-width:60ch}
+.seg{display:inline-flex;padding:4px;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.18);border-radius:999px}
+.seg button{min-height:44px;padding:0 20px;border:0;background:transparent;border-radius:999px;cursor:pointer;font-weight:600;font-size:15px;color:rgba(255,255,255,.8)}
+.seg button[aria-selected=true]{background:#fff;color:#0e4a55}
+.stagewrap{margin-top:clamp(-72px,-5vw,-52px);position:relative;z-index:2;padding-bottom:48px}
+.card{background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);box-shadow:var(--sh)}
+.board{position:relative;overflow:auto;height:min(80vh,920px);border-radius:var(--r);background-color:var(--paper);background-image:radial-gradient(var(--dot) 1.2px,transparent 1.3px);background-size:22px 22px;overscroll-behavior:contain}
+.hint{position:sticky;top:12px;left:12px;z-index:3;display:inline-flex;align-items:center;gap:8px;margin:12px;padding:6px 12px 6px 8px;background:var(--paper);border:1px solid var(--rule);border-radius:999px;font-size:13.5px;color:var(--mute);box-shadow:0 2px 8px rgba(0,0,0,.06);max-width:calc(100% - 24px)}
+.hint i{width:20px;height:20px;border-radius:50%;background:var(--acc);display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700;font-size:12px;flex:none}
+.hint .tp{display:none}@media(hover:none){.hint .hv{display:none}.hint .tp{display:inline}}
+#svg{display:block;margin:-6px auto 18px}
+.ztools{position:absolute;right:14px;top:12px;z-index:4;display:flex;align-items:center;gap:2px;padding:4px;background:var(--paper);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--sh)}
+.ztools button{min-width:44px;height:40px;border:0;background:transparent;border-radius:10px;cursor:pointer;font-size:18px;font-weight:600;padding:0 10px}
+.ztools button:hover{background:var(--sunk)}
+.ztools .fitb{font-size:14px}
+.ztools span{font-size:13px;color:var(--mute);min-width:46px;text-align:center}
+@media(max-width:700px){.card .ztools{top:auto;bottom:12px}.board{height:64vh}}
+.edge{fill:none;stroke:var(--line);stroke-width:2.4}
+.elab{font:700 19px "IBM Plex Sans Thai",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--paper);stroke-width:6px;stroke-linejoin:round}
+.slab{font:700 19px "IBM Plex Sans Thai",sans-serif;fill:var(--teal2)}
+.ttl{font:700 36px "IBM Plex Sans Thai",sans-serif;fill:var(--ink)}
+.ttl2{font:600 18px "IBM Plex Sans Thai",sans-serif;fill:var(--mute)}
+.node{cursor:pointer;overflow:visible}
+.node .box{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:12px;border:2px solid var(--b);background:var(--f);padding:2px 8px;font-weight:700;font-size:22px;line-height:1.3;color:var(--ink);box-shadow:0 2px 0 color-mix(in srgb,var(--b) 30%,transparent);transition:box-shadow .15s,background .15s}
+.node .box.l{align-items:flex-start;text-align:left;font-size:21px;line-height:1.45;padding-left:14px}
+.rh .node .box{font-size:18.5px;white-space:nowrap;padding:0 6px;line-height:1.25;border-radius:10px}
+.node:hover .box,.node.on .box{box-shadow:0 0 0 5px color-mix(in srgb,var(--b) 30%,transparent);background:color-mix(in srgb,var(--f) 70%,var(--paper))}
+.node.on .box{border-width:3px}
+.node.pulse .box{animation:pulse 1.2s ease-in-out 3}
+@keyframes pulse{50%{box-shadow:0 0 0 14px color-mix(in srgb,var(--acc) 35%,transparent)}}
+.badge rect{fill:var(--paper);stroke:var(--b);stroke-width:1.3}
+.badge text{font:600 12.5px "IBM Plex Sans Thai",sans-serif;fill:var(--b)}
+</style>
+<section class="view" data-view="chart" hidden>
+  <header class="hero hchart">
+    <div class="wrap">
+      <div>
+        <div class="kicker">แผนผังกระบวนพิจารณา · อ้างอิงงานประชาสัมพันธ์ ศาลล้มละลายกลาง</div>
+        <h1 id="ht">คดีล้มละลาย</h1>
+        <p id="hd"></p>
+      </div>
+      <div class="seg" role="tablist" aria-label="เลือกแผนผัง">
+        <button role="tab" data-v="bankruptcy" aria-selected="true">คดีล้มละลาย</button>
+        <button role="tab" data-v="rehab" aria-selected="false">คดีฟื้นฟูกิจการ</button>
+      </div>
+    </div>
+  </header>
+  <div class="wrap stagewrap">
+    <section class="card" style="position:relative">
+      <div class="board" id="board" aria-label="แผนผัง">
+        <div class="hint"><i>i</i><span class="hv">ชี้เมาส์ที่กล่องเพื่อดูตัวบท · คลิกเพื่อเปิดแฟ้มตัวบท</span><span class="tp">แตะกล่องเพื่ออ่านตัวบท · ลากเพื่อเลื่อนผัง</span></div>
+        <svg id="svg" role="img" aria-label="แผนผังกระบวนพิจารณา"></svg>
+      </div>
+      <div class="ztools"><button id="zo" aria-label="ย่อ">−</button><span id="zl"></span><button id="zi" aria-label="ขยาย">+</button><button id="zf" class="fitb">พอดีจอ</button></div>
+    </section>
+  </div>
+</section>
+
+<!-- แผงแฟ้มตัวบท (ใช้กับแผนผัง) -->
+<style>
+.panel{position:fixed;top:76px;right:16px;bottom:16px;width:min(480px,calc(100vw - 32px));z-index:40;background:var(--paper);border:1px solid var(--rule);border-radius:20px;box-shadow:0 24px 60px rgba(8,25,30,.28);display:flex;flex-direction:column;transform:translateX(calc(100% + 40px));transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+.panel.open{transform:none}
+.phead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px 10px 22px;border-bottom:1px solid var(--rule)}
+.phead span{font-size:13px;font-weight:600;color:var(--teal2)}
+.close{width:44px;height:44px;border:1px solid var(--rule);background:var(--sunk);border-radius:12px;cursor:pointer;font-size:20px;line-height:1}
+#pbody{overflow:auto;padding:18px 22px 28px;overscroll-behavior:contain}
+#pbody h2{font-size:24px;margin-bottom:6px}
+#pbody .note{color:var(--mute);font-size:15px;margin:0 0 16px;padding:10px 12px;background:var(--sunk);border-radius:10px}
+.psec{border:1px solid var(--rule);border-left:4px solid var(--teal2);border-radius:12px;padding:14px 16px;margin:0 0 12px}
+.psec h3{font-size:16px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.psec h3 small{font-weight:500;color:var(--mute);font-size:13px}
+.psec .warn{font-size:13px;color:var(--acc);margin-top:6px}
+.openlaw{text-decoration:none;display:inline-flex;align-items:center;gap:6px;margin-top:10px;min-height:38px;padding:0 14px;border:1.5px solid var(--teal2);color:var(--teal2);background:transparent;border-radius:999px;cursor:pointer;font-weight:600;font-size:14px}
+@media(max-width:700px){.panel{top:auto;left:0;right:0;bottom:0;width:auto;max-height:80vh;border-radius:20px 20px 0 0;transform:translateY(105%)}.panel.open{transform:none}}
+</style>
+<aside class="panel" id="panel" aria-label="แฟ้มตัวบท">
+  <div class="phead"><span>แฟ้มตัวบท</span><button class="close" id="close" aria-label="ปิด">×</button></div>
+  <div id="pbody"></div>
+</aside>
+
+<!-- ============ ตัวบท ============ -->
+<style>
+.hlaw .wrap{padding-block:clamp(22px,3vw,36px) clamp(22px,3vw,32px)}
+.hlaw h1{font-size:clamp(26px,3.6vw,42px)}
+.lawsw{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.lawsw button{min-height:52px;padding:6px 16px 6px 14px;border:1px solid rgba(255,255,255,.2);border-radius:14px;background:rgba(0,0,0,.2);color:rgba(255,255,255,.85);cursor:pointer;text-align:left;line-height:1.25;display:flex;gap:10px;align-items:center}
+.lawsw button i{width:10px;height:28px;border-radius:4px;background:var(--lc);flex:none}
+.lawsw button b{display:block;font-size:16.5px;color:#fff}
+.lawsw button small{font-size:12px}
+.lawsw button[aria-selected=true]{background:#fff;color:#5a6468;border-color:#fff}
+.lawsw button[aria-selected=true] b{color:#14191c}
+.lawsw [data-l=ba]{--lc:#5fc2cc}.lawsw [data-l=cpc]{--lc:#97a6ff}.lawsw [data-l=crpc]{--lc:#ff8d9e}.lawsw [data-l=all]{--lc:linear-gradient(#5fc2cc,#97a6ff,#ff8d9e,#f0c060,#8fd694,#d6a8f5)}
+[data-l=cou]{--lc:var(--cou)}[data-l=dist]{--lc:var(--dist)}[data-l=juv]{--lc:var(--juv)}
+.lawsw [data-l=cou]{--lc:#f0c060}.lawsw [data-l=dist]{--lc:#8fd694}.lawsw [data-l=juv]{--lc:#d6a8f5}
+
+.lsearch{position:relative;margin-top:14px;max-width:900px}
+.lsearch svg{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:#5a6468}
+.lsearch input{width:100%;min-height:60px;font:500 19px "IBM Plex Sans Thai",sans-serif;padding:10px 100px 10px 52px;border:0;border-radius:16px;background:#fff;color:#14191c;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.lsearch input:focus{outline:3px solid #ffb38a;outline-offset:2px}
+.lsearch .clr{position:absolute;right:10px;top:50%;transform:translateY(-50%);min-height:42px;padding:0 14px;border:0;border-radius:12px;background:#eef0ec;color:#14191c;cursor:pointer;font-size:14px;display:none}
+.lsearch.has .clr{display:block}
+.lq{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.lq span{font-size:13.5px;color:rgba(255,255,255,.7)}
+.lq button{min-height:34px;padding:0 12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;cursor:pointer;font-size:14px}
+.main{display:grid;grid-template-columns:310px minmax(0,1fr);gap:28px;align-items:start;padding-block:26px 56px}
+.toc{position:sticky;top:80px;max-height:calc(100vh - 96px);overflow:auto;background:var(--paper);border:1px solid var(--rule);border-radius:var(--r);padding:8px;box-shadow:var(--sh)}
+.toc h2{font-size:14px;color:var(--mute);font-weight:600;padding:8px 10px 6px}
+.toc summary{list-style:none;cursor:pointer;display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border-radius:10px;font-size:14.5px;line-height:1.4}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::before{content:"";flex:none;width:7px;height:7px;margin-top:7px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(-45deg);transition:transform .15s}
+.toc details[open]>summary::before{transform:rotate(45deg)}
+.toc summary:hover,.toc .leaf:hover{background:var(--sunk)}
+.toc .kids{margin-left:14px;border-left:1px solid var(--rule);padding-left:4px}
+.toc .leaf{display:flex;width:100%;text-align:left;gap:8px;padding:8px 10px 8px 25px;border:0;background:transparent;border-radius:10px;cursor:pointer;font-size:14px;line-height:1.4}
+.toc .t{flex:1}.toc .c{flex:none;color:var(--mute);font-size:12.5px;margin-top:1px}
+.toc .lv0>summary{font-weight:700}
+.toc .on{background:var(--teal)!important;color:#fff}.toc .on .c{color:rgba(255,255,255,.75)}
+.toc .all{font-weight:600}
+.tocbtn{display:none;min-height:48px;width:100%;margin-bottom:12px;border:1px solid var(--rule);background:var(--paper);border-radius:12px;font-weight:600;cursor:pointer}
+@media(max-width:960px){.main{grid-template-columns:1fr}.toc{position:static;max-height:60vh;display:none}.toc.show{display:block}.tocbtn{display:block}}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 16px;margin-bottom:14px}
+.meta{color:var(--mute);font-size:14.5px}.meta b{color:var(--ink)}
+.opts{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.opt{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);cursor:pointer;min-height:40px}
+.opt input{width:18px;height:18px;accent-color:var(--teal)}
+.fsz{display:inline-flex;border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+.fsz button{min-width:40px;min-height:38px;border:0;background:var(--paper);cursor:pointer;font-weight:600}
+.fsz button+button{border-left:1px solid var(--rule)}
+.res{display:grid;gap:14px}
+.sec{background:var(--paper);border:1px solid var(--rule);border-left:5px solid var(--lc,var(--teal2));border-radius:14px;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.sec[data-l=ba]{--lc:var(--ba)}.sec[data-l=cpc]{--lc:var(--cpc)}.sec[data-l=crpc]{--lc:var(--crpc)}
+.sec.rep{opacity:.6}
+.sec.focus{box-shadow:var(--sh)}
+.sh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.sh h3{font-size:19px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sh h3 button{all:unset;cursor:pointer}
+.sh h3 button:hover{color:var(--lc)}
+.tools{display:flex;gap:6px;flex-wrap:wrap}
+.tools button{min-height:34px;min-width:34px;padding:0 10px;border:1px solid var(--rule);background:var(--sunk);border-radius:8px;cursor:pointer;font-size:13px;color:var(--mute)}
+.tools button:hover{color:var(--ink);border-color:var(--ink)}
+.tools .star[aria-pressed=true]{color:#fff;background:var(--acc);border-color:var(--acc)}
+.crumb{font-size:13px;color:var(--mute);margin-top:4px}
+.txt{font:var(--fs)/1.85 Sarabun,"IBM Plex Sans Thai",sans-serif;margin-top:10px}
+.txt p{margin:0 0 .55em;text-indent:2.2em}.txt p:last-child{margin-bottom:0}
+.txt.tb p{text-indent:0;padding:4px 0;border-bottom:1px dashed var(--rule)}
+.txt.clip{max-height:11.5em;overflow:hidden;-webkit-mask:linear-gradient(#000 60%,transparent);mask:linear-gradient(#000 60%,transparent)}
+.mno{font-weight:700}
+mark{background:color-mix(in srgb,var(--acc) 26%,transparent);color:inherit;border-radius:3px;padding:0 1px}
+.xref{color:var(--lc,var(--teal2));text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer;border-radius:3px}
+.xref[data-l=ba]{--lc:var(--ba)}.xref[data-l=cpc]{--lc:var(--cpc)}.xref[data-l=crpc]{--lc:var(--crpc)}
+.xref:hover{background:color-mix(in srgb,var(--lc) 14%,transparent)}
+.xref.ext::after{content:attr(data-tag);font:600 11px "IBM Plex Sans Thai";margin-left:3px;padding:0 4px;border-radius:4px;background:var(--lc);color:#fff;vertical-align:2px}
+.more{margin-top:8px;min-height:38px;padding:0 14px;border:1px solid var(--rule);background:var(--sunk);border-radius:10px;cursor:pointer;font-size:14px}
+.extra{margin-top:12px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--mute)}
+.extra details summary{cursor:pointer;min-height:32px;display:inline-flex;align-items:center;gap:6px}
+.extra ul{margin:6px 0 0;padding-left:20px}.extra li{margin-bottom:3px}
+.mini{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.mini button{min-height:32px;padding:0 10px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;cursor:pointer;font-size:13px;color:var(--ink)}
+.mini button:hover{border-color:var(--ink)}
+.mini .flow{border-color:var(--acc);color:var(--acc)}
+.nav2{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:6px}
+.nav2 button,.loadmore{min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:transparent;border-radius:999px;cursor:pointer;font-size:15px;font-weight:600}
+.nav2 button:hover,.loadmore:hover{background:var(--ink);color:var(--paper)}
+.loadmore{justify-self:center}
+.sib{display:flex;flex-wrap:wrap;gap:6px}
+.sib button{min-height:34px;padding:0 12px;border:1px solid var(--rule);background:var(--paper);border-radius:999px;cursor:pointer;font-size:13.5px}
+.sib button[aria-current=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.empty{background:var(--paper);border:1px dashed var(--rule);border-radius:var(--r);padding:26px}
+.empty h2{font-size:21px;margin-bottom:8px}
+.empty ul{margin:8px 0 0;padding-left:20px;color:var(--mute)}.empty li{margin-bottom:4px}
+.other{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:12px 16px;background:var(--sunk);border:1px solid var(--rule);border-radius:12px;font-size:14.5px}
+.other button{min-height:36px;padding:0 12px;border:1.5px solid var(--ink);background:transparent;border-radius:999px;cursor:pointer;font-weight:600;font-size:13.5px}
+.grp{font-weight:700;font-size:15px;margin:10px 0 -4px;display:flex;align-items:center;gap:8px}
+.copied{color:var(--acc)!important;border-color:var(--acc)!important}
+</style>
+<section class="view" data-view="law" hidden>
+  <header class="hero hlaw">
+    <div class="wrap">
+      <div class="kicker" id="lkick">ฉบับปรับปรุงล่าสุด</div>
+      <h1 id="lname">พระราชบัญญัติล้มละลาย พ.ศ. 2483</h1>
+      <div class="lawsw" role="tablist" aria-label="เลือกกฎหมาย" id="lawsw">
+        <button role="tab" data-l="ba"><i></i><span><b>พ.ร.บ.ล้มละลาย</b><small>พ.ศ. 2483</small></span></button>
+        <button role="tab" data-l="cpc"><i></i><span><b>ป.วิ.พ.</b><small>วิธีพิจารณาความแพ่ง</small></span></button>
+        <button role="tab" data-l="crpc"><i></i><span><b>ป.วิ.อ.</b><small>วิธีพิจารณาความอาญา</small></span></button>
+        <button role="tab" data-l="cou"><i></i><span><b>พระธรรมนูญฯ</b><small>ศาลยุติธรรม</small></span></button>
+        <button role="tab" data-l="dist"><i></i><span><b>วิ.แขวง</b><small>ศาลแขวง</small></span></button>
+        <button role="tab" data-l="juv"><i></i><span><b>วิ.เด็ก</b><small>ศาลเยาวชนฯ</small></span></button>
+        <button role="tab" data-l="all"><i></i><span><b>ทุกฉบับ</b><small>ค้นพร้อมกัน</small></span></button>
+      </div>
+      <form class="lsearch" id="lform" role="search">
+        <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="เลขมาตรา หรือคำที่ต้องการค้น" autocomplete="off" aria-label="ค้นหามาตรา">
+        <button class="clr" id="clr" type="button">ล้าง</button>
+      </form>
+      <div class="lq" id="lq"></div>
+    </div>
+  </header>
+  <div class="wrap main">
+    <div>
+      <button class="tocbtn" id="tocbtn" aria-expanded="false">สารบัญ</button>
+      <nav class="toc" id="toc" aria-label="สารบัญ"></nav>
+    </div>
+    <section aria-live="polite">
+      <div class="bar"><div class="meta" id="meta">กำลังโหลดตัวบท…</div>
+        <div class="opts"><label class="opt"><input type="checkbox" id="hiderep">ซ่อนมาตราที่ยกเลิก</label><div class="fsz" aria-label="ขนาดตัวอักษร"><button id="fsm" aria-label="ตัวเล็กลง">ก−</button><button id="fsp" aria-label="ตัวใหญ่ขึ้น">ก+</button></div></div></div>
+      <div class="res" id="res"></div>
+    </section>
+  </div>
+</section>
+
+<!-- ============ ทบทวน ============ -->
+<style>
+.hquiz .wrap{padding-block:clamp(24px,3vw,38px)}
+.hquiz h1{font-size:clamp(28px,3.8vw,44px)}
+.hquiz p{margin:10px 0 0;color:rgba(255,255,255,.8);max-width:62ch}
+.qset{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+.qset select{min-height:46px;padding:0 12px;border:0;border-radius:12px;background:#fff;color:#14191c;font-size:15px;max-width:100%}
+.qset .seg{margin-left:auto}
+.qwrap{max-width:900px;margin:0 auto;padding-block:28px 56px}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.score div{flex:1;min-width:120px;background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:10px 14px}
+.score b{display:block;font-size:26px;line-height:1.1}
+.score span{font-size:13px;color:var(--mute)}
+.qcard{background:var(--paper);border:1px solid var(--rule);border-radius:20px;box-shadow:var(--sh);padding:22px 24px;border-top:6px solid var(--lc)}
+.qcard[data-l=ba]{--lc:var(--ba)}.qcard[data-l=cpc]{--lc:var(--cpc)}.qcard[data-l=crpc]{--lc:var(--crpc)}
+.qcard .q{font-size:14px;color:var(--mute);margin-bottom:6px}
+.qcard .txt{max-height:22em;overflow:auto}
+.blank{display:inline-block;min-width:3.5em;border-bottom:2px solid var(--acc);color:var(--acc);text-align:center;font-weight:700}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.choices button{min-height:56px;border:2px solid var(--rule);background:var(--paper);border-radius:14px;cursor:pointer;font-size:18px;font-weight:700}
+.choices button:hover:not(:disabled){border-color:var(--ink)}
+.choices .ok{border-color:var(--greenb);background:var(--green)}
+.choices .no{border-color:var(--redb);background:var(--red)}
+.qfoot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:16px}
+.qfoot .msg{font-weight:600}
+.btn{min-height:46px;padding:0 20px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.flip{min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px}
+.flip .big{font-size:clamp(30px,5vw,46px);font-weight:700;color:var(--lc)}
+@media(max-width:560px){.choices{grid-template-columns:1fr}.qset .seg{margin-left:0}}
+</style>
+<section class="view" data-view="quiz" hidden>
+  <header class="hero hquiz">
+    <div class="wrap">
+      <div class="kicker">ฝึกจำตัวบท</div>
+      <h1>โหมดทบทวน</h1>
+      <p>ทายเลขมาตราจากเนื้อหาตัวบท หรือพลิกบัตรคำจากเลขมาตราไปดูตัวบท เลือกกฎหมายและหมวดที่ต้องการฝึกได้ ใช้มาตราที่ยังมีผลใช้บังคับเท่านั้น</p>
+      <div class="qset">
+        <select id="qlaw" aria-label="เลือกกฎหมาย"><option value="ba">พ.ร.บ.ล้มละลาย</option><option value="cpc">ป.วิ.พ.</option><option value="crpc">ป.วิ.อ.</option><option value="cou">พระธรรมนูญศาลยุติธรรม</option><option value="dist">วิ.แขวง</option><option value="juv">วิ.เด็ก</option></select>
+        <select id="qch" aria-label="เลือกหมวด"></select>
+        <div class="seg" role="tablist" aria-label="รูปแบบ"><button role="tab" data-m="guess" aria-selected="true">ทายเลขมาตรา</button><button role="tab" data-m="card" aria-selected="false">บัตรคำ</button></div>
+      </div>
+    </div>
+  </header>
+  <div class="wrap"><div class="qwrap">
+    <div class="score"><div><b id="sc1">0</b><span>ตอบถูก</span></div><div><b id="sc2">0</b><span>ทำไปแล้ว</span></div><div><b id="sc3">0</b><span>ถูกติดต่อกัน</span></div></div>
+    <div id="qbox"></div>
+  </div></div>
+</section>
+
+<!-- ============ บันทึก ============ -->
+<section class="view" data-view="saved" hidden>
+  <header class="hero hquiz"><div class="wrap"><div class="kicker">เก็บไว้ในเบราว์เซอร์นี้</div><h1>มาตราที่บันทึกไว้</h1><p>กด ☆ บนมาตราใดก็ได้เพื่อเก็บไว้ที่นี่ ข้อมูลอยู่ในเบราว์เซอร์เครื่องนี้เท่านั้น</p></div></header>
+  <div class="wrap" style="padding-block:28px 56px"><div class="res" id="savedres"></div></div>
+</section>
+
+<style>
+.foot{border-top:1px solid var(--rule);padding-block:24px 44px;font-size:14px;color:var(--mute)}
+.foot .wrap{display:grid;gap:8px}
+.foot a{color:var(--teal2);text-underline-offset:3px}
+#tip{position:fixed;z-index:50;pointer-events:none;width:min(460px,calc(100vw - 24px));max-height:min(480px,72vh);overflow:auto;overscroll-behavior:contain;cursor:pointer;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-top:4px solid var(--lc,var(--teal2));border-radius:14px;padding:14px 16px 10px;box-shadow:0 18px 44px rgba(8,25,30,.25);opacity:0;transform:translateY(6px);transition:opacity .12s,transform .12s}
+#tip[data-l=ba]{--lc:var(--ba)}#tip[data-l=cpc]{--lc:var(--cpc)}#tip[data-l=crpc]{--lc:var(--crpc)}
+#tip.on{opacity:1;transform:none;pointer-events:auto}
+#tip h4{margin:0 0 8px;font-size:16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#tip .t{font:16px/1.7 Sarabun,"IBM Plex Sans Thai",sans-serif;margin-bottom:10px}
+#tip .t p{margin:0 0 .5em;text-indent:2.2em}
+#tip .t b.lt{display:block;font:600 13.5px "IBM Plex Sans Thai",sans-serif;color:var(--lc,var(--teal2));margin-bottom:2px}
+#tip .fade{position:sticky;bottom:-10px;margin:0 -16px -10px;padding:8px 16px;background:var(--sunk);border-top:1px solid var(--rule);font-size:13px;color:var(--mute)}
+</style>
+<footer class="foot"><div class="wrap">
+  <div><b style="color:var(--ink)">ที่มาของตัวบท</b> สำนักงานคณะกรรมการกฤษฎีกา ฉบับปรับปรุงล่าสุด (คัดเมื่อ 14 ธ.ค. 2569):
+    <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/dWNDc0pxS3NteHBmaHJoTE9KakhKdz09" target="_blank" rel="noopener">พ.ร.บ.ล้มละลาย พ.ศ. 2483</a> ·
+    <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/MWFUTGhYZnlKbitCM2Y2SkM3Y3pNdz09" target="_blank" rel="noopener">ประมวลกฎหมายวิธีพิจารณาความแพ่ง</a> ·
+    <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/UVdzUTNzUFZlT3VBOEw2allVWTZxZz09" target="_blank" rel="noopener">ประมวลกฎหมายวิธีพิจารณาความอาญา</a> · <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/b2oxcEd6U0M2bzhQVktyQmFRaEVLdz09" target="_blank" rel="noopener">พระธรรมนูญศาลยุติธรรม</a> · <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/SUlSbFpqUG95RlJ6RDd2c3BKSXBWdz09" target="_blank" rel="noopener">พ.ร.บ.จัดตั้งศาลแขวงฯ พ.ศ. 2499</a> · <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YzljWm1sRFkxMFIvcE1JZHJwMDQrQT09" target="_blank" rel="noopener">พ.ร.บ.ศาลเยาวชนและครอบครัวฯ พ.ศ. 2553</a> ·
+    <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/ZUdESnpldzl0Q0tvSDBJaVdTL2hiUT09" target="_blank" rel="noopener">พ.ร.บ.จัดตั้งศาลล้มละลายฯ พ.ศ. 2542</a> ·
+    <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/TmQ5UkFtaUYxUVh6WFlXODBycEZ4dz09" target="_blank" rel="noopener">พ.ร.ก.การกู้ยืมเงินที่เป็นการฉ้อโกงประชาชน พ.ศ. 2527</a> ·
+    <a href="https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YmZQQW9EVk1rYTRzeDVPKzNIS3FDZz09" target="_blank" rel="noopener">พ.ร.ก.บรรษัทบริหารสินทรัพย์ไทย พ.ศ. 2544</a></div>
+  <div>แผนผังอ้างอิงจากงานประชาสัมพันธ์ ศาลล้มละลายกลาง · ลิงก์ระหว่างมาตราสร้างอัตโนมัติจากถ้อยคำ "มาตรา …" ในตัวบท อาจมีบางจุดที่ลิงก์ไม่ครบหรือไม่ตรง · ไม่รวมพระราชบัญญัติให้ใช้ประมวลฯ และบทเฉพาะกาลของกฎหมายแก้ไขเพิ่มเติม · ใช้เพื่อการศึกษา ควรตรวจสอบกับต้นฉบับก่อนใช้ในคดีจริง</div>
+</div></footer>
+<div id="tip" role="tooltip" aria-hidden="true"></div>
+<!--INLINE_DATA-->
+<script>
+{
+const LN={B:'พ.ร.บ.ล้มละลาย พ.ศ. 2483',C:'พ.ร.บ.จัดตั้งศาลล้มละลายฯ พ.ศ. 2542',L:'พ.ร.ก.การกู้ยืมเงินที่เป็นการฉ้อโกงประชาชน พ.ศ. 2527',T:'พ.ร.ก.บรรษัทบริหารสินทรัพย์ไทย พ.ศ. 2544'};
+const LAW={
+'B7':`มาตรา ๗  ลูกหนี้ที่มีหนี้สินล้นพ้นตัวอาจถูกศาลพิพากษาให้ล้มละลายได้ ถ้าลูกหนี้นั้นมีภูมิลำเนาในราชอาณาจักร หรือประกอบธุรกิจในราชอาณาจักรไม่ว่าด้วยตนเองหรือโดยตัวแทนในขณะที่มีการขอให้ลูกหนี้ล้มละลาย หรือภายในกำหนดเวลาหนึ่งปีก่อนนั้น`,
+'B8':`มาตรา ๘  ถ้ามีเหตุอย่างหนึ่งอย่างใดดังต่อไปนี้เกิดขึ้นให้สันนิษฐานไว้ก่อนว่า ลูกหนี้มีหนี้สินล้นพ้นตัว
+(๑) ถ้าลูกหนี้โอนทรัพย์สินหรือสิทธิจัดการทรัพย์สินของตนให้แก่บุคคลอื่นเพื่อประโยชน์แห่งเจ้าหนี้ทั้งหลายของตน ไม่ว่าได้กระทำการนั้นในหรือนอกราชอาณาจักร
+(๒) ถ้าลูกหนี้โอนหรือส่งมอบทรัพย์สินของตนไปโดยการแสดงเจตนาลวง หรือโดยการฉ้อฉล ไม่ว่าได้กระทำการนั้นในหรือนอกราชอาณาจักร
+(๓) ถ้าลูกหนี้โอนทรัพย์สินของตนหรือก่อให้เกิดทรัพยสิทธิอย่างหนึ่งอย่างใดขึ้นเหนือทรัพย์สินนั้น ซึ่งถ้าลูกหนี้ล้มละลายแล้ว จะต้องถือว่าเป็นการให้เปรียบ ไม่ว่าได้กระทำการนั้นในหรือนอกราชอาณาจักร
+(๔) ถ้าลูกหนี้กระทำการอย่างหนึ่งอย่างใดดังต่อไปนี้ เพื่อประวิงการชำระหนี้หรือมิให้เจ้าหนี้ได้รับชำระหนี้
+ก. ออกไปเสียนอกราชอาณาจักร หรือได้ออกไปก่อนแล้วและคงอยู่นอกราชอาณาจักร
+ข. ไปเสียจากเคหสถานที่เคยอยู่ หรือซ่อนตัวอยู่ในเคหสถาน หรือหลบไป โดยวิธีอื่น หรือปิดสถานที่ประกอบธุรกิจ
+ค. ยักย้ายทรัพย์ไปให้พ้นอำนาจศาล
+ง. ยอมตนให้ต้องคำพิพากษาซึ่งบังคับให้ชำระเงินซึ่งตนไม่ควรต้องชำระ
+(๕) ถ้าลูกหนี้ถูกยึดทรัพย์ตามหมายบังคับคดี หรือไม่มีทรัพย์สินอย่างหนึ่งอย่างใดที่จะพึงยึดมาชำระหนี้ได้
+(๖) ถ้าลูกหนี้แถลงต่อศาลในคดีใด ๆ ว่าไม่สามารถชำระหนี้ได้
+(๗) ถ้าลูกหนี้แจ้งให้เจ้าหนี้คนหนึ่งคนใดของตนทราบว่าไม่สามารถชำระหนี้ได้
+(๘) ถ้าลูกหนี้เสนอคำขอประนอมหนี้ให้แก่เจ้าหนี้ตั้งแต่สองคนขึ้นไป
+(๙) ถ้าลูกหนี้ได้รับหนังสือทวงถามจากเจ้าหนี้ให้ชำระหนี้แล้วไม่น้อยกว่าสองครั้งซึ่งมีระยะเวลาห่างกันไม่น้อยกว่าสามสิบวัน และลูกหนี้ไม่ชำระหนี้`,
+'B9':`มาตรา ๙  เจ้าหนี้จะฟ้องลูกหนี้ให้ล้มละลายได้ก็ต่อเมื่อ
+(๑) ลูกหนี้มีหนี้สินล้นพ้นตัว
+(๒) ลูกหนี้ซึ่งเป็นบุคคลธรรมดาเป็นหนี้เจ้าหนี้ผู้เป็นโจทก์คนเดียวหรือหลายคนเป็นจำนวนไม่น้อยกว่าหนึ่งล้านบาท หรือลูกหนี้ซึ่งเป็นนิติบุคคลเป็นหนี้เจ้าหนี้ผู้เป็นโจทก์คนเดียวหรือหลายคนเป็นจำนวนไม่น้อยกว่าสองล้านบาท และ
+(๓) หนี้นั้นอาจกำหนดจำนวนได้โดยแน่นอนไม่ว่าหนี้นั้นจะถึงกำหนดชำระโดยพลันหรือในอนาคตก็ตาม`,
+'B10':`มาตรา ๑๐  ภายใต้บังคับมาตรา ๙ เจ้าหนี้มีประกันจะฟ้องลูกหนี้ให้ล้มละลายได้ก็ต่อเมื่อ
+(๑) มิได้เป็นผู้ต้องห้ามมิให้บังคับการชำระหนี้เอาแก่ทรัพย์สินของลูกหนี้เกินกว่าตัวทรัพย์ที่เป็นหลักประกัน และ
+(๒) กล่าวในฟ้องว่า ถ้าลูกหนี้ล้มละลายแล้ว จะยอมสละหลักประกันเพื่อประโยชน์แก่เจ้าหนี้ทั้งหลาย หรือตีราคาหลักประกันมาในฟ้องซึ่งเมื่อหักกับจำนวนหนี้ของตนแล้ว เงินยังขาดอยู่สำหรับลูกหนี้ซึ่งเป็นบุคคลธรรมดาเป็นจำนวนไม่น้อยกว่าหนึ่งล้านบาท หรือลูกหนี้ซึ่งเป็นนิติบุคคลเป็นจำนวนไม่น้อยกว่าสองล้านบาท`,
+'B14':`มาตรา ๑๔  ในการพิจารณาคดีล้มละลายตามคำฟ้องของเจ้าหนี้นั้น ศาลต้องพิจารณาเอาความจริงตามที่บัญญัติไว้ในมาตรา ๙ หรือมาตรา ๑๐ ถ้าศาลพิจารณาได้ความจริง ให้ศาลมีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาด แต่ถ้าไม่ได้ความจริงหรือลูกหนี้นำสืบได้ว่าอาจชำระหนี้ได้ทั้งหมดหรือมีเหตุอื่นที่ไม่ควรให้ลูกหนี้ล้มละลาย ให้ศาลยกฟ้อง`,
+'B15':`มาตรา ๑๕  ตราบใดที่ลูกหนี้ยังมิได้ถูกพิทักษ์ทรัพย์เด็ดขาด เจ้าหนี้คนหนึ่งคนใดจะฟ้องลูกหนี้นั้นเป็นคดีล้มละลายอีกก็ได้ แต่เมื่อศาลได้สั่งในคดีหนึ่งคดีใดให้พิทักษ์ทรัพย์ของลูกหนี้เด็ดขาดแล้ว ให้จำหน่ายคดีล้มละลายซึ่งเจ้าหนี้อื่นฟ้องลูกหนี้คนเดียวกันนั้น`,
+'B17':`มาตรา ๑๗  ก่อนศาลมีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาด เจ้าหนี้ผู้เป็นโจทก์จะยื่นคำขอฝ่ายเดียวโดยทำเป็นคำร้องขอให้พิทักษ์ทรัพย์ของลูกหนี้ชั่วคราวก็ได้ เมื่อศาลได้รับคำร้องนี้แล้วให้ดำเนินการไต่สวนต่อไปโดยทันที ถ้าศาลเห็นว่าคดีมีมูล ก็ให้สั่งพิทักษ์ทรัพย์ของลูกหนี้ชั่วคราว แต่ก่อนจะสั่งดังว่านี้ จะให้เจ้าหนี้ผู้เป็นโจทก์ให้ประกันค่าเสียหายของลูกหนี้ตามจำนวนที่เห็นสมควรก็ได้`,
+'B22':`มาตรา ๒๒  เมื่อศาลสั่งพิทักษ์ทรัพย์ของลูกหนี้แล้ว เจ้าพนักงานพิทักษ์ทรัพย์แต่ผู้เดียวมีอำนาจดังต่อไปนี้
+(๑) จัดการและจำหน่ายทรัพย์สินของลูกหนี้ หรือกระทำการที่จำเป็นเพื่อให้กิจการของลูกหนี้ที่ค้างอยู่เสร็จสิ้นไป
+(๒) เก็บรวบรวมและรับเงินหรือทรัพย์สินซึ่งจะตกได้แก่ลูกหนี้ หรือซึ่งลูกหนี้มีสิทธิจะได้รับจากผู้อื่น
+(๓) ประนีประนอมยอมความ หรือฟ้องร้อง หรือต่อสู้คดีใด ๆ เกี่ยวกับทรัพย์สินของลูกหนี้`,
+'B24':`มาตรา ๒๔  เมื่อศาลสั่งพิทักษ์ทรัพย์ของลูกหนี้แล้ว ห้ามมิให้ลูกหนี้กระทำการใด ๆ เกี่ยวกับทรัพย์สิน หรือกิจการของตน เว้นแต่จะได้กระทำตามคำสั่งหรือความเห็นชอบของศาล เจ้าพนักงานพิทักษ์ทรัพย์ ผู้จัดการทรัพย์ หรือที่ประชุมเจ้าหนี้ ตามที่บัญญัติไว้ในพระราชบัญญัตินี้`,
+'B27':`มาตรา ๒๗  เมื่อศาลสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาดแล้ว เจ้าหนี้จะขอรับชำระหนี้ได้ก็แต่โดยปฏิบัติตามวิธีการที่กล่าวไว้ในพระราชบัญญัตินี้ แม้จะเป็นเจ้าหนี้ตามคำพิพากษา หรือเป็นเจ้าหนี้ที่ได้ฟ้องคดีแพ่งไว้แล้ว แต่คดียังอยู่ระหว่างพิจารณาก็ตาม`,
+'B31':`มาตรา ๓๑  เมื่อศาลได้มีคำสั่งพิทักษ์ทรัพย์ลูกหนี้เด็ดขาดแล้ว ให้เจ้าพนักงานพิทักษ์ทรัพย์เรียกประชุมเจ้าหนี้ทั้งหลายโดยเร็วที่สุด เพื่อปรึกษาว่าจะควรยอมรับคำขอประนอมหนี้ของลูกหนี้ หรือควรขอให้ศาลพิพากษาให้ลูกหนี้ล้มละลาย และปรึกษาถึงวิธีที่จะจัดการทรัพย์สินของลูกหนี้ต่อไป การประชุมนี้ให้เรียกว่าการประชุมเจ้าหนี้ครั้งแรก
+เจ้าพนักงานพิทักษ์ทรัพย์ต้องโฆษณากำหนดวันเวลา และสถานที่ที่จะประชุมเจ้าหนี้ครั้งแรกในหนังสือพิมพ์รายวันไม่น้อยกว่าหนึ่งฉบับ ล่วงหน้าไม่น้อยกว่าเจ็ดวัน และต้องแจ้งไปยังเจ้าหนี้ทั้งหลายเท่าที่ทราบด้วย`,
+'B45':`มาตรา ๔๕  เมื่อลูกหนี้ประสงค์จะทำความตกลงในเรื่องหนี้สินโดยวิธีขอชำระหนี้แต่เพียงบางส่วนหรือโดยวิธีอื่น ให้ทำคำขอประนอมหนี้เป็นหนังสือยื่นต่อเจ้าพนักงานพิทักษ์ทรัพย์ภายในกำหนดเจ็ดวันนับแต่วันยื่นคำชี้แจงเกี่ยวกับกิจการและทรัพย์สินตามมาตรา ๓๐ หรือภายในเวลาตามที่เจ้าพนักงานพิทักษ์ทรัพย์ได้กำหนดให้
+คำขอประนอมหนี้ต้องแสดงข้อความแห่งการประนอมหนี้ หรือวิธีจัดกิจการหรือทรัพย์สินและรายละเอียดแห่งหลักประกัน หรือผู้ค้ำประกัน ถ้ามี และอย่างน้อยต้องมีรายละเอียดดังต่อไปนี้
+(๑) ลำดับการชำระหนี้ตามพระราชบัญญัตินี้
+(๒) จำนวนเงินที่ขอประนอมหนี้
+(๓) แนวทางและวิธีการในการปฏิบัติตามคำขอประนอมหนี้
+(๔) กำหนดเวลาชำระหนี้
+(๕) การจัดการกับทรัพย์สินอันเป็นหลักประกัน ถ้ามี
+(๖) ผู้ค้ำประกัน ถ้ามี
+ถ้าคำขอประนอมหนี้มีรายการไม่ครบถ้วนชัดเจนตามวรรคสอง ให้เจ้าพนักงานพิทักษ์ทรัพย์แจ้งให้ลูกหนี้แก้ไขให้ครบถ้วนชัดเจน
+ให้เจ้าพนักงานพิทักษ์ทรัพย์เรียกประชุมเจ้าหนี้เพื่อปรึกษาลงมติพิเศษว่าจะยอมรับคำขอประนอมหนี้นั้นหรือไม่`,
+'B56':`มาตรา ๕๖  การประนอมหนี้ซึ่งที่ประชุมเจ้าหนี้ได้ยอมรับและศาลเห็นชอบด้วยแล้ว ผูกมัดเจ้าหนี้ทั้งหมดในเรื่องหนี้ซึ่งอาจขอรับชำระได้ แต่ไม่ผูกมัดเจ้าหนี้คนหนึ่งคนใดในเรื่องหนี้ซึ่งตามพระราชบัญญัตินี้ลูกหนี้ไม่อาจหลุดพ้นโดยคำสั่งปลดจากล้มละลายได้ เว้นแต่เจ้าหนี้คนนั้นได้ยินยอมด้วยในการประนอมหนี้`,
+'B60':`มาตรา ๖๐  ถ้าลูกหนี้ผิดนัดไม่ชำระหนี้ตามที่ได้ตกลงไว้ในการประนอมหนี้ก็ดี หรือปรากฏแก่ศาลโดยมีพยานหลักฐานว่า การประนอมหนี้นั้นไม่อาจดำเนินไปได้โดยปราศจากอยุติธรรมหรือจะเป็นการเนิ่นช้าเกินสมควรก็ดี หรือการที่ศาลได้มีคำสั่งเห็นชอบด้วยนั้นเป็นเพราะถูกหลอกลวงทุจริตก็ดี เมื่อเจ้าพนักงานพิทักษ์ทรัพย์รายงานหรือเจ้าหนี้คนใดมีคำขอโดยทำเป็นคำร้อง ศาลมีอำนาจยกเลิกการประนอมหนี้และพิพากษาให้ลูกหนี้ล้มละลาย แต่ทั้งนี้ไม่กระทบถึงการใดที่ได้กระทำไปแล้วตามข้อประนอมหนี้นั้น
+เมื่อศาลได้พิพากษาดังกล่าวในวรรคก่อนแล้ว ให้เจ้าพนักงานพิทักษ์ทรัพย์โฆษณาคำพิพากษาในราชกิจจานุเบกษาและในหนังสือพิมพ์รายวันไม่น้อยกว่าหนึ่งฉบับ ในคำโฆษณาให้ระบุชื่อ ตำบลที่อยู่ อาชีพของลูกหนี้ และวันที่ศาลได้มีคำพิพากษา ทั้งให้แจ้งกำหนดเวลาให้เจ้าหนี้ทั้งหลายเสนอคำขอรับชำระหนี้ที่ลูกหนี้ได้กระทำขึ้นในระหว่างวันที่ศาลได้มีคำสั่งเห็นชอบด้วยการประนอมหนี้ถึงวันที่ศาลพิพากษาให้ลูกหนี้ล้มละลาย ต่อเจ้าพนักงานพิทักษ์ทรัพย์ด้วย`,
+'B61':`มาตรา ๖๑  เมื่อศาลได้มีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาดแล้ว และเจ้าพนักงานพิทักษ์ทรัพย์รายงานว่า เจ้าหนี้ได้ลงมติในการประชุมเจ้าหนี้ครั้งแรกหรือในคราวที่ได้เลื่อนไป ขอให้ศาลพิพากษาให้ลูกหนี้ล้มละลายก็ดี หรือไม่ลงมติประการใดก็ดี หรือไม่มีเจ้าหนี้ไปประชุมก็ดี หรือการประนอมหนี้ไม่ได้รับความเห็นชอบก็ดี ให้ศาลพิพากษาให้ลูกหนี้ล้มละลาย และเจ้าพนักงานพิทักษ์ทรัพย์มีอำนาจจัดการทรัพย์สินของบุคคลล้มละลายเพื่อแบ่งแก่เจ้าหนี้ทั้งหลาย
+ให้เจ้าพนักงานพิทักษ์ทรัพย์โฆษณาคำพิพากษาในราชกิจจานุเบกษาและในหนังสือพิมพ์รายวันไม่น้อยกว่าหนึ่งฉบับ ในคำโฆษณาให้ระบุชื่อ ตำบลที่อยู่ อาชีพของลูกหนี้และวันที่ศาลได้มีคำพิพากษา`,
+'B63':`มาตรา ๖๓  เมื่อศาลพิพากษาให้ล้มละลายแล้ว ลูกหนี้จะเสนอคำขอประนอมหนี้ก็ได้ ในกรณีนี้ให้นำบทบัญญัติของส่วนที่ ๖ การประนอมหนี้ก่อนล้มละลาย ในหมวด ๑ กระบวนพิจารณาตั้งแต่ขอให้ล้มละลายจนถึงปลดจากล้มละลาย มาใช้บังคับโดยอนุโลม แต่ถ้าลูกหนี้ได้เคยขอประนอมหนี้ไม่เป็นผลมาแล้ว ห้ามมิให้ลูกหนี้ขอประนอมหนี้ภายในกำหนดเวลาหกเดือนนับแต่วันที่การขอประนอมหนี้ครั้งสุดท้ายไม่เป็นผล
+การขอประนอมหนี้ตามวรรคหนึ่งไม่เป็นเหตุให้เจ้าพนักงานพิทักษ์ทรัพย์ต้องเลื่อนหรืองดการจำหน่ายทรัพย์สิน เว้นแต่กรณีมีเหตุอันสมควรที่อาจเป็นประโยชน์แก่การขอประนอมหนี้
+ถ้าศาลเห็นชอบด้วยการประนอมหนี้ ศาลมีอำนาจสั่งให้ยกเลิกการล้มละลาย และจะสั่งให้ลูกหนี้กลับมีอำนาจจัดการเกี่ยวกับทรัพย์สินของตนหรือจะสั่งประการใดตามที่เห็นสมควรก็ได้`,
+'B67/1':`มาตรา ๖๗/๑  เมื่อศาลได้พิพากษาให้ล้มละลายแล้ว บุคคลล้มละลายอาจได้รับการปลดจากล้มละลายเมื่อศาลได้มีคำสั่งปลดจากล้มละลายตามมาตรา ๗๑ หรือเมื่อพ้นกำหนดระยะเวลาตามมาตรา ๘๑/๑`,
+'B71':`มาตรา ๗๑  ให้ศาลมีคำสั่งปลดจากล้มละลาย เมื่อศาลพิจารณาแล้วเห็นว่า
+(๑) ได้แบ่งทรัพย์สินชำระให้แก่เจ้าหนี้ที่ได้ขอรับชำระหนี้ไว้แล้วไม่น้อยกว่าร้อยละห้าสิบและ
+(๒) ไม่เป็นบุคคลล้มละลายทุจริต
+คำสั่งปลดจากล้มละลายตามวรรคหนึ่ง ศาลอาจกำหนดเงื่อนไขเกี่ยวกับทรัพย์สินที่จะพึงได้มาในเวลาต่อไปก็ได้ แต่ต้องไม่เกินระยะเวลาที่บุคคลนั้นได้รับการปลดจากล้มละลายตามมาตรา ๘๑/๑`,
+'B81/1':`มาตรา ๘๑/๑  ภายใต้บังคับมาตรา ๘๑/๒ บุคคลธรรมดาซึ่งศาลพิพากษาให้ล้มละลายแล้ว ให้ปลดบุคคลนั้นจากล้มละลายทันทีที่พ้นกำหนดระยะเวลาสามปีนับแต่วันที่ศาลได้พิพากษาให้ล้มละลาย เว้นแต่
+(๑) บุคคลนั้นได้เคยถูกพิพากษาให้ล้มละลายมาก่อนแล้ว และยังไม่พ้นระยะเวลาห้าปีนับแต่วันที่ศาลได้พิพากษาให้ล้มละลายครั้งก่อนจนถึงวันที่ถูกศาลสั่งพิทักษ์ทรัพย์ครั้งหลังให้ขยายระยะเวลาเป็นห้าปี
+(๒) บุคคลนั้นเป็นบุคคลล้มละลายทุจริตที่ไม่มีลักษณะตาม (๓) ให้ขยายระยะเวลาเป็นสิบปี เว้นแต่ในกรณีที่มีเหตุผลพิเศษและบุคคลนั้นถูกศาลพิพากษาให้ล้มละลายมาแล้วไม่น้อยกว่าห้าปี ศาลจะสั่งปลดจากล้มละลายก่อนครบกำหนดสิบปีตามคำขอของเจ้าพนักงานพิทักษ์ทรัพย์หรือของบุคคลล้มละลายนั้นก็ได้
+(๓) บุคคลนั้นเป็นบุคคลล้มละลายอันเนื่องมาจากหรือเกี่ยวเนื่องกับการกระทำความผิดอันมีลักษณะเป็นการกู้ยืมเงินที่เป็นการฉ้อโกงประชาชนตามกฎหมายว่าด้วยการกู้ยืมเงินที่เป็นการฉ้อโกงประชาชน ให้ขยายระยะเวลาเป็นสิบปี
+ในกรณีที่มีเหตุตาม (๑) (๒) หรือ (๓) มากกว่าหนึ่งเหตุให้ขยายระยะเวลาโดยอาศัยเหตุใดเหตุหนึ่งที่มีระยะเวลาสูงสุดเพียงเหตุเดียว
+ให้นำบทบัญญัติมาตรา ๗๖ มาตรา ๗๗ และมาตรา ๗๘ มาใช้บังคับกับการปลดจากล้มละลายตามมาตรานี้โดยอนุโลม`,
+'B88':`มาตรา ๘๘  ในกรณีที่ลูกหนี้เป็นห้างหุ้นส่วนสามัญซึ่งได้จดทะเบียน ห้างหุ้นส่วนจำกัด บริษัทจำกัด หรือนิติบุคคลอื่น นอกจากเจ้าหนี้จะฟ้องขอให้ล้มละลายได้ตามความในหมวด ๑ แล้ว ผู้ชำระบัญชีของนิติบุคคลนั้น ๆ อาจยื่นคำร้องขอต่อศาลขอให้สั่งให้นิติบุคคลนั้นล้มละลายได้ ถ้าปรากฏว่าเงินลงทุนหรือเงินค่าหุ้นได้ใช้เสร็จหมดแล้วสินทรัพย์ก็ยังไม่พอกับหนี้สิน
+เมื่อศาลได้รับคำร้องขอแล้ว ให้มีคำสั่งพิทักษ์ทรัพย์ของนิติบุคคลนั้นเด็ดขาดโดยทันที และให้ที่ประชุมเจ้าหนี้แต่งตั้งเจ้าหนี้คนหนึ่งขึ้น ให้มีสิทธิและหน้าที่เสมือนเจ้าหนี้ผู้เป็นโจทก์`,
+'B91':`มาตรา ๙๑  เจ้าหนี้ซึ่งจะขอรับชำระหนี้ในคดีล้มละลายจะเป็นเจ้าหนี้ผู้เป็นโจทก์หรือไม่ก็ตาม ต้องยื่นคำขอต่อเจ้าพนักงานพิทักษ์ทรัพย์ภายในกำหนดเวลาสองเดือนนับแต่วันโฆษณาคำสั่งพิทักษ์ทรัพย์เด็ดขาด แต่ถ้าเจ้าหนี้อยู่นอกราชอาณาจักร เจ้าพนักงานพิทักษ์ทรัพย์จะขยายกำหนดเวลาให้อีกได้ไม่เกินสองเดือน
+คำขอรับชำระหนี้นั้นต้องทำตามแบบพิมพ์ โดยมีบัญชีแสดงรายละเอียดแห่งหนี้สินและข้อความระบุถึงหลักฐานประกอบหนี้และทรัพย์สินอย่างหนึ่งอย่างใดของลูกหนี้ที่ยึดไว้เป็นหลักประกัน หรือตกอยู่ในความครอบครองของเจ้าหนี้  ทั้งนี้ ให้แนบเอกสารที่เกี่ยวกับหนี้ที่ยื่นขอรับชำระหนี้มาด้วย`,
+'B104':`มาตรา ๑๐๔  เมื่อพ้นกำหนดเวลาสองเดือนนับแต่วันโฆษณาคำสั่งพิทักษ์ทรัพย์เด็ดขาดแล้ว ให้เจ้าพนักงานพิทักษ์ทรัพย์รีบนัดลูกหนี้และเจ้าหนี้ทั้งหลายมาพร้อมกันเพื่อตรวจคำขอรับชำระหนี้ โดยแจ้งความให้ทราบล่วงหน้าไม่น้อยกว่าเจ็ดวัน`,
+'B105':`มาตรา ๑๐๕  ในการพิจารณาและมีคำสั่งคำขอรับชำระหนี้ ไม่ว่าจะเป็นหนี้ตามคำพิพากษาหรือไม่ ให้เจ้าพนักงานพิทักษ์ทรัพย์มีอำนาจออกหมายเรียกเจ้าหนี้ ลูกหนี้ หรือบุคคลใดมาสอบสวนหรือให้ถ้อยคำหรือส่งเอกสารเพื่อตรวจสอบเกี่ยวกับหนี้สินได้`,
+'B106':`มาตรา ๑๐๖  คำขอรับชำระหนี้ของเจ้าหนี้รายใด ถ้าเจ้าหนี้อื่น ลูกหนี้ หรือเจ้าพนักงานพิทักษ์ทรัพย์อื่นไม่โต้แย้ง ให้เจ้าพนักงานพิทักษ์ทรัพย์ผู้มีอำนาจเป็นผู้พิจารณาสั่งอนุญาตให้ได้รับชำระหนี้ได้ เว้นแต่มีเหตุอันสมควรสั่งเป็นอย่างอื่น
+คำขอรับชำระหนี้ของเจ้าหนี้รายใด ถ้ามีผู้โต้แย้ง ให้เจ้าพนักงานพิทักษ์ทรัพย์สอบสวนแล้วมีคำสั่งอย่างหนึ่งอย่างใด ดังต่อไปนี้
+(๑) ให้ยกคำขอรับชำระหนี้
+(๒) อนุญาตให้ได้รับชำระหนี้เต็มจำนวน
+(๓) อนุญาตให้ได้รับชำระหนี้บางส่วน
+การคัดค้านคำสั่งของเจ้าพนักงานพิทักษ์ทรัพย์ตามวรรคหนึ่งหรือวรรคสอง ผู้มีส่วนได้เสียอาจยื่นคำร้องคัดค้านต่อศาลได้ภายในกำหนดสิบสี่วันนับแต่วันที่ทราบคำสั่งของเจ้าพนักงานพิทักษ์ทรัพย์
+การพิจารณาและวินิจฉัยชี้ขาดคำร้องคัดค้านตามวรรคสาม ให้ศาลมีอำนาจเรียกสำนวนคำขอรับชำระหนี้มาตรวจและสั่งให้เจ้าพนักงานพิทักษ์ทรัพย์ทำคำชี้แจงในเรื่องที่เป็นปัญหาตามที่เห็นสมควรได้ หากศาลเห็นสมควรไต่สวนพยานหลักฐานเพิ่มเติม ก็ให้ดำเนินการไต่สวนโดยเร็วเท่าที่จำเป็น`,
+'B109':`มาตรา ๑๐๙  ทรัพย์สินดังต่อไปนี้ ให้ถือว่าเป็นทรัพย์สินในคดีล้มละลายอันอาจแบ่งแก่เจ้าหนี้ได้
+(๑) ทรัพย์สินทั้งหลายอันลูกหนี้มีอยู่ในเวลาเริ่มต้นแห่งการล้มละลาย รวมทั้งสิทธิเรียกร้องเหนือทรัพย์สินของบุคคลอื่น เว้นแต่
+ก. เครื่องใช้สอยส่วนตัวอันจำเป็นแก่การดำรงชีพ ซึ่งลูกหนี้รวมทั้งคู่สมรสและบุตรผู้เยาว์ของลูกหนี้ จำเป็นต้องใช้ตามสมควรแก่ฐานานุรูป และ
+ข. สัตว์ พืชพันธุ์ เครื่องมือและสิ่งของสำหรับใช้ในการประกอบอาชีพของลูกหนี้ราคารวมกันไม่เกินหนึ่งแสนบาท
+(๒) ทรัพย์สินซึ่งลูกหนี้ได้มาภายหลังเวลาเริ่มต้นแห่งการล้มละลายจนถึงเวลาปลดจากล้มละลาย
+(๓) สิ่งของซึ่งอยู่ในครอบครองหรืออำนาจสั่งการหรือสั่งจำหน่ายของลูกหนี้ ในทางการค้าหรือธุรกิจของลูกหนี้ ด้วยความยินยอมของเจ้าของอันแท้จริง โดยพฤติการณ์ซึ่งทำให้เห็นว่าลูกหนี้เป็นเจ้าของในขณะที่มีการขอให้ลูกหนี้นั้นล้มละลาย`,
+'B123':`มาตรา ๑๒๓  ทรัพย์สินซึ่งเจ้าพนักงานพิทักษ์ทรัพย์รวบรวมได้มา เมื่อลูกหนี้ล้มละลายแล้ว เจ้าพนักงานพิทักษ์ทรัพย์มีอำนาจขายตามวิธีที่สะดวกและเป็นผลดีที่สุด
+การขายโดยวิธีอื่นนอกจากการขายทอดตลาดนั้น ต้องได้รับความเห็นชอบของกรรมการเจ้าหนี้ เว้นแต่ทรัพย์สินที่เป็นของเสียง่ายหรือถ้าหน่วงช้าไว้จะเสียหาย หรือค่าใช้จ่ายจะเกินส่วนกับค่าของทรัพย์สินนั้น
+ผู้ได้รับโอนทรัพย์สินจากเจ้าพนักงานพิทักษ์ทรัพย์ในการขายหรือการแบ่ง ไม่ต้องรับผิดในค่าภาษีอากรหรือจังกอบสำหรับปีก่อนที่ได้รับโอน`,
+'B124':`มาตรา ๑๒๔  ทรัพย์สินซึ่งเหลือจากที่กันไว้สำหรับค่าธรรมเนียมและค่าใช้จ่ายนั้น เจ้าพนักงานพิทักษ์ทรัพย์ต้องจัดการแบ่งในระหว่างเจ้าหนี้โดยเร็ว
+การแบ่งทรัพย์สินต้องกระทำทุกระยะเวลาไม่เกินหกเดือนนับแต่วันที่ศาลพิพากษาให้ลูกหนี้ล้มละลาย เว้นแต่ศาลจะอนุญาตให้ขยายเวลาต่อไปโดยมีเหตุสมควร`,
+'B135':`มาตรา ๑๓๕  เมื่อผู้มีส่วนได้เสียหรือเจ้าพนักงานพิทักษ์ทรัพย์มีคำขอ ศาลมีอำนาจสั่งยกเลิกการล้มละลายได้ ถ้าปรากฏเหตุอย่างหนึ่งอย่างใด ดังต่อไปนี้
+(๑) เจ้าพนักงานพิทักษ์ทรัพย์ไม่อาจดำเนินการให้ได้ผลเพื่อประโยชน์แก่เจ้าหนี้ทั้งหลาย เพราะเจ้าหนี้ผู้เป็นโจทก์ไม่ช่วยหรือยอมเสียค่าธรรมเนียมหรือค่าใช้จ่ายหรือวางเงินประกันตามที่เจ้าพนักงานพิทักษ์ทรัพย์เรียกร้อง และไม่มีเจ้าหนี้อื่นสามารถและเต็มใจกระทำการดังกล่าวแล้ว ภายในกำหนดเวลาหนึ่งเดือนนับแต่วันที่เจ้าหนี้ผู้เป็นโจทก์ได้ขัดขืนหรือละเลยนั้น
+(๒) ลูกหนี้ไม่ควรถูกพิพากษาให้ล้มละลาย
+(๓) หนี้สินของบุคคลล้มละลายได้ชำระเต็มจำนวนแล้ว
+ถ้าลูกหนี้ปฏิเสธหนี้สินรายใด แต่ลูกหนี้ยอมทำสัญญาและให้ประกันต่อศาลว่าจะใช้เงินให้เต็มจำนวนกับค่าธรรมเนียมด้วยก็ดี หรือถ้าหาตัวเจ้าหนี้ไม่พบ แต่ลูกหนี้ได้นำเงินเต็มจำนวนมาวางต่อศาลก็ดี ให้ถือว่าหนี้สินรายนั้นได้ชำระเต็มจำนวนแล้ว
+(๔) เมื่อเจ้าพนักงานพิทักษ์ทรัพย์ได้แบ่งทรัพย์ครั้งที่สุด หรือไม่มีทรัพย์สินจะแบ่งให้แก่เจ้าหนี้แล้ว ต่อแต่นั้นมาภายในกำหนดเวลาสิบปี เจ้าพนักงานพิทักษ์ทรัพย์ไม่อาจรวบรวมทรัพย์สินของบุคคลล้มละลายได้อีก และไม่มีเจ้าหนี้มาขอให้เจ้าพนักงานพิทักษ์ทรัพย์จัดการรวบรวมทรัพย์สินของบุคคลล้มละลาย`,
+'B146':`มาตรา ๑๔๖  ถ้าบุคคลล้มละลาย เจ้าหนี้ หรือบุคคลใดได้รับความเสียหายโดยการกระทำหรือคำวินิจฉัยของเจ้าพนักงานพิทักษ์ทรัพย์ บุคคลนั้นอาจยื่นคำขอโดยทำเป็นคำร้องต่อศาลภายในกำหนดเวลาสิบสี่วันนับแต่วันที่ได้ทราบการกระทำหรือคำวินิจฉัยนั้น ศาลมีอำนาจสั่งยืนตาม กลับ หรือแก้ไข หรือสั่งประการใดตามที่เห็นสมควร`,
+'C24':`มาตรา ๒๔  การอุทธรณ์คำพิพากษาหรือคำสั่งของศาลล้มละลาย ให้อุทธรณ์ไปยังศาลอุทธรณ์คดีชำนัญพิเศษตามบทบัญญัติแห่งพระราชบัญญัตินี้ แต่ในกรณีที่ไม่มีบทบัญญัติแห่งพระราชบัญญัตินี้ใช้บังคับ ให้นำบทบัญญัติแห่งประมวลกฎหมายวิธีพิจารณาความแพ่งหรือประมวลกฎหมายวิธีพิจารณาความอาญา แล้วแต่กรณี มาใช้บังคับโดยอนุโลม`,
+'L10':`มาตรา ๑๐  เพื่อคุ้มครองประโยชน์ของประชาชนผู้ให้กู้ยืมเงิน ให้พนักงานอัยการมีอำนาจฟ้องผู้กู้ยืมเงินที่เป็นผู้ต้องหาว่ากระทำความผิดตามมาตรา ๔ หรือมาตรา ๕ เป็นบุคคลล้มละลายได้ เมื่อ
+(๑) เป็นผู้มีหนี้สินล้นพ้นตัว หรือมีสินทรัพย์ไม่พอชำระหนี้สินได้
+(๒) เป็นหนี้ผู้ให้กู้ยืมเงินรายหนึ่งหรือหลายรายเป็นจำนวนไม่น้อยกว่าหนึ่งแสนบาท และ
+(๓) หนี้นั้นอาจกำหนดจำนวนได้โดยแน่นอน ไม่ว่าหนี้นั้นจะถึงกำหนดชำระโดยพลันหรือในอนาคตก็ตาม
+การฟ้องคดีล้มละลายตามวรรคหนึ่ง ให้ดำเนินกระบวนพิจารณาไปตามกฎหมายว่าด้วยการล้มละลาย โดยให้ถือว่าพนักงานอัยการมีฐานะและสิทธิหน้าที่เสมือนเจ้าหนี้ผู้เป็นโจทก์ และให้ได้รับยกเว้นค่าธรรมเนียม ค่าฤชาธรรมเนียม หรือการต้องวางเงินประกันต่าง ๆ ตามกฎหมายดังกล่าว
+ในการพิจารณาคดีล้มละลาย ถ้าศาลพิจารณาได้ความจริงตามวรรคหนึ่ง ให้ศาลมีคำสั่งพิทักษ์ทรัพย์ลูกหนี้เด็ดขาด
+ในการพิพากษาคดีล้มละลายตามมาตรานี้ ให้ศาลมีอำนาจกำหนดหลักเกณฑ์เกี่ยวกับส่วนแบ่งทรัพย์สินของเจ้าหนี้ในลำดับ (๘) ของมาตรา ๑๓๐ แห่งพระราชบัญญัติล้มละลาย พุทธศักราช ๒๔๘๓ เพื่อให้เกิดความเป็นธรรมแก่เจ้าหนี้ทั้งหลาย โดยให้คำนึงถึงผลประโยชน์ตอบแทนที่เจ้าหนี้ผู้ให้กู้ยืมเงินแต่ละรายได้รับมาแล้วก่อนมีการดำเนินคดีล้มละลายประกอบด้วย`,
+'T58':`มาตรา ๕๘  ถ้าลูกหนี้ ผู้บริหารของลูกหนี้ และผู้ค้ำประกัน ถ้าหากมี ได้ให้ความร่วมมือกับ บสท. ในการปรับโครงสร้างหนี้ และได้มีการชำระหนี้ตามที่ได้ปรับโครงสร้างแล้วทั้งหมด ให้ลูกหนี้และผู้ค้ำประกันเป็นอันหลุดพ้นจากหนี้นั้น
+ในการปรับโครงสร้างหนี้ และผลจากการปรับโครงสร้างหนี้ ลูกหนี้ได้รับการผ่อนระยะเวลาการชำระหนี้ ให้ลูกหนี้ดำเนินการชำระหนี้ต่อไปตามหลักเกณฑ์ วิธีการและเงื่อนไขที่ บสท. กำหนด และในขณะใดขณะหนึ่ง ถ้าลูกหนี้ได้ให้หลักประกันอื่นตามสมควรแล้ว ผู้ค้ำประกันเป็นอันหลุดพ้นจากหนี้ที่ยังค้างชำระอยู่นั้น การผ่อนชำระหนี้ดังกล่าว บสท. อาจโอนหรือมอบหมายให้บุคคลอื่นรับชำระหนี้ต่อไปก็ได้
+ถ้าได้มีการชำระหนี้แต่เพียงบางส่วน และลูกหนี้ไม่มีทรัพย์สินอื่นใดที่จะนำมาชำระหนี้ได้อีก หากผู้ค้ำประกันได้ยอมตนชำระหนี้ส่วนที่เหลือไม่น้อยกว่าสองในสามหรือในจำนวนที่น้อยกว่านั้น ตามที่คณะกรรมการบริหารกำหนด ให้ลูกหนี้และผู้ค้ำประกันเป็นอันหลุดพ้นจากหนี้นั้น
+ถ้าลูกหนี้หรือผู้ค้ำประกันไม่ให้ความร่วมมือกับ บสท. ในการปรับโครงสร้างหนี้ตามที่ บสท. สั่งโดยที่ตนอยู่ในฐานะที่จะดำเนินการได้ หรือยักย้ายถ่ายเทหรือปิดบังซ่อนเร้นทรัพย์สินของตน ให้ บสท. ดำเนินการยื่นคำร้องต่อศาลเพื่อสั่งพิทักษ์ทรัพย์เด็ดขาดของลูกหนี้หรือผู้ค้ำประกัน แล้วแต่กรณี โดยไม่ต้องดำเนินการไต่สวน และให้ศาลและเจ้าพนักงานพิทักษ์ทรัพย์ดำเนินการตามกฎหมายว่าด้วยล้มละลายต่อไปโดยเร็ว`,
+'B90/1':`มาตรา ๙๐/๑  ในหมวดนี้ เว้นแต่ข้อความจะแสดงให้เห็นเป็นอย่างอื่น
+“เจ้าหนี้” หมายความว่า เจ้าหนี้มีประกันหรือเจ้าหนี้ไม่มีประกัน
+“ลูกหนี้” หมายความว่า ลูกหนี้ที่เป็นบริษัทจำกัด บริษัทมหาชนจำกัด หรือนิติบุคคลอื่นตามที่กำหนดไว้ในกฎกระทรวง
+“คำร้องขอ” หมายความว่า คำร้องขอให้ศาลมีคำสั่งให้ฟื้นฟูกิจการ
+“ผู้ร้องขอ” หมายความว่า ผู้ยื่นคำร้องขอให้ศาลมีคำสั่งให้ฟื้นฟูกิจการ
+“แผน” หมายความว่า แผนฟื้นฟูกิจการ
+“ผู้ถือหุ้นของลูกหนี้” หมายความว่า ผู้ถือหุ้นของบริษัทจำกัด หรือบริษัทมหาชนจำกัดซึ่งเป็นลูกหนี้ และหมายความรวมถึงผู้มีส่วนได้เสียในนิติบุคคลอื่นซึ่งเป็นลูกหนี้ทำนองเดียวกับผู้ถือหุ้น
+“ผู้ทำแผน” หมายความว่า ผู้จัดทำแผนฟื้นฟูกิจการ
+“ผู้บริหารแผน” หมายความว่า ผู้จัดการกิจการและทรัพย์สินของลูกหนี้ตามแผนฟื้นฟูกิจการ
+“ผู้บริหารของลูกหนี้” หมายความว่า กรรมการ ผู้จัดการ หรือผู้มีอำนาจดำเนินกิจการของลูกหนี้อยู่ในวันที่ศาลมีคำสั่งให้ฟื้นฟูกิจการ
+“ผู้บริหารชั่วคราว” หมายความว่า ผู้บริหารของลูกหนี้หรือบุคคลอื่นที่ศาลสั่งให้มีอำนาจจัดการกิจการและทรัพย์สินของลูกหนี้ชั่วคราวในระหว่างที่ศาลมีคำสั่งให้ฟื้นฟูกิจการแต่ยังไม่มีการตั้งผู้ทำแผน`,
+'B90/2':`มาตรา ๙๐/๒  เจ้าหนี้หรือลูกหนี้หรือหน่วยงานของรัฐตามมาตรา ๙๐/๔ อาจร้องขอให้มีการฟื้นฟูกิจการของลูกหนี้ได้ตามบทบัญญัติแห่งหมวดนี้ ไม่ว่าลูกหนี้จะถูกฟ้องให้ล้มละลายแล้วหรือไม่
+กระบวนพิจารณาส่วนใดที่มิได้บัญญัติไว้ในหมวดนี้โดยเฉพาะ ให้นำบทบัญญัติในหมวดอื่นแห่งพระราชบัญญัตินี้มาใช้บังคับโดยอนุโลม`,
+'B90/3':`มาตรา ๙๐/๓  เมื่อลูกหนี้มีหนี้สินล้นพ้นตัวหรือไม่สามารถที่จะชำระหนี้ตามกำหนดได้ และเป็นหนี้เจ้าหนี้คนเดียวหรือหลายคนรวมกันเป็นจำนวนแน่นอนไม่น้อยกว่าสิบล้านบาท ไม่ว่าหนี้นั้นจะถึงกำหนดชำระโดยพลันหรือในอนาคตก็ตาม ถ้ามีเหตุอันสมควรและมีช่องทางที่จะฟื้นฟูกิจการของลูกหนี้ บุคคลตามมาตรา ๙๐/๔ อาจยื่นคำร้องขอต่อศาลให้มีการฟื้นฟูกิจการได้`,
+'B90/4':`มาตรา ๙๐/๔  ภายใต้บังคับมาตรา ๙๐/๕ บุคคลซึ่งมีสิทธิยื่นคำร้องขอต่อศาลให้ฟื้นฟูกิจการได้แก่บุคคลดังต่อไปนี้
+(๑) เจ้าหนี้ซึ่งอาจเป็นคนเดียวหรือหลายคนรวมกันและมีจำนวนหนี้แน่นอนไม่น้อยกว่าสิบล้านบาท
+(๒) ลูกหนี้ซึ่งมีลักษณะตามมาตรา ๙๐/๓
+(๓) ธนาคารแห่งประเทศไทย ในกรณีที่ลูกหนี้ตามมาตรา ๙๐/๓ เป็นธนาคารพาณิชย์ บริษัทเงินทุน บริษัทเงินทุนหลักทรัพย์ หรือบริษัทเครดิตฟองซิเอร์
+(๔) สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ ในกรณีที่ลูกหนี้ตามมาตรา ๙๐/๓ เป็นบริษัทหลักทรัพย์
+(๕) กรมการประกันภัย ในกรณีที่ลูกหนี้ตามมาตรา ๙๐/๓ เป็นบริษัทประกันวินาศภัยหรือบริษัทประกันชีวิต
+(๖) หน่วยงานของรัฐที่มีอำนาจหน้าที่กำกับดูแลการประกอบกิจการของลูกหนี้ตามมาตรา ๙๐/๓ ซึ่งเป็นนิติบุคคล หน่วยงานของรัฐและลูกหนี้ดังกล่าวให้เป็นไปตามที่กำหนดในกฎกระทรวง
+เจ้าหนี้ของลูกหนี้ตาม (๓) (๔) (๕) หรือ (๖) หรือลูกหนี้นั้นเอง จะยื่นคำร้องขอตามมาตรา ๙๐/๓ ด้วยตนเองได้เมื่อได้รับความยินยอมเป็นหนังสือจากธนาคารแห่งประเทศไทย สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ กรมการประกันภัย หรือหน่วยงานของรัฐตาม (๖) แล้วแต่กรณี
+การขอความยินยอม ให้เป็นไปตามหลักเกณฑ์ วิธีการ และเงื่อนไขที่หน่วยงานตามวรรคสองประกาศกำหนด
+เมื่อธนาคารแห่งประเทศไทย สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ กรมการประกันภัย หรือหน่วยงานของรัฐตาม (๖) แล้วแต่กรณี ได้รับคำขอความยินยอม ให้หน่วยงานนั้นแจ้งผลการพิจารณาให้ผู้ขอทราบภายในสิบห้าวันนับตั้งแต่วันที่ได้รับคำขอ ในกรณีที่ไม่ให้ความยินยอมให้แจ้งเหตุผลโดยย่อ และให้ผู้ขอมีสิทธิยื่นอุทธรณ์ต่อรัฐมนตรีผู้กำกับดูแลหน่วยงานนั้นภายในเจ็ดวันนับตั้งแต่วันที่ได้รับแจ้งผลการพิจารณา ให้รัฐมนตรีวินิจฉัยอุทธรณ์ให้เสร็จสิ้นภายในสิบห้าวันนับตั้งแต่วันที่ได้รับอุทธรณ์ คำวินิจฉัยของรัฐมนตรีให้เป็นที่สุด`,
+'B90/5':`มาตรา ๙๐/๕  บุคคลตามมาตรา ๙๐/๔ จะยื่นคำร้องขอให้มีการฟื้นฟูกิจการของลูกหนี้ไม่ได้ ในกรณีดังต่อไปนี้
+(๑) ศาลได้มีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาด
+(๒) ศาลหรือนายทะเบียนได้มีคำสั่งให้เลิกหรือเพิกถอนทะเบียนนิติบุคคลที่เป็นลูกหนี้ หรือมีการจดทะเบียนเลิกนิติบุคคลนั้น หรือนิติบุคคลที่เป็นลูกหนี้ต้องเลิกกันด้วยเหตุอื่น  ทั้งนี้ ไม่ว่าการชำระบัญชีของนิติบุคคลดังกล่าวจะเสร็จแล้วหรือไม่
+(๓) ศาลได้เคยมีคำสั่งยกคำร้องขอ ยกเลิกคำสั่งให้ฟื้นฟูกิจการ หรือยกเลิกการฟื้นฟูกิจการของลูกหนี้ ตามความในหมวดนี้ ภายในระยะเวลาหกเดือนก่อนยื่นคำร้องขอ`,
+'B90/6':`มาตรา ๙๐/๖  คำร้องขอของบุคคลตามมาตรา ๙๐/๔ เพื่อให้ศาลมีคำสั่งให้ฟื้นฟูกิจการจะต้องแสดงโดยชัดแจ้งถึง
+(๑) ความมีหนี้สินล้นพ้นตัวของลูกหนี้หรือไม่สามารถที่จะชำระหนี้ตามกำหนดได้
+(๒) รายชื่อและที่อยู่ของเจ้าหนี้คนเดียวหรือหลายคนที่ลูกหนี้เป็นหนี้อยู่รวมกันเป็นจำนวนไม่น้อยกว่าสิบล้านบาท
+(๓) เหตุอันสมควรและช่องทางที่จะฟื้นฟูกิจการ
+(๔) ชื่อและคุณสมบัติของผู้ทำแผน
+(๕) หนังสือยินยอมของผู้ทำแผน
+ผู้ทำแผนอาจเป็นบุคคลธรรมดา นิติบุคคล คณะบุคคล เจ้าหนี้หรือผู้บริหารของลูกหนี้ก็ได้
+ถ้าเจ้าหนี้เป็นผู้ร้องขอ จะต้องแนบรายชื่อและที่อยู่ของเจ้าหนี้อื่นเท่าที่ทราบมาพร้อมคำร้องขอ
+ถ้าลูกหนี้เป็นผู้ร้องขอ จะต้องแนบบัญชีแสดงรายการทรัพย์สินและหนี้สินทั้งหมดที่มีอยู่ รายชื่อและที่อยู่โดยชัดแจ้งของเจ้าหนี้ทั้งหลายมาพร้อมคำร้องขอ`,
+'B90/7':`มาตรา ๙๐/๗  ในการร้องขอฟื้นฟูกิจการ ผู้ร้องขอต้องชำระค่าขึ้นศาลหนึ่งพันบาทและต้องวางเงินประกันค่าใช้จ่ายที่ผู้ร้องขอต้องรับผิดชอบในการขอฟื้นฟูกิจการไว้ต่อศาลเป็นจำนวนห้าหมื่นบาทในขณะยื่นคำร้องขอ หากค่าใช้จ่ายนั้นไม่เพียงพอ ศาลจะมีคำสั่งให้ผู้ร้องขอวางเงินประกันค่าใช้จ่ายเพิ่มขึ้นตามจำนวนที่เห็นสมควรก็ได้
+ในกรณีที่ผู้ร้องขอไม่ยอมวางเงินประกันเพิ่มตามวรรคหนึ่ง ถ้าศาลยังไม่มีคำสั่งให้ฟื้นฟูกิจการ ให้ถือว่าผู้ร้องขอทิ้งคำร้องขอ แต่ถ้าศาลได้มีคำสั่งให้ฟื้นฟูกิจการแล้ว ให้เจ้าพนักงานพิทักษ์ทรัพย์เรียกประชุมเจ้าหนี้ทั้งหลายและธนาคารแห่งประเทศไทย หรือสำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ หรือกรมการประกันภัย หรือหน่วยงานของรัฐที่มีอำนาจหน้าที่กำกับดูแลการประกอบกิจการของลูกหนี้ตามมาตรา ๙๐/๓ ซึ่งได้ให้ความยินยอมตามมาตรา ๙๐/๔ แล้วแต่กรณี เพื่อแต่งตั้งเจ้าหนี้อื่นหรือลูกหนี้หรือผู้ให้ความยินยอมเป็นผู้ร้องขอแทนต่อไปโดยเร็วที่สุด ถ้าไม่มีผู้ร้องขอแทนหรือมีแต่ไม่วางเงินประกันดังกล่าวภายในกำหนดหนึ่งเดือนนับแต่วันที่ผู้ร้องขอไม่ยอมวางเงินประกันดังกล่าวตามคำสั่งศาล ให้ศาลมีคำสั่งยกเลิกคำสั่งให้ฟื้นฟูกิจการและให้จำหน่ายคดีออกจากสารบบความ
+ในกรณีที่เจ้าหนี้ ธนาคารแห่งประเทศไทย สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ กรมการประกันภัย หรือหน่วยงานของรัฐตามมาตรา ๙๐/๔ (๖) แล้วแต่กรณี เป็นผู้ร้องขอ ให้ผู้ทำแผนชำระค่าใช้จ่ายดังกล่าวจากทรัพย์สินของลูกหนี้คืนให้แก่ผู้ร้องขอภายหลังที่ศาลมีคำสั่งให้ฟื้นฟูกิจการแล้วโดยไม่ชักช้า
+ในการดำเนินกระบวนพิจารณาเพื่อฟื้นฟูกิจการ ให้ถือว่าธนาคารแห่งประเทศไทย สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ กรมการประกันภัย หรือหน่วยงานของรัฐตามมาตรา ๙๐/๔ (๖) แล้วแต่กรณี มีฐานะเช่นเดียวกับเจ้าหนี้`,
+'B90/9':`มาตรา ๙๐/๙  เมื่อศาลสั่งรับคำร้องขอแล้ว ให้ดำเนินการไต่สวนเป็นการด่วนและให้ศาลประกาศคำสั่งรับคำร้องขอและวันเวลานัดไต่สวนในหนังสือพิมพ์รายวันที่แพร่หลายอย่างน้อยหนึ่งฉบับไม่น้อยกว่าสองครั้งห่างกันไม่เกินเจ็ดวัน กับให้ส่งสำเนาคำร้องขอแก่เจ้าหนี้ทั้งหลายเท่าที่ทราบและแก่นายทะเบียนหุ้นส่วนบริษัทหรือนายทะเบียนนิติบุคคลที่เกี่ยวข้อง เพื่อนายทะเบียนจะได้จดแจ้งคำสั่งศาลไว้ในทะเบียน และให้ส่งให้แก่ธนาคารแห่งประเทศไทย สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ กรมการประกันภัย หรือหน่วยงานของรัฐตามมาตรา ๙๐/๔ (๖) แล้วแต่กรณีด้วย  ทั้งนี้ ให้ส่งก่อนวันนัดไต่สวนไม่น้อยกว่าเจ็ดวัน
+ถ้าเจ้าหนี้เป็นผู้ร้องขอ ให้ผู้ร้องขอนำส่งสำเนาคำร้องขอให้ลูกหนี้ทราบก่อนวันนัดไต่สวนไม่น้อยกว่าเจ็ดวัน และให้ลูกหนี้ยื่นบัญชีแสดงรายการทรัพย์สินและหนี้สินทั้งหมดที่มีอยู่ รายชื่อและที่อยู่โดยชัดแจ้งของเจ้าหนี้ทั้งหลายต่อศาลก่อนวันนัดไต่สวนด้วย
+ลูกหนี้หรือเจ้าหนี้อาจยื่นคำคัดค้านก่อนวันนัดไต่สวนนัดแรกไม่น้อยกว่าสามวัน ในกรณีที่เป็นการคัดค้านผู้ทำแผน ลูกหนี้หรือเจ้าหนี้จะเสนอชื่อบุคคลอื่นเป็นผู้ทำแผนด้วยหรือไม่ก็ได้ การเสนอชื่อผู้ทำแผนต้องเสนอหนังสือยินยอมของผู้ได้รับการเสนอชื่อเป็นผู้ทำแผนด้วย
+ในกรณีที่ลูกหนี้ถูกพิทักษ์ทรัพย์ชั่วคราว ให้ผู้ร้องขอนำส่งสำเนาคำร้องขอแก่เจ้าพนักงานพิทักษ์ทรัพย์ด้วย`,
+'B90/10':`มาตรา ๙๐/๑๐  ในการไต่สวนคำร้องขอ ศาลต้องไต่สวนเอาความจริงตามที่บัญญัติไว้ในมาตรา ๙๐/๓ ถ้าได้ความจริงและมีเหตุอันสมควรที่จะฟื้นฟูกิจการ ทั้งผู้ร้องขอยื่นคำร้องขอโดยสุจริต ให้ศาลมีคำสั่งให้ฟื้นฟูกิจการ มิฉะนั้นให้มีคำสั่งยกคำร้องขอ
+ในกรณีที่ไม่มีผู้คัดค้านคำร้องขอ ถ้าศาลเห็นสมควรจะงดการไต่สวนและมีคำสั่งให้ฟื้นฟูกิจการก็ได้`,
+'B90/12':`มาตรา ๙๐/๑๒  ภายใต้บังคับมาตรา ๙๐/๑๓ และมาตรา ๙๐/๑๔ นับแต่วันที่ศาลมีคำสั่งรับคำร้องขอไว้เพื่อพิจารณาจนถึงวันครบกำหนดระยะเวลาดำเนินการตามแผน หรือวันที่ดำเนินการเป็นผลสำเร็จตามแผนหรือวันที่ศาลมีคำสั่งยกคำร้องขอ หรือจำหน่ายคดีหรือยกเลิกคำสั่งให้ฟื้นฟูกิจการหรือยกเลิกการฟื้นฟูกิจการหรือพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาดตามความในหมวดนี้
+(๑) ห้ามมิให้ฟ้องหรือร้องขอให้ศาลพิพากษาหรือสั่งให้เลิกนิติบุคคลที่เป็นลูกหนี้ ถ้ามีการฟ้องหรือร้องขอคดีดังกล่าวไว้ก่อนแล้ว ให้ศาลงดการพิจารณาคดีนั้นไว้
+(๒) ห้ามมิให้นายทะเบียนมีคำสั่งให้เลิกหรือจดทะเบียนเลิกนิติบุคคลที่เป็นลูกหนี้และห้ามมิให้นิติบุคคลนั้นเลิกกันโดยประการอื่น
+(๓) ห้ามมิให้ธนาคารแห่งประเทศไทย สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ กรมการประกันภัย หรือหน่วยงานของรัฐตามมาตรา ๙๐/๔ (๖) แล้วแต่กรณี สั่งให้เพิกถอนใบอนุญาตประกอบกิจการของลูกหนี้หรือสั่งให้ลูกหนี้หยุดประกอบกิจการ เว้นแต่จะได้รับอนุญาตจากศาลที่รับคำร้องขอ
+(๔) ห้ามมิให้ฟ้องลูกหนี้เป็นคดีแพ่งเกี่ยวกับทรัพย์สินของลูกหนี้หรือเสนอข้อพิพาทที่ลูกหนี้อาจต้องรับผิดหรือได้รับความเสียหายให้อนุญาโตตุลาการชี้ขาด ถ้ามูลแห่งหนี้นั้นเกิดขึ้นก่อนวันที่ศาลมีคำสั่งเห็นชอบด้วยแผน และห้ามมิให้ฟ้องลูกหนี้เป็นคดีล้มละลาย ในกรณีที่มีการฟ้องคดีหรือเสนอข้อพิพาทให้อนุญาโตตุลาการชี้ขาดไว้ก่อนแล้ว ให้งดการพิจารณาไว้ เว้นแต่ศาลที่รับคำร้องขอจะมีคำสั่งเป็นอย่างอื่น
+(๕) ห้ามมิให้เจ้าหนี้ตามคำพิพากษาบังคับคดีแก่ทรัพย์สินของลูกหนี้ ถ้ามูลแห่งหนี้ตามคำพิพากษานั้นเกิดขึ้นก่อนวันที่ศาลมีคำสั่งเห็นชอบด้วยแผน ในกรณีที่ได้ดำเนินการบังคับคดีไว้ก่อนแล้วให้ศาลงดการบังคับคดีนั้นไว้ เว้นแต่ศาลที่รับคำร้องขอจะมีคำสั่งเป็นอย่างอื่น หรือการบังคับคดีได้สำเร็จบริบูรณ์แล้วก่อนที่เจ้าพนักงานบังคับคดีจะทราบว่าได้มีการยื่นคำร้องขอ หรือการบังคับคดีตามคำพิพากษาให้ลูกหนี้ส่งมอบทรัพย์เฉพาะสิ่งเสร็จก่อนวันดังกล่าวนั้น
+ในกรณีที่ทรัพย์สินที่ยึดหรืออายัดไว้เป็นของเสียง่าย หรือถ้าหน่วงช้าไว้จะเป็นการเสี่ยงต่อความเสียหายหรือค่าใช้จ่ายจะเกินส่วนแห่งค่าของทรัพย์สินนั้น ให้เจ้าพนักงานบังคับคดีขายได้โดยวิธีขายทอดตลาดหรือวิธีอื่นที่สมควร แล้วให้กักเงินไว้ ถ้าศาลมีคำสั่งเห็นชอบด้วยแผนก็ให้เจ้าพนักงานบังคับคดีมอบเงินนั้นแก่ผู้บริหารแผนนำไปใช้จ่ายได้ ถ้าศาลมีคำสั่งยกคำร้องขอหรือจำหน่ายคดีหรือยกเลิกคำสั่งให้ฟื้นฟูกิจการหรือยกเลิกการฟื้นฟูกิจการก็ให้เจ้าพนักงานบังคับคดีจ่ายเงินให้แก่เจ้าหนี้ตามคำพิพากษา แต่ถ้าศาลมีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาดและยังเหลือเงินอยู่ ให้ส่งมอบให้แก่เจ้าพนักงานพิทักษ์ทรัพย์ต่อไป
+(๖) ห้ามมิให้เจ้าหนี้มีประกันบังคับชำระหนี้เอาแก่ทรัพย์สินที่เป็นหลักประกัน เว้นแต่จะได้รับอนุญาตจากศาลที่รับคำร้องขอ หรือเมื่อล่วงพ้นระยะเวลาหนึ่งปีนับแต่วันที่ศาลมีคำสั่งรับคำร้องขอ ระยะเวลาดังกล่าวศาลอาจขยายได้อีกไม่เกินสองครั้ง ครั้งละไม่เกินหกเดือน
+(๗) ห้ามมิให้เจ้าหนี้ซึ่งบังคับชำระหนี้ได้เองตามกฎหมาย ยึดทรัพย์สินหรือขายทรัพย์สินของลูกหนี้
+(๘) ห้ามมิให้เจ้าของทรัพย์สินที่เป็นสาระสำคัญในการดำเนินกิจการของลูกหนี้ตามสัญญาเช่าซื้อ สัญญาซื้อขายหรือสัญญาอื่นที่มีเงื่อนไขหรือเงื่อนเวลาในการโอนกรรมสิทธิ์หรือสัญญาเช่าที่ยังไม่สิ้นกำหนดเวลาที่ได้ตกลงกันไว้ ติดตามและเอาคืนซึ่งทรัพย์สินดังกล่าวที่อยู่ในความครอบครองของลูกหนี้หรือของบุคคลอื่นที่อาศัยสิทธิของลูกหนี้ รวมตลอดจนฟ้องร้องบังคับคดีเกี่ยวกับทรัพย์สินและหนี้ซึ่งเกิดขึ้นจากสัญญาดังกล่าว ถ้ามีการฟ้องคดีดังกล่าวไว้ก่อนแล้ว ให้ศาลงดการพิจารณาคดีนั้นไว้ เว้นแต่ศาลที่รับคำร้องขอจะมีคำสั่งเป็นอย่างอื่น หรือหลังจากวันที่ศาลมีคำสั่งให้ฟื้นฟูกิจการ ลูกหนี้ เจ้าพนักงานพิทักษ์ทรัพย์ ผู้บริหารชั่วคราว ผู้ทำแผน ผู้บริหารแผน หรือผู้บริหารแผนชั่วคราว แล้วแต่กรณี ผิดนัดไม่ชำระค่าเช่าซื้อ ราคา ค่าตอบแทนการใช้ทรัพย์ หรือค่าเช่าตามสัญญา สองคราวติดต่อกัน หรือกระทำผิดสัญญาในข้อที่เป็นสาระสำคัญ
+(๙) ห้ามมิให้ลูกหนี้จำหน่าย จ่าย โอน ให้เช่า ชำระหนี้ ก่อหนี้ หรือกระทำการใด ๆ ที่ก่อให้เกิดภาระในทรัพย์สิน นอกจากเป็นการกระทำที่จำเป็นเพื่อให้การดำเนินการค้าตามปกติของลูกหนี้สามารถดำเนินต่อไปได้ เว้นแต่ศาลที่รับคำร้องขอจะมีคำสั่งเป็นอย่างอื่น
+(๑๐) คำสั่งตามวิธีการชั่วคราวของศาลที่ให้ยึด อายัด ห้ามจำหน่าย จ่าย โอน ทรัพย์สินของลูกหนี้ หรือให้พิทักษ์ทรัพย์ของลูกหนี้ชั่วคราว ซึ่งมีอยู่ก่อนวันที่ศาลมีคำสั่งรับคำร้องขอไว้เพื่อพิจารณานั้น ให้ศาลที่รับคำร้องขอมีอำนาจสั่งให้ระงับผลบังคับไว้ หรือแก้ไขเปลี่ยนแปลงเป็นอย่างหนึ่งอย่างใดตามที่เห็นสมควรก็ได้ แต่ถ้าต่อมาศาลนั้นมีคำสั่งยกคำร้องขอหรือจำหน่ายคดีหรือยกเลิกคำสั่งให้ฟื้นฟูกิจการหรือยกเลิกการฟื้นฟูกิจการก็ให้มีคำสั่งเกี่ยวกับวิธีการชั่วคราวหรือคำสั่งพิทักษ์ทรัพย์ของลูกหนี้ชั่วคราวดังกล่าวตามที่เห็นสมควรต่อไป
+(๑๑) ห้ามมิให้ผู้ประกอบการสาธารณูปโภค เช่น ไฟฟ้า ประปา โทรศัพท์ งดให้บริการแก่ลูกหนี้ เว้นแต่จะได้รับอนุญาตจากศาลที่รับคำร้องขอ หรือหลังจากวันที่ศาลมีคำสั่งให้ฟื้นฟูกิจการ ลูกหนี้ เจ้าพนักงานพิทักษ์ทรัพย์ ผู้บริหารชั่วคราว ผู้ทำแผน ผู้บริหารแผน หรือผู้บริหารแผนชั่วคราว แล้วแต่กรณี ไม่ชำระค่าบริการที่เกิดขึ้นหลังจากวันที่ศาลมีคำสั่งให้ฟื้นฟูกิจการสองคราวติดต่อกัน
+บทบัญญัติในวรรคหนึ่งไม่ห้ามผู้ประกอบการสาธารณูปโภคที่จะมีคำร้องให้ศาลที่รับคำร้องขอมีคำสั่งเพื่อคุ้มครองประโยชน์ของผู้ร้องตามที่ศาลเห็นสมควร
+คำพิพากษาหรือคำสั่งของศาลหรือคำชี้ขาดของอนุญาโตตุลาการที่ขัดหรือแย้งกับบทบัญญัติในอนุมาตราหนึ่งอนุมาตราใดของวรรคหนึ่งไม่มีผลผูกพันลูกหนี้
+การออกคำสั่งของนายทะเบียนหุ้นส่วนบริษัท นายทะเบียนนิติบุคคลที่เกี่ยวข้อง หรือผู้มีอำนาจหน้าที่เกี่ยวกับนิติบุคคลซึ่งเป็นลูกหนี้ การทำนิติกรรม หรือการชำระหนี้ใด ๆ ที่ขัดหรือแย้งกับบทบัญญัติในอนุมาตราหนึ่งอนุมาตราใดของวรรคหนึ่ง การนั้นเป็นโมฆะ`,
+'B90/17':`มาตรา ๙๐/๑๗  ในการพิจารณาตั้งผู้ทำแผน ถ้าลูกหนี้หรือเจ้าหนี้ผู้คัดค้านไม่ได้เสนอบุคคลอื่นเป็นผู้ทำแผนด้วย เมื่อศาลสั่งให้ฟื้นฟูกิจการ ศาลจะมีคำสั่งตั้งบุคคลที่ผู้ร้องขอเสนอเป็นผู้ทำแผนก็ได้ ถ้าศาลเห็นว่าบุคคลที่ผู้ร้องขอเสนอไม่สมควรเป็นผู้ทำแผนก็ดี หรือลูกหนี้ เจ้าหนี้ผู้คัดค้านเสนอบุคคลอื่นเป็นผู้ทำแผนด้วยก็ดี ให้ศาลมีคำสั่งให้เจ้าพนักงานพิทักษ์ทรัพย์เรียกประชุมเจ้าหนี้ทั้งหลายโดยเร็วที่สุดเพื่อพิจารณาเลือกว่าบุคคลใดสมควรเป็นผู้ทำแผน
+ในกรณีที่ลูกหนี้มิได้เสนอผู้ทำแผน มติเลือกผู้ทำแผนต้องเป็นมติของเจ้าหนี้ฝ่ายที่มีจำนวนหนี้ข้างมากซึ่งได้ออกเสียงลงคะแนนในมตินั้น แต่ในกรณีที่ลูกหนี้เสนอผู้ทำแผนด้วย ให้ผู้ทำแผนที่ลูกหนี้เสนอเป็นผู้ทำแผน เว้นแต่จะมีมติของเจ้าหนี้ฝ่ายที่มีจำนวนหนี้ไม่น้อยกว่าสองในสามของจำนวนหนี้ทั้งหมดของเจ้าหนี้ซึ่งได้ออกเสียงลงคะแนนในมตินั้นกำหนดให้บุคคลอื่นเป็นผู้ทำแผน ในการลงมติตามมาตรานี้ ให้เจ้าหนี้มีประกันออกเสียงได้เต็มตามจำนวนหนี้
+ในการประชุมเจ้าหนี้เพื่อพิจารณาเลือกผู้ทำแผน ถ้าที่ประชุมมีมติเลือกผู้ทำแผนได้ และศาลเห็นชอบด้วย ให้ศาลตั้งบุคคลดังกล่าวเป็นผู้ทำแผน หากศาลไม่เห็นชอบด้วย ให้ศาลมีคำสั่งให้เจ้าพนักงานพิทักษ์ทรัพย์เรียกประชุมเจ้าหนี้อีกครั้งหนึ่ง เพื่อเลือกบุคคลหนึ่งบุคคลใดซึ่งเจ้าหนี้หรือลูกหนี้เสนอชื่อเป็นผู้ทำแผน
+ถ้าที่ประชุมเจ้าหนี้ไม่อาจมีมติเลือกผู้ทำแผนได้ ให้เจ้าพนักงานพิทักษ์ทรัพย์เรียกประชุมเจ้าหนี้เพื่อพิจารณาเลือกผู้ทำแผนอีกครั้งหนึ่ง เว้นแต่ในกรณีที่เห็นสมควรศาลจะมีคำสั่งยกเลิกคำสั่งให้ฟื้นฟูกิจการก็ได้
+ในการประชุมเจ้าหนี้ในวรรคสามหรือวรรคสี่ ถ้าที่ประชุมมีมติเลือกผู้ทำแผนได้ ให้ศาลตั้งบุคคลดังกล่าวเป็นผู้ทำแผน เว้นแต่ในกรณีที่มีเหตุผลอันสมควรที่จะไม่ตั้งบุคคลดังกล่าวเป็นผู้ทำแผนหรือที่ประชุมไม่อาจมีมติเลือกผู้ทำแผนได้ ให้ศาลมีคำสั่งยกเลิกคำสั่งให้ฟื้นฟูกิจการ
+ให้เจ้าพนักงานพิทักษ์ทรัพย์รายงานผลของการประชุมเจ้าหนี้ที่พิจารณาเลือกผู้ทำแผนทุกครั้งต่อศาลภายในสามวันนับแต่วันประชุม เพื่อให้ศาลพิจารณาและมีคำสั่งต่อไป
+การเสนอชื่อผู้ทำแผนต่อที่ประชุมเจ้าหนี้ต้องเสนอหนังสือยินยอมของผู้ได้รับการเสนอชื่อเป็นผู้ทำแผนด้วย`,
+'B90/20':`มาตรา ๙๐/๒๐  ในกรณีที่ศาลสั่งให้ฟื้นฟูกิจการแต่ยังไม่มีการตั้งผู้ทำแผน ให้อำนาจหน้าที่ในการจัดการกิจการและทรัพย์สินของผู้บริหารของลูกหนี้สิ้นสุดลง ให้ศาลมีคำสั่งตั้งบุคคลใดบุคคลหนึ่งหรือหลายคนหรือผู้บริหารของลูกหนี้เป็นผู้บริหารชั่วคราวมีอำนาจหน้าที่จัดการกิจการและทรัพย์สินของลูกหนี้ต่อไปภายใต้การกำกับดูแลของเจ้าพนักงานพิทักษ์ทรัพย์จนกว่าจะมีการตั้งผู้ทำแผน ในระหว่างที่ไม่สามารถมีคำสั่งตั้งผู้บริหารชั่วคราวได้ ให้เจ้าพนักงานพิทักษ์ทรัพย์มีอำนาจจัดการกิจการและทรัพย์สินของลูกหนี้ชั่วคราว
+ในการกำกับดูแลนั้น เจ้าพนักงานพิทักษ์ทรัพย์จะกำหนดอำนาจหน้าที่ รวมทั้งสั่งให้ผู้บริหารชั่วคราวทำคำชี้แจงในเรื่องบัญชี เรื่องการเงินหรือเรื่องใด ๆ เกี่ยวกับการจัดการกิจการและทรัพย์สิน หรือจะสั่งให้กระทำหรือมิให้กระทำการใด ๆ ตามที่เห็นสมควรก็ได้
+เมื่อศาลเห็นสมควรหรือเมื่อเจ้าพนักงานพิทักษ์ทรัพย์มีคำขอ ให้ศาลมีอำนาจสั่งให้ผู้บริหารชั่วคราวพ้นจากอำนาจหน้าที่ ในกรณีเช่นนี้ศาลจะสั่งตั้งผู้บริหารชั่วคราวใหม่ขึ้นทำหน้าที่ก็ได้ ถ้าศาลไม่มีคำสั่งตั้งผู้บริหารชั่วคราวใหม่ ก็ให้เจ้าพนักงานพิทักษ์ทรัพย์มีอำนาจจัดการกิจการและทรัพย์สินของลูกหนี้ชั่วคราวไปตามวรรคหนึ่ง
+ให้ศาลแจ้งคำสั่งให้ฟื้นฟูกิจการและคำสั่งตั้งหรือให้ผู้บริหารชั่วคราวพ้นจากอำนาจหน้าที่ให้เจ้าพนักงานพิทักษ์ทรัพย์ทราบ และให้เจ้าพนักงานพิทักษ์ทรัพย์โฆษณาคำสั่งให้ฟื้นฟูกิจการในราชกิจจานุเบกษาและหนังสือพิมพ์รายวันที่แพร่หลายไม่น้อยกว่าสองฉบับ และแจ้งคำสั่งดังกล่าวไปยังนายทะเบียนหุ้นส่วนบริษัทหรือนายทะเบียนนิติบุคคลที่เกี่ยวข้องโดยด่วน เพื่อนายทะเบียนจะได้จดแจ้งคำสั่งศาลไว้ในทะเบียนและแจ้งไปยังธนาคารแห่งประเทศไทย สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ กรมการประกันภัย หรือหน่วยงานของรัฐตามมาตรา ๙๐/๔ (๖) แล้วแต่กรณี เพื่อทราบด้วย`,
+'B90/22':`มาตรา ๙๐/๒๒  เจ้าหนี้ที่มีสิทธิออกเสียงในที่ประชุมเจ้าหนี้เพื่อพิจารณาเลือกผู้ทำแผนต้องเป็นเจ้าหนี้ที่อาจขอรับชำระหนี้ในการฟื้นฟูกิจการได้ และลูกหนี้ได้ก่อนิติสัมพันธ์ดังกล่าวนั้นขึ้นก่อนศาลมีคำสั่งให้ฟื้นฟูกิจการ แม้ว่าหนี้นั้นยังไม่ถึงกำหนดชำระหรือมีเงื่อนไขก็ตาม โดยเจ้าหนี้ได้แสดงความประสงค์จะเข้าประชุมตามแบบพิมพ์ที่เจ้าพนักงานพิทักษ์ทรัพย์กำหนดและแสดงหลักฐานแห่งความเป็นเจ้าหนี้จนเป็นที่พอใจของเจ้าพนักงานพิทักษ์ทรัพย์ก่อนวันประชุม
+เจ้าหนี้และลูกหนี้จะขอตรวจหลักฐานแห่งความเป็นเจ้าหนี้ต่อเจ้าพนักงานพิทักษ์ทรัพย์ก็ได้
+เจ้าหนี้จะออกเสียงด้วยตนเองหรือมอบฉันทะเป็นหนังสือให้ผู้อื่นออกเสียงแทนก็ได้`,
+'B90/23':`มาตรา ๙๐/๒๓  ในการประชุมเจ้าหนี้เพื่อพิจารณาเลือกผู้ทำแผน ให้เจ้าพนักงานพิทักษ์ทรัพย์ถามลูกหนี้และเจ้าหนี้ที่มาประชุมว่าจะคัดค้านการออกเสียงของเจ้าหนี้รายใดหรือไม่ ถ้ามีผู้คัดค้านการออกเสียงของเจ้าหนี้รายใด ให้เจ้าพนักงานพิทักษ์ทรัพย์สอบถามผู้คัดค้าน เจ้าหนี้ผู้ถูกคัดค้านและลูกหนี้เกี่ยวกับเรื่องที่คัดค้าน ถ้าบุคคลดังกล่าวมาประชุม แล้วมีคำสั่งให้เจ้าหนี้รายนั้นออกเสียงในจำนวนหนี้ได้หรือไม่เท่าใด
+คำสั่งของเจ้าพนักงานพิทักษ์ทรัพย์ตามวรรคหนึ่งให้เป็นที่สุด โดยให้มีผลเฉพาะให้เจ้าหนี้มีสิทธิออกเสียงในที่ประชุมเจ้าหนี้หรือไม่เท่านั้น แต่ไม่มีผลให้มติเลือกผู้ทำแผนที่เจ้าพนักงานพิทักษ์ทรัพย์รายงานต่อศาลเปลี่ยนแปลงไปหรือกระทบถึงสิทธิในการได้รับชำระหนี้ของเจ้าหนี้`,
+'B90/43':`มาตรา ๙๐/๔๓  ภายในกำหนดเวลาสามเดือนนับแต่วันโฆษณาคำสั่งตั้งผู้ทำแผนในราชกิจจานุเบกษา ให้ผู้ทำแผนส่งแผนแก่เจ้าพนักงานพิทักษ์ทรัพย์ พร้อมด้วยสำเนาจำนวนอันเพียงพอเพื่อส่งให้แก่เจ้าหนี้ผู้มีสิทธิออกเสียงและลูกหนี้
+กำหนดเวลาตามวรรคหนึ่ง ศาลอาจขยายให้อีกได้ไม่เกินสองครั้ง ครั้งละไม่เกินหนึ่งเดือน`,
+'B90/44':`มาตรา ๙๐/๔๔  เมื่อได้รับแผนพร้อมด้วยสำเนาจากผู้ทำแผนแล้ว ให้เจ้าพนักงานพิทักษ์ทรัพย์นัดประชุมเจ้าหนี้ผู้มีสิทธิออกเสียงโดยเร็วที่สุด เพื่อปรึกษาลงมติว่าจะยอมรับแผนหรือไม่หรือจะแก้ไขอย่างไร โดยให้ส่งสำเนาแผนและแจ้งกำหนดวัน เวลา สถานที่ และหัวข้อประชุมไปยังเจ้าหนี้ผู้มีสิทธิออกเสียง ลูกหนี้ และผู้ทำแผน กับให้โฆษณากำหนดการประชุมดังกล่าวในหนังสือพิมพ์รายวันที่แพร่หลายอย่างน้อยหนึ่งฉบับล่วงหน้าก่อนวันประชุมไม่น้อยกว่าสิบวัน
+ในกรณีที่ผู้ทำแผนมาประชุมไม่ได้เพราะมีเหตุผลพิเศษ ให้แจ้งขอเลื่อนการประชุมต่อเจ้าพนักงานพิทักษ์ทรัพย์ก่อนวันประชุม เว้นแต่จะมีเหตุสุดวิสัยทำให้แจ้งล่วงหน้าไม่ได้
+ถ้าผู้ทำแผนไม่มาประชุม ให้เจ้าพนักงานพิทักษ์ทรัพย์ถามที่ประชุมเจ้าหนี้ว่าจะให้เลื่อนการพิจารณาแผนไปหรือไม่ ถ้าที่ประชุมมีมติให้เลื่อน ให้เจ้าพนักงานพิทักษ์ทรัพย์เลื่อนการพิจารณาแผนได้ตามที่เห็นสมควร โดยแจ้งกำหนดวันเวลานัดประชุมใหม่ต่อที่ประชุม และให้ถือว่าเจ้าหนี้ ลูกหนี้ หรือผู้ทำแผนซึ่งไม่ได้มาประชุมได้ทราบนัดแล้ว`,
+'B90/46':`มาตรา ๙๐/๔๖  มติยอมรับแผนต้องเป็นไปดังนี้
+(๑) ที่ประชุมเจ้าหนี้แต่ละกลุ่มทุกกลุ่ม ซึ่งมิใช่กลุ่มเจ้าหนี้ตามมาตรา ๙๐/๔๖ ทวิ มีมติของเจ้าหนี้ฝ่ายข้างมากและมีจำนวนหนี้ไม่น้อยกว่าสองในสามแห่งจำนวนหนี้ทั้งหมดของเจ้าหนี้ ซึ่งได้เข้าประชุมด้วยตนเองหรือมอบฉันทะให้ผู้อื่นเข้าประชุมแทนในที่ประชุมเจ้าหนี้และได้ออกเสียงลงคะแนนในมตินั้น หรือ
+(๒) ที่ประชุมเจ้าหนี้อย่างน้อยหนึ่งกลุ่ม ซึ่งมิใช่กลุ่มเจ้าหนี้ตามมาตรา ๙๐/๔๖ ทวิ มีมติของเจ้าหนี้ฝ่ายข้างมากและมีจำนวนหนี้ไม่น้อยกว่าสองในสามแห่งจำนวนหนี้ทั้งหมดของเจ้าหนี้ในกลุ่มนั้นซึ่งได้เข้าประชุมด้วยตนเองหรือมอบฉันทะให้ผู้อื่นเข้าประชุมแทนในที่ประชุมเจ้าหนี้และได้ออกเสียงลงคะแนนในมตินั้น และเมื่อนับรวมจำนวนหนี้ของเจ้าหนี้ที่ยอมรับแผนในที่ประชุมเจ้าหนี้ทุกกลุ่มแล้วมีจำนวนไม่น้อยกว่าร้อยละห้าสิบแห่งจำนวนหนี้ของเจ้าหนี้ซึ่งได้เข้าประชุมด้วยตนเอง หรือมอบฉันทะให้ผู้อื่นเข้าประชุมแทนในที่ประชุมเจ้าหนี้และได้ออกเสียงลงคะแนนในมตินั้น
+ในการนับจำนวนหนี้ ให้ถือว่าเจ้าหนี้ตามมาตรา ๙๐/๔๖ ทวิ ได้มาประชุมและได้ออกเสียงลงคะแนนในมติยอมรับแผนนั้นด้วย`,
+'B90/48':`มาตรา ๙๐/๔๘  ในการประชุมเจ้าหนี้เพื่อพิจารณาแผน ถ้ามีการขอแก้ไขแผนให้ที่ประชุมเจ้าหนี้ลงมติว่าจะให้แก้ไขตามคำขอนั้นและข้อที่เกี่ยวเนื่องกันหรือไม่ก่อน ถ้าที่ประชุมเจ้าหนี้ลงมติให้แก้ไขและผู้ทำแผนมาประชุม ก็ให้เจ้าพนักงานพิทักษ์ทรัพย์สอบถามผู้ทำแผนว่ายอมให้แก้ไขแผนตามมติหรือไม่ เมื่อผู้ทำแผนยอมให้แก้ไขแผนแล้ว จึงให้ที่ประชุมเจ้าหนี้ลงมติตามมาตรา ๙๐/๔๖ ว่าจะยอมรับแผนที่มีการแก้ไขนั้นหรือไม่
+ในกรณีที่ที่ประชุมเจ้าหนี้ลงมติให้แก้ไขแผนแต่ผู้ทำแผนไม่มาประชุม ให้เจ้าพนักงานพิทักษ์ทรัพย์เลื่อนการประชุมไปเพื่อสอบถามผู้ทำแผนว่ายอมให้แก้ไขแผนตามมตินั้นหรือไม่ แล้วดำเนินการต่อไปตามที่บัญญัติไว้ในวรรคหนึ่ง โดยให้นำบทบัญญัติเกี่ยวกับการแจ้งนัดประชุมใหม่ตามมาตรา ๙๐/๔๔ วรรคสาม มาใช้บังคับโดยอนุโลม
+ในกรณีที่ไม่มีการขอแก้ไขแผนหรือผู้ทำแผนยอมให้แก้ไขแผนแล้ว ถ้าที่ประชุมเจ้าหนี้ไม่มีมติตามมาตรา ๙๐/๔๖ ยอมรับแผนดังกล่าวก็ดี หรือไม่ลงมติประการใดก็ดี หรือไม่มีเจ้าหนี้ไปประชุมก็ดี ให้เจ้าพนักงานพิทักษ์ทรัพย์รายงานต่อศาลโดยไม่ชักช้า
+เมื่อศาลได้รับรายงาน ให้ศาลนัดพิจารณาเป็นการด่วน และแจ้งวันเวลานัดให้เจ้าพนักงานพิทักษ์ทรัพย์ทราบ ให้เจ้าพนักงานพิทักษ์ทรัพย์ส่งแจ้งความให้ลูกหนี้และเจ้าหนี้ทั้งหลายทราบล่วงหน้าไม่น้อยกว่าสามวัน ในการพิจารณาให้ศาลพิจารณาพยานหลักฐานในสำนวนและฟังคำชี้แจงของเจ้าพนักงานพิทักษ์ทรัพย์ เจ้าหนี้ และคำคัดค้านของลูกหนี้ ถ้าศาลฟังได้ความตามวรรคสาม ให้ศาลมีคำสั่งยกเลิกคำสั่งให้ฟื้นฟูกิจการ แต่ถ้าเป็นกรณีลูกหนี้ได้ถูกฟ้องให้เป็นบุคคลล้มละลายไว้ก่อนแล้ว และศาลเห็นสมควรให้ลูกหนี้ล้มละลายก็ให้ยกคำร้องขอให้ฟื้นฟูกิจการเสีย แล้วให้ดำเนินคดีล้มละลายที่ได้ให้งดการพิจารณาไว้นั้นต่อไป`,
+'B90/56':`มาตรา ๙๐/๕๖  ให้เจ้าพนักงานพิทักษ์ทรัพย์รายงานมติของที่ประชุมเจ้าหนี้ที่ยอมรับแผนต่อศาลโดยเร็วเพื่อขอให้ศาลมีคำสั่งว่าจะเห็นชอบด้วยแผนหรือไม่ ในกรณีเช่นนี้ให้ศาลกำหนดวันพิจารณาแผนเป็นการด่วน และให้เจ้าพนักงานพิทักษ์ทรัพย์มีเวลาส่งแจ้งความให้ผู้ทำแผน ลูกหนี้และเจ้าหนี้ทั้งหลายทราบล่วงหน้าไม่น้อยกว่าสามวัน`,
+'B90/57':`มาตรา ๙๐/๕๗  ในการพิจารณาแผน ให้ศาลพิจารณาคำชี้แจงของเจ้าพนักงานพิทักษ์ทรัพย์และผู้ทำแผนรวมทั้งข้อคัดค้านของลูกหนี้หรือเจ้าหนี้ผู้มีสิทธิออกเสียงตามมาตรา ๙๐/๓๐ ซึ่งไม่ได้ลงมติยอมรับแผน`,
+'B90/58':`มาตรา ๙๐/๕๘  ให้ศาลมีคำสั่งเห็นชอบด้วยแผน เมื่อศาลพิจารณาแล้ว เห็นว่า
+(๑) แผนมีรายการครบถ้วนตามมาตรา ๙๐/๔๒
+(๒) ข้อเสนอในการชำระหนี้ไม่ขัดต่อมาตรา ๙๐/๔๒ ตรี และในกรณีที่มติยอมรับแผนเป็นมติตามมาตรา ๙๐/๔๖ (๒) ข้อเสนอในการชำระหนี้ตามแผนนั้นจะต้องเป็นไปตามลำดับที่กฎหมายบัญญัติไว้ว่าด้วยการแบ่งทรัพย์สินในคดีล้มละลาย เว้นแต่เจ้าหนี้นั้นจะให้ความยินยอม และ
+(๓) เมื่อการดำเนินการตามแผนสำเร็จจะทำให้เจ้าหนี้ได้รับชำระหนี้ไม่น้อยกว่ากรณีที่ศาลมีคำพิพากษาให้ลูกหนี้ล้มละลาย
+ในกรณีที่แผนมีรายการไม่ครบถ้วนตามมาตรา ๙๐/๔๒ ให้ศาลสอบถามผู้ทำแผน ถ้าศาลเห็นว่ารายการในแผนที่ขาดไปนั้น ไม่ใช่สาระสำคัญในการฟื้นฟูกิจการของลูกหนี้ให้ถือว่าแผนมีรายการครบถ้วนตามมาตรา ๙๐/๔๒
+ถ้าศาลมีคำสั่งไม่เห็นชอบด้วยแผน ให้ศาลนัดพิจารณาว่าสมควรให้ลูกหนี้ล้มละลายหรือไม่ ในกรณีเช่นนี้ให้นำบทบัญญัติในมาตรา ๙๐/๔๘ วรรคสี่ มาใช้บังคับโดยอนุโลม`,
+'B90/63':`มาตรา ๙๐/๖๓  เมื่อศาลมีคำสั่งเห็นชอบด้วยแผนแล้ว ถ้ามีความจำเป็นต้องแก้ไขแผนเพื่อให้การฟื้นฟูกิจการสำเร็จลุล่วงไปได้ ผู้บริหารแผนอาจเสนอขอแก้ไขแผน ในกรณีเช่นว่านี้ให้นำบทบัญญัติมาตรา ๙๐/๒๐ วรรคสี่ มาตรา ๙๐/๔๔ มาตรา ๙๐/๔๕ วรรคหนึ่งและวรรคสอง มาตรา ๙๐/๔๖ มาตรา ๙๐/๔๗ มาตรา ๙๐/๕๖ มาตรา ๙๐/๕๗ มาตรา ๙๐/๕๘ วรรคหนึ่งและวรรคสอง มาตรา ๙๐/๕๙ วรรคหนึ่ง และมาตรา ๙๐/๖๐ มาใช้บังคับโดยอนุโลม แต่ห้ามมิให้เจ้าหนี้หรือลูกหนี้ขอแก้ไขข้อเสนอขอแก้ไขแผนนั้น เว้นแต่ผู้บริหารแผนจะยินยอมด้วย
+การแก้ไขแผนโดยขอขยายกำหนดระยะเวลาดำเนินการตามแผนให้ทำได้ไม่เกินสองครั้ง ครั้งละไม่เกินหนึ่งปี เว้นแต่ในกรณีเป็นที่เห็นได้แน่ชัดว่าแผนได้ดำเนินมาใกล้จะสำเร็จแล้ว ผู้บริหารแผนจะขอขยายเวลาต่อไปอีกตามควรแก่กรณีก็ได้
+ถ้าที่ประชุมเจ้าหนี้ไม่มีมติตามมาตรา ๙๐/๔๖ ยอมรับข้อเสนอขอแก้ไขแผนตามวรรคหนึ่ง หรือศาลมีคำสั่งไม่เห็นชอบด้วยข้อเสนอขอแก้ไขแผนดังกล่าว ให้ผู้บริหารแผนบริหารกิจการของลูกหนี้ต่อไปตามแผนเดิม`,
+'B90/67':`มาตรา ๙๐/๖๗  ในกรณีที่ผู้บริหารแผนไม่ดำเนินการตามแผน หรือปฏิบัติหน้าที่โดยทุจริต หรือก่อให้เกิดความเสียหายแก่เจ้าหนี้หรือลูกหนี้ หรือขาดคุณสมบัติของผู้บริหารแผนตามที่กำหนดไว้ในกฎกระทรวง หรือมีเหตุอื่นที่ไม่สมควรเป็นผู้บริหารแผนต่อไป เมื่อเจ้าพนักงานพิทักษ์ทรัพย์รายงานหรือคณะกรรมการเจ้าหนี้หรือผู้บริหารของลูกหนี้มีคำขอโดยทำเป็นคำร้อง ศาลจะมีคำสั่งให้ผู้บริหารแผนพ้นจากตำแหน่ง หรือมีคำสั่งอย่างใดอย่างหนึ่งตามที่เห็นสมควรก็ได้`,
+'B90/68':`มาตรา ๙๐/๖๘  เมื่อผู้บริหารแผนพ้นจากตำแหน่งและยังมีกิจการตามแผนที่จะต้องดำเนินต่อไป ให้เจ้าพนักงานพิทักษ์ทรัพย์เรียกประชุมเจ้าหนี้เพื่อลงมติตามมาตรา ๙๐/๔๖ เลือกผู้บริหารแผนคนใหม่โดยเร็วที่สุด
+เมื่อได้มีการประชุมเจ้าหนี้สองครั้งแล้ว แต่ที่ประชุมเจ้าหนี้ไม่อาจมีมติตามมาตรา ๙๐/๔๖ เลือกผู้บริหารแผนคนใหม่ได้ ให้เจ้าพนักงานพิทักษ์ทรัพย์รายงานต่อศาล ในกรณีเช่นนี้ให้ศาลนัดพิจารณารายงานของเจ้าพนักงานพิทักษ์ทรัพย์เป็นการด่วน และต้องให้เจ้าพนักงานพิทักษ์ทรัพย์มีเวลาส่งแจ้งความให้ลูกหนี้และเจ้าหนี้ทั้งหลายทราบล่วงหน้าไม่น้อยกว่าสามวัน
+เมื่อศาลได้พิจารณาพยานหลักฐานในสำนวนและฟังคำชี้แจงของเจ้าพนักงานพิทักษ์ทรัพย์ เจ้าหนี้ และลูกหนี้แล้ว ศาลจะมีคำสั่งตั้งบุคคลใดบุคคลหนึ่งหรือเจ้าพนักงานพิทักษ์ทรัพย์เป็นผู้บริหารแผน หรือมีคำสั่งอย่างใดอย่างหนึ่งตามที่เห็นสมควร ถ้าศาลเห็นสมควรให้ลูกหนี้ล้มละลายให้มีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาด แต่ถ้าศาลไม่เห็นสมควรให้ลูกหนี้ล้มละลายก็ให้มีคำสั่งยกเลิกคำสั่งให้ฟื้นฟูกิจการ
+ให้นำบทบัญญัติมาตรา ๙๐/๒๑ วรรคสาม มาตรา ๙๐/๔๔ วรรคหนึ่ง มาตรา ๙๐/๕๑ วรรคสองและวรรคสาม มาตรา ๙๐/๕๒ วรรคหนึ่ง และมาตรา ๙๐/๕๓ วรรคหนึ่งและวรรคสาม มาใช้บังคับโดยอนุโลม`,
+'B90/69':`มาตรา ๙๐/๖๙  ในกรณีที่มีเหตุทำให้ผู้บริหารแผนทำหน้าที่ไม่ได้เป็นการชั่วคราวหรือในระหว่างที่ผู้บริหารแผนพ้นจากตำแหน่งและศาลยังมิได้มีคำสั่งตั้งผู้บริหารแผนคนใหม่ ให้ศาลมีคำสั่งตั้งบุคคลใดบุคคลหนึ่งหรือหลายคนเป็นผู้บริหารแผนชั่วคราวจนกว่าเหตุเช่นว่านั้นสิ้นสุดลงในระหว่างที่ไม่สามารถมีคำสั่งตั้งผู้บริหารแผนชั่วคราวได้ ให้เจ้าพนักงานพิทักษ์ทรัพย์เป็นผู้บริหารแผนชั่วคราว
+ในกรณีที่ศาลมีคำสั่งตั้งผู้บริหารแผนชั่วคราวให้นำบทบัญญัติมาตรา ๙๐/๒๐ วรรคสี่ มาใช้บังคับโดยอนุโลม`,
+'B90/70':`มาตรา ๙๐/๗๐  ถ้าผู้บริหารของลูกหนี้ ผู้บริหารแผน ผู้บริหารแผนชั่วคราวหรือเจ้าพนักงานพิทักษ์ทรัพย์ แล้วแต่กรณี เห็นว่าการฟื้นฟูกิจการได้ดำเนินการเป็นผลสำเร็จตามแผนแล้วให้รายงานขอให้ศาลมีคำสั่งยกเลิกการฟื้นฟูกิจการโดยไม่ชักช้า และให้ศาลนัดพิจารณาหากได้ความว่าการฟื้นฟูกิจการได้ดำเนินการเป็นผลสำเร็จตามแผน ก็ให้ศาลมีคำสั่งยกเลิกการฟื้นฟูกิจการโดยไม่ชักช้า แต่ถ้าได้ความว่าการฟื้นฟูกิจการยังไม่เป็นผลสำเร็จตามแผน ในกรณีที่ยังเหลือระยะเวลาดำเนินการตามแผน ก็ให้ศาลมีคำสั่งให้ดำเนินการฟื้นฟูกิจการต่อไปภายในกำหนดระยะเวลาตามแผน ถ้าในระหว่างนั้นระยะเวลาดำเนินการตามแผนสิ้นสุดลงแล้ว แต่เป็นที่เห็นได้แน่ชัดว่าแผนได้ดำเนินการมาใกล้จะสำเร็จแล้ว ศาลจะขยายระยะเวลาดำเนินการตามแผนต่อไปอีกตามควรแก่กรณีก็ได้ มิฉะนั้นให้ศาลดำเนินการต่อไปตามวรรคสอง
+เมื่อระยะเวลาดำเนินการตามแผนสิ้นสุดลง แต่การฟื้นฟูกิจการยังไม่เป็นผลสำเร็จตามแผน ให้ผู้บริหารแผน ผู้บริหารแผนชั่วคราว หรือเจ้าพนักงานพิทักษ์ทรัพย์ แล้วแต่กรณี รายงานให้ศาลทราบภายในสิบสี่วันนับแต่ระยะเวลาดำเนินการตามแผนสิ้นสุดลง ในกรณีเช่นนี้ให้ศาลนัดพิจารณาเป็นการด่วนและแจ้งวันเวลานัดให้เจ้าพนักงานพิทักษ์ทรัพย์ทราบ ให้เจ้าพนักงานพิทักษ์ทรัพย์ส่งแจ้งความให้ลูกหนี้และเจ้าหนี้ทั้งหลายทราบล่วงหน้าไม่น้อยกว่าสามวัน ในการพิจารณาให้ศาลพิจารณาพยานหลักฐานในสำนวนและฟังคำชี้แจงของเจ้าพนักงานพิทักษ์ทรัพย์ เจ้าหนี้ และคำคัดค้านของลูกหนี้ ถ้าศาลเห็นสมควรให้ลูกหนี้ล้มละลายให้มีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาด แต่ถ้าศาลไม่เห็นสมควรให้ลูกหนี้ล้มละลายก็ให้มีคำสั่งยกเลิกการฟื้นฟูกิจการ
+นับแต่ระยะเวลาดำเนินการตามแผนสิ้นสุดลงจนกระทั่งศาลมีคำสั่งพิทักษ์ทรัพย์ของลูกหนี้เด็ดขาดหรือยกเลิกการฟื้นฟูกิจการตามวรรคสอง ให้ผู้บริหารแผน ผู้บริหารแผนชั่วคราว หรือเจ้าพนักงานพิทักษ์ทรัพย์ แล้วแต่กรณี คงมีอำนาจหน้าที่จัดการกิจการและทรัพย์สินของลูกหนี้ต่อไปเท่าที่จำเป็น`
+};
+const WARN={T58:'ฐานข้อมูลกฤษฎีกาแสดงชื่อพระราชกำหนดฉบับนี้ว่า "(ยกเลิก)" แสดงไว้เพื่อให้ตรงกับแผนผังต้นฉบับ'};
+const lab=k=>{const l=k[0],n=k.slice(1);return (l==='B'?'ม.':l==='C'?'ม.':'ม.')+n+(l==='C'?' (พ.ร.บ.ศาลล้มฯ)':l==='L'?' (พ.ร.ก.กู้ยืมฯ)':l==='T'?' (พ.ร.ก.บสท.)':'')};
+const short=k=>{const l=k[0],n=k.slice(1);return n+(l==='C'?'*':l==='L'?'†':l==='T'?'‡':'')};
+
+// [id, x, y, w, h, colour, label, refs[], note, leftAlign]
+const BK={nodes:[
+['pt',172,10,300,62,'brown','ขอให้พิทักษ์ทรัพย์ชั่วคราว',['B17'],'เจ้าหนี้ผู้เป็นโจทก์ขอให้พิทักษ์ทรัพย์ชั่วคราวได้ก่อนศาลสั่งพิทักษ์ทรัพย์เด็ดขาด'],
+['c1',28,150,176,74,'brown','เจ้าหนี้ธรรมดา',['B9'],'หนี้ไม่น้อยกว่า 1 ล้านบาท (บุคคลธรรมดา) หรือ 2 ล้านบาท (นิติบุคคล)'],
+['f',62,300,238,86,'purple','ฟ้องลูกหนี้ล้มละลาย',['B7','B8','B9','B10'],'ลูกหนี้ต้องมีหนี้สินล้นพ้นตัว (ม.8 คือข้อสันนิษฐาน)'],
+['c2',28,465,176,74,'brown','เจ้าหนี้มีประกัน',['B10'],'ต้องสละหลักประกันหรือตีราคาหลักประกันมาในฟ้อง'],
+['no',459,110,400,184,'purple','- ไม่ได้ความจริง\n- ลูกหนี้นำสืบว่าอาจชำระหนี้ได้ทั้งหมด\n- มีเหตุอื่นที่ไม่ควรให้ล้มละลาย',['B14'],'',1],
+['yes',459,388,400,184,'purple','- ได้ความจริง\n- ลูกหนี้นำสืบไม่ได้ว่าชำระหนี้ได้ทั้งหมด\n- ไม่มีเหตุอื่นที่ไม่ควรให้ล้มละลาย',['B14'],'',1],
+['dis',1071,170,236,70,'orange','พิพากษายกฟ้อง',['B14'],''],
+['app',1113,302,152,62,'gray','อุทธรณ์',['C24'],'อุทธรณ์ไปยังศาลอุทธรณ์คดีชำนัญพิเศษ'],
+['abs',1029,438,320,84,'brown','มีคำสั่งพิทักษ์ทรัพย์เด็ดขาด',['B14','B15'],'คดีล้มละลายอื่นที่ฟ้องลูกหนี้คนเดียวกันจะถูกจำหน่ายคดี (ม.15)'],
+['comp1',1425,130,318,134,'pink','ประนอมหนี้ก่อนล้มละลาย\nได้รับความเห็นชอบ',['B45','B56','B60'],'ถ้าผิดนัดตามข้อประนอมหนี้ ศาลยกเลิกการประนอมหนี้และพิพากษาให้ล้มละลายได้ (ม.60)'],
+['free',1816,130,210,134,'pink','หลุดพ้นจาก\nล้มละลาย',['B56','B63','B67/1','B135'],''],
+['mt1',1468,413,232,124,'orange','ประชุมเจ้าหนี้\nครั้งแรก',['B31'],''],
+['after',1779,348,266,254,'pink','- ประนอมหนี้หลัง\n  ล้มละลาย/ได้รับ\n  ความเห็นชอบ\n- ปลดจากล้มละลาย\n- ยกเลิกล้มละลาย',['B63','B67/1','B71','B81/1','B135'],'ปลดอัตโนมัติเมื่อพ้น 3 ปี สำหรับบุคคลธรรมดา เว้นแต่ขยายเป็น 5 หรือ 10 ปี (ม.81/1)',1],
+['pw',1005,606,374,204,'brown','อำนาจจัดการทรัพย์สิน\nของลูกหนี้ตกแก่\nเจ้าพนักงานพิทักษ์ทรัพย์',['B22','B24'],''],
+['res',1425,648,318,234,'gray','- เจ้าหนี้ลงมติให้ล้มละลาย\n- เจ้าหนี้ไม่ลงมติ\n- ไม่มีเจ้าหนี้ประชุม\n- การประนอมหนี้ไม่ได้รับ\n  ความเห็นชอบ',['B61'],'',1],
+['adj',1794,730,256,74,'brown','พิพากษาให้ล้มละลาย',['B61'],''],
+['liq',28,650,176,126,'green','ผู้ชำระบัญชี\nของนิติบุคคล',['B88'],''],
+['liq2',240,650,140,140,'green','ร้องขอให้\nนิติบุคคล\nล้มละลาย',['B88'],''],
+['liq3',475,650,350,126,'green','เงินลงทุน/ค่าหุ้นใช้เสร็จหมดแล้ว\nสินทรัพย์ยังไม่พอหนี้สิน',['B88'],'ศาลสั่งพิทักษ์ทรัพย์เด็ดขาดทันที'],
+['pros',28,830,176,126,'brown','พนักงานอัยการ\nพ.ร.ก.กู้ยืมเงินฯ',['L10'],''],
+['pros2',240,830,168,126,'brown','ฟ้องผู้ต้องหา\nให้ล้มละลาย',['L10'],''],
+['pros3',534,830,230,126,'brown','ครบองค์ประกอบ\nพ.ร.ก.กู้ยืมเงินฯ',['L10'],'หนี้ไม่น้อยกว่า 1 แสนบาท'],
+['tamc',28,1004,176,150,'pink','บรรษัทบริหาร\nสินทรัพย์ไทย',['T58'],''],
+['tamc2',240,1004,236,150,'pink','ร้องให้พิทักษ์ทรัพย์\nเด็ดขาดลูกหนี้หรือ\nผู้ค้ำประกัน',['T58'],''],
+['tamc3',504,1004,316,150,'pink','- ไม่ร่วมมือปรับโครงสร้างหนี้\n- ยักย้ายถ่ายเท หรือ\n  ปิดบังซ่อนเร้นทรัพย์สิน',['T58'],'',1],
+['inv',930,915,216,70,'blue','สอบสวน',['B104','B105'],''],
+['ord',930,1042,216,100,'blue','จ.พ.ท.\nมีคำสั่ง',['B106'],''],
+['clm',1166,1008,158,226,'brown','ขอรับ\nชำระหนี้\nภายใน\nกำหนด',['B27','B91'],'ยื่นภายใน 2 เดือนนับแต่วันโฆษณาคำสั่งพิทักษ์ทรัพย์เด็ดขาด'],
+['col',1430,1056,246,118,'gray','รวบรวมทรัพย์สิน\nของลูกหนี้',['B109'],''],
+['sell',1858,1078,128,74,'gray','ขาย',['B123'],''],
+['rej',664,1212,160,90,'green','ยกคำขอ',['B106'],''],
+['allow',930,1212,216,112,'brown','อนุญาตให้\nได้รับชำระหนี้',['B106'],''],
+['obj',772,1342,194,88,'gray','คัดค้านต่อศาล',['B106','B146'],'ยื่นคำร้องคัดค้านภายใน 14 วันนับแต่ทราบคำสั่ง'],
+['crs',1123,1342,244,88,'brown','เจ้าหนี้ทั้งหลาย',['B104','B106'],''],
+['share',1516,1342,184,88,'gray','ได้รับส่วนแบ่ง',['B124'],'แบ่งทรัพย์ทุกระยะไม่เกิน 6 เดือน'],
+['cash',1858,1342,128,88,'gray','ได้เงิน',['B123','B124'],'']
+],edges:[['c1','f'],['c2','f'],['f','pt'],['f','no'],['f','yes'],['no','dis'],['dis','app',1],['app','abs',1],['yes','abs'],['liq','liq2'],['liq2','liq3'],['liq3','abs'],['pros','pros2'],['pros2','pros3'],['pros3','abs'],['tamc','tamc2'],['tamc2','tamc3'],['tamc3','abs'],['abs','comp1'],['abs','mt1'],['abs','res'],['abs','pw'],['comp1','free'],['res','adj'],['adj','after'],['after','free'],['adj','sell'],['pw','inv'],['inv','ord'],['ord','rej'],['ord','allow'],['obj','rej',1],['obj','allow',1],['allow','crs'],['crs','clm'],['clm','pw'],['crs','share'],['pw','col'],['col','sell'],['sell','cash'],['cash','share']],W:2070,H:1450};
+
+const RH={nodes:[
+['r1',235,30,250,60,'gray','ลูกหนี้มีหนี้สินล้นพ้นตัว',['B90/1','B90/3'],''],
+['r2',160,140,400,64,'gray','เจ้าหนี้/ลูกหนี้ยื่นคำร้องขอฟื้นฟูกิจการ',['B90/2','B90/3','B90/4','B90/5','B90/6','B90/7'],'หนี้รวมไม่น้อยกว่า 10 ล้านบาท'],
+['r3',262,252,196,64,'gray','ศาลรับคำร้องขอ',['B90/9'],''],
+['stay',20,252,206,64,'red','Automatic Stay',['B90/12'],'การพักการชำระหนี้ เริ่มนับแต่ศาลสั่งรับคำร้องขอ'],
+['r4',302,366,116,60,'gray','ไต่สวน',['B90/10'],''],
+['r5',84,462,180,62,'gray','ได้ความจริง',['B90/10'],''],
+['r6',446,462,190,62,'gray','ไม่ได้ความจริง',['B90/10'],''],
+['r7',84,564,180,62,'gray','สั่งฟื้นฟูกิจการ',['B90/10'],''],
+['r8',302,564,116,62,'gray','อุทธรณ์',['C24'],''],
+['r9',446,564,190,62,'red','สั่งยกคำร้องขอ',['B90/10'],''],
+['p1',214,770,160,60,'red','ตั้งผู้ทำแผน',['B90/17'],'ศาลตั้งผู้ทำแผนที่ผู้ร้องขอเสนอ (ม.90/17 วรรคหนึ่ง)'],
+['p2',398,770,132,60,'green','เสนอแผน',['B90/43'],'ภายใน 3 เดือน ขยายได้ 2 ครั้ง ครั้งละไม่เกิน 1 เดือน (รวมไม่เกิน 5 เดือน)'],
+['p3',554,770,248,60,'green','เจ้าพนักงานพิทักษ์ทรัพย์',['B90/44'],''],
+['p4',384,868,154,58,'red','ศาลพิจารณา',['B90/17'],'วรรคหก: จพท.รายงานผลประชุมต่อศาลภายใน 3 วัน'],
+['p5',214,1000,160,64,'red','ไม่ตั้งผู้ทำแผน',['B90/17'],''],
+['p6',384,988,154,92,'red','ประชุมเจ้าหนี้\nเลือกผู้ทำแผน',['B90/17','B90/22','B90/23'],''],
+['p7',586,946,176,58,'red','เลือกผู้ทำแผนได้',['B90/17'],'วรรคสาม'],
+['p8',586,1050,196,58,'red','เลือกผู้ทำแผนไม่ได้',['B90/17'],'วรรคสี่และวรรคห้า'],
+['p9',540,1146,272,62,'purple','สั่งยกเลิกคำสั่งฟื้นฟูกิจการ',['B90/17'],''],
+['p10',184,1164,216,64,'lime','ตั้งผู้บริหารชั่วคราว',['B90/20'],''],
+['m1',594,140,164,64,'green','ประชุมเจ้าหนี้',['B90/44'],''],
+['m2',770,30,150,60,'green','แก้ไขแผน',['B90/48'],''],
+['m3',1066,30,160,60,'green','ศาลให้ทบทวน',['B90/58'],''],
+['m4',966,140,120,64,'green','มติพิเศษ',['B90/46'],''],
+['m5',800,268,160,62,'green','ไม่ยอมรับแผน',['B90/48'],'วรรคสาม'],
+['m6',800,372,160,62,'green','ศาลพิจารณา',['B90/48'],'วรรคสี่'],
+['m7',680,472,204,94,'purple','สั่งยกเลิกคำสั่ง\nให้ฟื้นฟูกิจการ',['B90/48'],''],
+['m8',894,472,204,94,'brown','สั่งยกคำร้องขอ\n(มีคดีล้มละลายค้าง)',['B90/48'],''],
+['m9',1080,268,160,62,'green','ยอมรับแผน',['B90/56'],''],
+['m10',1080,372,160,62,'green','ศาลพิจารณา',['B90/57','B90/58'],''],
+['m11',1030,598,130,62,'green','ไม่เห็นชอบ',['B90/58'],'วรรคสาม'],
+['m12',1172,598,130,62,'green','เห็นชอบ',['B90/58'],''],
+['x',1336,590,424,170,'brown','ผู้บริหารแผนดำเนินการ\nตามแผนไม่เกิน 5 ปี\n(ขยายได้ตามมาตรา 90/63, 90/70)',['B90/63','B90/70'],'ระยะเวลาดำเนินการตามแผนกำหนดไว้ในมาตรา 90/42 (ไม่ได้คัดมาในหน้านี้)'],
+['e1',880,748,160,60,'purple','แผนมีอุปสรรค',['B90/63'],''],
+['e2',810,834,300,60,'purple','ผู้บริหารแผนเสนอขอแก้ไขแผน',['B90/63'],''],
+['e3',834,920,254,60,'purple','เจ้าพนักงานพิทักษ์ทรัพย์',['B90/63','B90/44'],''],
+['e4',880,1006,160,60,'purple','ประชุมเจ้าหนี้',['B90/63','B90/44'],''],
+['e5',880,1094,160,60,'purple','มติพิเศษ',['B90/46'],''],
+['e6',750,1224,190,60,'purple','ไม่ยอมรับข้อเสนอ',['B90/63'],''],
+['e7',994,1224,168,60,'purple','ยอมรับข้อเสนอ',['B90/63'],''],
+['e8',1180,1224,160,60,'purple','ศาลพิจารณา',['B90/58'],''],
+['e9',1180,1096,160,60,'purple','เห็นชอบ',['B90/58'],''],
+['e10',1180,978,160,60,'red','ใช้แผนที่แก้ไข',['B90/63'],''],
+['e11',1180,1348,160,60,'purple','ไม่เห็นชอบ',['B90/63'],''],
+['e12',898,1348,164,60,'red','ใช้แผนเดิม',['B90/63'],'วรรคสาม'],
+['k1',1478,476,150,60,'pink','รายงานศาล',['B90/70'],''],
+['k2',1300,308,206,58,'pink','ฟื้นฟูกิจการสำเร็จ',['B90/70'],'วรรคหนึ่ง'],
+['k3',1650,308,222,58,'pink','ฟื้นฟูกิจการไม่สำเร็จ',['B90/70'],'วรรคสอง'],
+['k4',1322,170,162,60,'pink','ศาลพิจารณา',['B90/70'],''],
+['k5',1680,170,162,60,'pink','ศาลพิจารณา',['B90/70'],''],
+['k6',1278,30,250,60,'pink','สั่งยกเลิกการฟื้นฟูกิจการ',['B90/70'],''],
+['k7',1540,30,218,60,'red','สั่งพิทักษ์ทรัพย์เด็ดขาด',['B90/70'],''],
+['k8',1770,30,250,60,'pink','สั่งยกเลิกการฟื้นฟูกิจการ',['B90/70'],''],
+['d1',1792,636,224,90,'orange','บริหารแผนโดยไม่ชอบ\nหรือขาดคุณสมบัติ',['B90/67'],''],
+['d2',1792,786,224,90,'orange','สั่งให้ผู้บริหารแผน\nพ้นจากตำแหน่ง',['B90/67'],''],
+['d3',1566,786,196,90,'lime','ตั้งผู้บริหารแผน\nชั่วคราว',['B90/69'],''],
+['d4',1782,920,238,62,'orange','เจ้าพนักงานพิทักษ์ทรัพย์',['B90/68'],''],
+['d5',1820,1036,164,62,'orange','ประชุมเจ้าหนี้',['B90/68'],''],
+['d6',1566,1116,150,62,'orange','เลือกได้',['B90/68'],'ประชุมเจ้าหนี้เลือกผู้บริหารแผนคนใหม่ (วรรคหนึ่ง)'],
+['d7',1360,1036,150,62,'orange','เลือกได้',['B90/68'],''],
+['d8',1360,1180,150,62,'orange','เลือกไม่ได้',['B90/68'],'ประชุมสองครั้งแล้วยังเลือกไม่ได้ จพท.รายงานศาล (วรรคสอง)'],
+['d9',1360,1272,150,62,'orange','ศาลพิจารณา',['B90/68'],'วรรคสาม'],
+['d10',1586,1228,250,62,'red','สั่งพิทักษ์ทรัพย์เด็ดขาด',['B90/68'],''],
+['d11',1586,1326,300,62,'purple','สั่งยกเลิกคำสั่งให้ฟื้นฟูกิจการ',['B90/68'],''],
+['d12',1360,916,150,62,'orange','ศาลพิจารณา',['B90/68'],''],
+['d13',1334,800,206,62,'orange','ตั้งผู้บริหารแผนใหม่',['B90/68'],'']
+],edges:[['r1','r2'],['r2','r3'],['r3','stay'],['r3','r4'],['r4','r5'],['r4','r6'],['r5','r7'],['r6','r9'],['r9','r8'],['r8','r5'],['r7','p1'],['r7','p5'],['p1','p2'],['p2','p3'],['p3','m1','เจ้าหนี้ขอรับชำระหนี้ภายใน 1 เดือน'],['p4','p1'],['p5','p6'],['p5','p10'],['p6','p7'],['p6','p8'],['p7','p4'],['p8','p9'],['m3','m2'],['m2','m1'],['m1','m4'],['m4','m5'],['m4','m9'],['m5','m6'],['m6','m7'],['m6','m8'],['m9','m10'],['m10','m3'],['m10','m11'],['m10','m12'],['m12','x'],['x','e1'],['e1','e2'],['e2','e3'],['e3','e4'],['e4','e5'],['e5','e6'],['e5','e7'],['e7','e8'],['e8','e9'],['e9','e10'],['e10','x'],['e8','e11'],['e6','e12'],['e11','e12'],['x','k1'],['k1','k2'],['k1','k3'],['k2','k4'],['k3','k5'],['k4','k6'],['k5','k7'],['k5','k8'],['x','d1'],['d1','d2'],['d2','d3'],['d2','d4'],['d4','d5'],['d5','d6'],['d6','d7'],['d6','d8'],['d7','d12'],['d12','d13'],['d13','x'],['d8','d9'],['d9','d10'],['d9','d11']],W:2040,H:1420};
+
+/* ---------- ตำแหน่งกล่องและเส้นลูกศรตามแผนผังต้นฉบับ (พิกัดตามภาพ) ---------- */
+const GB={pt:[172,10,302,64],c1:[28,157,176,65],f:[72,311,228,65],c2:[28,475,176,65],no:[459,110,400,185],yes:[459,388,400,185],dis:[1081,170,217,65],app:[1123,312,132,56],abs:[1039,448,301,65],comp1:[1435,140,298,125],free:[1826,140,191,125],mt1:[1478,423,212,115],after:[1789,358,247,244],pw:[1015,616,355,194],res:[1435,658,298,225],adj:[1805,740,235,62],liq:[28,657,176,113],liq2:[245,657,130,131],liq3:[485,657,330,113],pros:[28,836,176,112],pros2:[245,836,159,112],pros3:[544,836,211,112],tamc:[28,1009,176,139],tamc2:[247,1009,224,139],tamc3:[509,1009,306,139],inv:[940,925,196,52],ord:[940,1052,196,85],clm:[1176,1017,139,205],col:[1440,1066,226,106],sell:[1868,1088,107,64],rej:[674,1222,140,75],allow:[940,1222,196,103],obj:[782,1352,173,74],crs:[1133,1352,224,74],share:[1526,1352,165,74],cash:[1868,1352,107,74]};
+const GR={r1:[245,40,230,50],r2:[178,152,364,48],r3:[270,262,180,48],stay:[33,262,180,48],r4:[314,375,92,45],r5:[97,470,154,48],r6:[459,470,164,48],r7:[97,572,154,48],r8:[314,572,92,48],r9:[459,572,164,48],m1:[604,152,142,48],m2:[774,40,142,50],m3:[1075,40,143,50],m4:[980,152,92,48],m5:[810,278,143,48],m6:[810,382,143,48],m7:[689,482,188,84],m8:[899,482,188,84],m9:[1090,278,143,48],m10:[1090,382,143,48],m11:[1040,608,112,48],m12:[1182,608,114,48],x:[1343,597,410,160],k1:[1488,487,129,48],k2:[1317,316,173,49],k3:[1665,316,192,49],k4:[1332,180,142,48],k5:[1690,180,142,48],k6:[1288,40,232,50],k7:[1541,40,216,50],k8:[1768,40,232,50],d1:[1788,646,212,74],d2:[1788,797,210,72],d3:[1575,797,178,72],d4:[1770,930,228,46],d5:[1824,1046,138,48],d6:[1574,1126,131,48],d7:[1369,1046,131,48],d8:[1369,1190,131,48],d9:[1369,1282,131,48],d10:[1594,1240,230,48],d11:[1594,1335,276,48],d12:[1369,926,131,48],d13:[1341,808,188,48],p1:[227,776,136,47],p2:[406,776,110,47],p3:[557,776,238,47],p4:[390,870,142,46],p5:[227,1008,136,48],p6:[390,992,142,80],p7:[598,952,154,46],p8:[598,1058,176,48],p9:[552,1150,247,48],p10:[197,1170,191,50],e1:[889,758,142,48],e2:[820,844,281,48],e3:[844,930,233,48],e4:[889,1016,142,48],e5:[889,1104,142,48],e6:[761,1234,167,48],e7:[1004,1232,146,48],e8:[1172,1232,142,48],e9:[1172,1106,142,48],e10:[1172,988,142,48],e11:[1172,1356,142,48],e12:[908,1356,143,50]};
+[[BK,GB],[RH,GR]].forEach(([v,G])=>v.nodes.forEach(n=>{const g=G[n[0]];if(g){n[1]=g[0];n[2]=g[1];n[3]=g[2];n[4]=g[3]}}));
+// เส้น: [จุด..., ตัวเลือก] — e:0 ไม่มีหัวลูกศรปลาย, s:1 มีหัวลูกศรต้นทางด้วย
+const E=(p,o={})=>({p,e:o.e!==0,s:!!o.s,t:o.t});
+BK.edges=[E([[204,190],[272,190],[272,309]]),E([[204,507],[272,507],[272,379]]),E([[300,343],[322,343],[322,77]]),E([[300,343],[413,343]]),E([[417,203],[417,485]],{e:0}),E([[417,203],[457,203]]),E([[417,485],[457,485]]),
+E([[858,203],[1079,203]]),E([[1189,238],[1189,310]],{s:1}),E([[1189,370],[1189,446]],{s:1}),E([[858,480],[1037,480]]),E([[900,1079],[900,484]]),
+E([[204,713],[243,713]]),E([[375,713],[483,713]]),E([[815,713],[898,713]]),E([[204,890],[243,890]]),E([[404,890],[542,890]]),E([[755,887],[898,887]]),E([[204,1079],[245,1079]]),E([[471,1079],[507,1079]]),E([[815,1079],[900,1079]],{e:0}),
+E([[1340,480],[1390,480]]),E([[1394,203],[1394,770]],{e:0}),E([[1394,203],[1433,203]]),E([[1394,480],[1476,480]]),E([[1394,770],[1433,770]]),
+E([[1733,203],[1824,203]]),E([[1921,358],[1921,267]]),E([[1733,770],[1803,770]]),E([[1921,740],[1921,604]]),E([[1921,802],[1921,1086]]),
+E([[1166,513],[1166,614]]),E([[1038,810],[1038,923]]),E([[1038,977],[1038,1050]]),E([[1045,1137],[1045,1155],[890,1155],[890,1192]]),E([[742,1197],[1040,1197]],{e:0}),E([[742,1197],[742,1220]]),E([[1040,1197],[1040,1220]]),
+E([[742,1299],[742,1390],[780,1390]],{s:1}),E([[957,1390],[1020,1390],[1020,1327]],{s:1}),E([[1095,1325],[1095,1390],[1131,1390]]),
+E([[1245,1352],[1245,1224]]),E([[1245,1017],[1245,812]]),E([[1328,810],[1328,1120],[1438,1120]]),E([[1666,1120],[1866,1120]]),E([[1921,1152],[1921,1350]]),E([[1868,1390],[1693,1390]]),E([[1357,1390],[1524,1390]])];
+BK.W=2048;BK.H=1452;BK.badges=true;
+BK.title=['แผนผังกระบวนพิจารณาคดีล้มละลาย',40,1350,'งานประชาสัมพันธ์ ศาลล้มละลายกลาง',135,1400];
+RH.edges=[E([[360,90],[360,150]]),E([[360,200],[360,260]]),E([[270,287],[215,287]]),E([[360,310],[360,373]]),E([[314,400],[175,400],[175,468]]),E([[406,400],[541,400],[541,468]]),
+E([[253,494],[457,494]],{s:1}),E([[360,572],[360,494]],{e:0}),E([[175,518],[175,570]]),E([[541,518],[541,570]]),E([[459,598],[408,598]]),
+E([[175,620],[175,907],[200,907]]),E([[203,800],[203,1033]],{e:0}),E([[203,800],[225,800]]),E([[203,1033],[225,1033]]),E([[363,800],[404,800]]),E([[516,800],[555,800]]),
+E([[675,776],[675,202]],{t:'เจ้าหนี้ขอรับชำระหนี้ภายใน 1 เดือน นับแต่วันโฆษณาคำสั่งตั้งผู้ทำแผน'}),E([[774,65],[675,65],[675,150]]),E([[1075,65],[918,65]]),E([[1233,407],[1270,407],[1270,68],[1220,68]]),
+E([[1026,200],[1026,222]],{e:0}),E([[880,222],[1166,222]],{e:0}),E([[880,222],[880,276]]),E([[1166,222],[1166,276]]),E([[880,326],[880,380]]),
+E([[880,430],[880,453]]),E([[783,455],[997,455]],{e:0}),E([[783,455],[783,480]]),E([[997,455],[997,480]]),
+E([[1166,326],[1166,380]]),E([[1166,430],[1166,526]]),E([[1095,528],[1240,528]],{e:0}),E([[1095,528],[1095,606]]),E([[1240,528],[1240,606]]),E([[1296,632],[1341,632]]),
+E([[1553,597],[1553,537]]),E([[1553,487],[1553,438]]),E([[1403,436],[1762,436]],{e:0}),E([[1403,436],[1403,367]]),E([[1762,436],[1762,367]]),
+E([[1403,316],[1403,230]]),E([[1403,180],[1403,92]]),E([[1762,316],[1762,230]]),E([[1762,180],[1762,148]]),E([[1648,146],[1885,146]],{e:0}),E([[1648,146],[1648,92]]),E([[1885,146],[1885,92]]),
+E([[1753,685],[1786,685]]),E([[1893,720],[1893,795]]),E([[1788,832],[1755,832]]),E([[1893,869],[1893,928]]),E([[1893,976],[1893,1044]]),E([[1893,1094],[1893,1150],[1707,1150]]),
+E([[1574,1150],[1549,1150]]),E([[1547,1072],[1547,1215]],{e:0}),E([[1547,1072],[1502,1072]]),E([[1547,1215],[1502,1215]]),
+E([[1432,1046],[1432,976]]),E([[1432,926],[1432,858]]),E([[1432,808],[1432,759]]),E([[1432,1238],[1432,1280]]),
+E([[1500,1306],[1549,1306]],{e:0}),E([[1549,1265],[1549,1358]],{e:0}),E([[1549,1265],[1592,1265]]),E([[1549,1358],[1592,1358]]),
+E([[1343,700],[960,700],[960,756]]),E([[960,806],[960,842]]),E([[960,892],[960,928]]),E([[960,978],[960,1014]]),E([[960,1064],[960,1102]]),
+E([[960,1152],[960,1176]],{e:0}),E([[845,1176],[1078,1176]],{e:0}),E([[845,1176],[845,1232]]),E([[1078,1176],[1078,1230]]),E([[845,1282],[845,1382],[906,1382]]),
+E([[1146,1256],[1170,1256]]),E([[1243,1232],[1243,1156]]),E([[1243,1106],[1243,1038]]),E([[1243,988],[1243,730],[1341,730]]),E([[1243,1356],[1243,1282]]),E([[1172,1382],[1053,1382]]),
+E([[390,893],[292,893],[292,825]]),E([[677,952],[677,895],[534,895]]),E([[363,1033],[388,1033]]),E([[532,1033],[575,1033]]),E([[580,975],[580,1083]],{e:0}),E([[580,975],[596,975]]),E([[580,1083],[596,1083]]),
+E([[677,1106],[677,1148]]),E([[292,1056],[292,1168]])];
+RH.W=2048;RH.H=1446;RH.badges=false;
+RH.labels=[['มาตรา 90/2-90/7',293,141],['มาตรา 90/9',290,251],['มาตรา 90/12',62,251],['มาตรา 90/10',290,365],['มาตรา 90/44',606,146],['มาตรา 90/46',964,146],
+['มาตรา 90/48',812,253],['วรรค 3',888,275],['มาตรา 90/48',812,357],['วรรค 4',888,379],['มาตรา 90/56',1100,267],['มาตรา 90/57',1100,371],['วรรค 3',1042,597],['วรรค 1',1184,597],
+['มาตรา 90/70',1488,471],['มาตรา 90/70',1338,289],['วรรค 1',1405,311],['มาตรา 90/70',1700,289],['วรรค 2',1770,311],['มาตรา 90/67',1830,640],['มาตรา 90/69',1600,893],
+['มาตรา 90/68',1367,1019],['วรรค 4',1432,1041],['มาตรา 90/68',1575,1099],['วรรค 1',1640,1121],['มาตรา 90/68',1370,1163],['วรรค 3',1405,1185],
+['มาตรา 90/63',893,749],['มาตรา 90/63',918,1331],['วรรค 3',950,1351],['มาตรา 90/17',230,750],['วรรค 1',262,771],['มาตรา 90/43',398,750],['(5 เดือน)',420,771],
+['มาตรา 90/17',398,843],['วรรค 6',430,864],['มาตรา 90/17',610,926],['วรรค 3',680,947],['มาตรา 90/17',232,983],['วรรค 1',263,1004],['มาตรา',432,963],['90/22, 90/23',396,985],
+['มาตรา 90/17',612,1033],['วรรค 4,5',632,1054],['มาตรา 90/20',228,1141],['วรรค 1',292,1162]];
+RH.title=['แผนผังกระบวนพิจารณาคดีฟื้นฟูกิจการ',95,1360,'งานประชาสัมพันธ์ ศาลล้มละลายกลาง',205,1400];
+
+
+/* ================= พื้นฐาน ================= */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TH='๐๑๒๓๔๕๖๗๘๙',toA=s=>String(s).replace(/[๐-๙]/g,c=>TH.indexOf(c)),toT=s=>String(s).replace(/[0-9]/g,d=>TH[d]);
+const SUF=['ทวิ','ตรี','จัตวา','เบญจ','ฉ','สัตต','อัฏฐ','นว','ทศ'];
+const SUFRX='(?:ทวิ|ตรี|จัตวา|เบญจ|ฉ|สัตต|อัฏฐ|อัฎฐ|นว|ทศ)';
+const store={get(k,d){try{const v=localStorage.getItem('lawlib.'+k);return v?JSON.parse(v):d}catch(_){return d}},set(k,v){try{localStorage.setItem('lawlib.'+k,JSON.stringify(v))}catch(_){}}};
+
+const LAWS={
+  ba:{short:'พ.ร.บ.ล้มละลาย',tag:'ล้มละลาย',name:'พระราชบัญญัติล้มละลาย พ.ศ. 2483',file:'ba.json',inline:'badata',amend:'แก้ไขเพิ่มเติมถึงฉบับที่ 10 พ.ศ. 2561',url:'https://searchlaw.ocs.go.th/council-of-state/#/public/doc/dWNDc0pxS3NteHBmaHJoTE9KakhKdz09',quick:['9','14','61','81/1','90/3','90/12','90/46','130','ปลดจากล้มละลาย','เจ้าหนี้มีประกัน']},
+  cpc:{short:'ป.วิ.พ.',tag:'วิแพ่ง',name:'ประมวลกฎหมายวิธีพิจารณาความแพ่ง',file:'cpc.json',inline:'cpcdata',amend:'แก้ไขเพิ่มเติมถึงฉบับที่ 34 พ.ศ. 2569',url:'https://searchlaw.ocs.go.th/council-of-state/#/public/doc/MWFUTGhYZnlKbitCM2Y2SkM3Y3pNdz09',quick:['55','142','172','223 ทวิ','247','264','296','309 ตรี','ฟ้องแย้ง','ขาดนัดยื่นคำให้การ']},
+  crpc:{short:'ป.วิ.อ.',tag:'วิอาญา',name:'ประมวลกฎหมายวิธีพิจารณาความอาญา',file:'crpc.json',inline:'crpcdata',amend:'แก้ไขเพิ่มเติมถึงฉบับที่ 34 พ.ศ. 2562',url:'https://searchlaw.ocs.go.th/council-of-state/#/public/doc/UVdzUTNzUFZlT3VBOEw2allVWTZxZz09',quick:['2','28','78','92','120','134/1','165','193 ทวิ','226/1','ไต่สวนมูลฟ้อง','ปล่อยชั่วคราว']},
+  cou:{short:'พระธรรมนูญฯ',tag:'พระธรรมนูญฯ',name:'พระธรรมนูญศาลยุติธรรม',file:'cou.json',inline:'coudata',amend:'แก้ไขเพิ่มเติมถึงฉบับที่ 6 พ.ศ. 2562',url:'https://searchlaw.ocs.go.th/council-of-state/#/public/doc/b2oxcEd6U0M2bzhQVktyQmFRaEVLdz09',quick:['16','17','18','19/1','24','25','26','31','32','องค์คณะ','ศาลแขวง']},
+  dist:{short:'วิ.แขวง',tag:'ศาลแขวง',name:'พระราชบัญญัติจัดตั้งศาลแขวงและวิธีพิจารณาความอาญาในศาลแขวง พ.ศ. 2499',file:'dist.json',inline:'distdata',amend:'แก้ไขเพิ่มเติมถึงฉบับที่ 7 พ.ศ. 2558',url:'https://searchlaw.ocs.go.th/council-of-state/#/public/doc/SUlSbFpqUG95RlJ6RDd2c3BKSXBWdz09',quick:['2','7','7 ทวิ','19','20','21','22','22 ทวิ','ด้วยวาจา','ผัดฟ้อง']},
+  juv:{short:'วิ.เด็ก',tag:'ศาลเยาวชนฯ',name:'พระราชบัญญัติศาลเยาวชนและครอบครัวและวิธีพิจารณาคดีเยาวชนและครอบครัว พ.ศ. 2553',file:'juv.json',inline:'juvdata',amend:'แก้ไขเพิ่มเติมถึงฉบับที่ 6 พ.ศ. 2565',url:'https://searchlaw.ocs.go.th/council-of-state/#/public/doc/YzljWm1sRFkxMFIvcE1JZHJwMDQrQT09',quick:['4','5','10','66','73','86','90','97','132','142','คดีครอบครัว']}
+};
+const LKEYS=['ba','cpc','crpc','cou','dist','juv'];
+const DATA={},POS={},REV={ba:{},cpc:{},crpc:{},cou:{},dist:{},juv:{}};
+const lb=l=>`<span class="lb" data-l="${l}">${esc(LAWS[l].short)}</span>`;
+const isRep=o=>/^มาตรา\s+\S+(?:\s\S+)?\s+\(ยกเลิก\)\s*$/.test(o.t);
+const label=o=>o.tbl?o.n:'มาตรา '+o.n;
+const slug=(l,n)=>{let x=toA(n);SUF.forEach((sf,i)=>{x=x.replace(sf,String(i+2))});return l+'-'+x.trim().replace(/\//g,'p').replace(/\s+/g,'-').replace(/[^\w-]/g,'')};
+const getSec=(l,n)=>DATA[l]&&POS[l][n]!==undefined?DATA[l][POS[l][n]]:null;
+const normN=n=>toA(n).replace(/อัฎฐ/,'อัฏฐ').replace(/\s+/g,' ').trim();
+
+/* ---------- ลิงก์ "มาตรา …" ในตัวบท ---------- */
+const LAWNAME=[[/^(?:กฎหมายว่าด้วย)?พระธรรมนูญศาลยุติธรรม/,'cou'],[/^(?:พระราชบัญญัติ|กฎหมายว่าด้วยการ)?จัดตั้งศาลแขวง/,'dist'],[/^(?:พระราชบัญญัติ|กฎหมายว่าด้วย)ศาลเยาวชนและครอบครัว/,'juv'],[/^ประมวลกฎหมายวิธีพิจารณาความแพ่ง/,'cpc'],[/^ประมวลกฎหมายวิธีพิจารณาความอาญา/,'crpc'],[/^พระราชบัญญัติล้มละลาย/,'ba'],[/^กฎหมายว่าด้วยล้มละลาย/,'ba'],[/^ประมวลกฎหมายนี้/,'self'],[/^พระราชบัญญัตินี้/,'self']];
+const MRX=new RegExp('มาตรา\\s*([๐-๙]+(?:\\/[๐-๙]+)?(?:\\s'+SUFRX+'(?![ก-๙]))?)','g');
+const GAP=/^(?:\s|[๐-๙0-9\/(),]|วรรค[ก-๙]{0,6}|อนุมาตรา|และ|หรือ|ถึง|มาตรา|ทวิ|ตรี|จัตวา|เบญจ|ฉ|สัตต|อัฏฐ|นว|ทศ|ตาม|ใน)*?แห่ง\s*/;
+function refTarget(rest,law){
+  const g=rest.match(GAP);if(!g)return law;
+  const after=rest.slice(g[0].length);
+  for(const [rx,l] of LAWNAME)if(rx.test(after))return l==='self'?law:l;
+  return null; // กฎหมายอื่นที่ไม่มีในตู้
+}
+function findRefs(text,law){const out=[];let m;MRX.lastIndex=0;
+  while((m=MRX.exec(text))){const tl=refTarget(text.slice(m.index+m[0].length,m.index+m[0].length+160),law);if(tl)out.push([tl,normN(m[1]),m.index,m[0].length])}
+  return out}
+function linkify(h,law,skipFirst){
+  if(!law)return h;let out='',last=0;
+  findRefs(h,law).forEach(([tl,n,i,len],k)=>{if(skipFirst&&k===0&&i===0)return;
+    if(DATA[tl]&&POS[tl][n]===undefined)return;
+    out+=h.slice(last,i)+`<a class="xref${tl!==law?' ext':''}" data-l="${tl}" data-n="${esc(n)}" data-tag="${esc(LAWS[tl].short)}" href="#${slug(tl,n)}">${h.slice(i,i+len)}</a>`;last=i+len});
+  return out+h.slice(last)}
+/* แต่ละวรรค/อนุมาตราเป็นย่อหน้า */
+function paras(s,mk,law){return String(s||'').split('\n').map(x=>x.trim()).filter(Boolean).map((x,i)=>{let h=esc(x);
+  h=linkify(h,law,i===0);if(mk)h=mk(h);
+  if(i===0)h=h.replace(new RegExp('^(มาตรา\\s+[๐-๙0-9\\/]+(?:\\s'+SUFRX+')?)'),'<b class="mno">$1</b>');return `<p>${h}</p>`}).join('')}
+
+/* ================= ข้อมูล ================= */
+function loadLaw(l){
+  if(DATA[l])return Promise.resolve();
+  const el=document.getElementById(LAWS[l].inline);
+  return (el?Promise.resolve(JSON.parse(el.textContent)):fetch(LAWS[l].file).then(r=>{if(!r.ok)throw 0;return r.json()})).then(d=>{
+    d.forEach(o=>{o.n=normN(o.n)});DATA[l]=d;const P={};d.forEach((o,i)=>{if(P[o.n]===undefined)P[o.n]=i});POS[l]=P});
+}
+function buildRev(){LKEYS.forEach(l=>{(DATA[l]||[]).forEach(o=>{if(o.tbl)return;const seen=new Set();
+  findRefs(o.t,l).forEach(([tl,n],k)=>{if(k===0&&tl===l&&n===o.n)return;const key=tl+'|'+n;if(seen.has(key)||(tl===l&&n===o.n))return;seen.add(key);(REV[tl][n]=REV[tl][n]||[]).push([l,o.n])})})})}
+const ready=Promise.all(LKEYS.map(loadLaw)).then(buildRev);
+
+/* ================= บันทึก / ล่าสุด ================= */
+let SAVED=new Set(store.get('saved',[])),RECENT=store.get('recent',[]);
+const saveSaved=()=>{store.set('saved',[...SAVED]);$('savedcnt').textContent=SAVED.size||''};
+const pushRecent=(l,n)=>{RECENT=[[l,n],...RECENT.filter(([a,b])=>!(a===l&&b===n))].slice(0,14);store.set('recent',RECENT)};
+saveSaved();
+let FS=store.get('fs',17.5);const applyFs=()=>document.documentElement.style.setProperty('--fs',FS+'px');applyFs();
+
+/* ================= แผนผัง ================= */
+const svg=$('svg'),board=$('board'),pbody=$('pbody'),panel=$('panel');
+let cur='bankruptcy',zoom=null,sel=null;
+/* มาตราของ พ.ร.บ.ล้มละลายที่อยู่ในผัง: ba n → [[ผัง, id, ชื่อขั้นตอน]] */
+const V={bankruptcy:BK,rehab:RH};
+const FLOW={};
+[['bankruptcy',BK],['rehab',RH]].forEach(([vn,v])=>v.nodes.forEach(nd=>nd[7].forEach(k=>{if(k[0]==='B'){const n=k.slice(1);(FLOW[n]=FLOW[n]||[]).push([vn,nd[0],nd[6].replace(/\n/g,' ').replace(/(^|\s)[-•]\s+/g,'$1').replace(/\s+/g,' ').trim()])}})));
+function render(){
+  const v=V[cur];svg.classList.toggle('rh',cur==='rehab');
+  svg.setAttribute('viewBox',`0 0 ${v.W} ${v.H}`);
+  let s=`<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="var(--line)"/></marker></defs>`;
+  /* ลำดับการวาด: ป้ายข้อความ → กล่อง → ป้ายเลขมาตรา → เส้นและหัวลูกศร (อยู่บนสุด ไม่ถูกอะไรบัง) */
+  const elab=[];
+  v.edges.forEach(e=>{if(e.t){const a=e.p[0],b=e.p[e.p.length-1],mx=a[0]-16,my=(a[1]+b[1])/2;elab.push(`<text class="elab" text-anchor="middle" x="${mx}" y="${my}" transform="rotate(-90 ${mx} ${my})">${esc(e.t)}</text>`)}});
+  s+=elab.join('');
+  (v.labels||[]).forEach(l=>{s+=`<text class="slab" x="${l[1]}" y="${l[2]}">${esc(l[0])}</text>`});
+  if(v.title){const t=v.title;s+=`<text class="ttl" x="${t[1]}" y="${t[2]}">${esc(t[0])}</text><text class="ttl2" x="${t[4]}" y="${t[5]}">${esc(t[3])}</text>`;}
+  // จุดตัวอย่างตามเส้นทุกเส้น ใช้หาตำแหน่งป้ายที่ไม่ทับเส้น
+  const pts=[];v.edges.forEach(e=>{for(let k=1;k<e.p.length;k++){const [x1,y1]=e.p[k-1],[x2,y2]=e.p[k],n=Math.max(1,Math.ceil(Math.hypot(x2-x1,y2-y1)/3));for(let q=0;q<=n;q++)pts.push([x1+(x2-x1)*q/n,y1+(y2-y1)*q/n])}});
+  const hits=(rx,ry,rw,rh,m=14)=>pts.some(([px,py])=>px>rx-m&&px<rx+rw+m&&py>ry-m&&py<ry+rh+m);
+  let badges='';
+  v.nodes.forEach(n=>{const [id,x,y,w,h,c,t,refs,note,l]=n;
+    s+=`<foreignObject class="node${sel===id?' on':''}" data-id="${id}" x="${x}" y="${y}" width="${w}" height="${h}" tabindex="0" role="button" aria-label="${esc(t.replace(/\n/g,' '))}"><div xmlns="http://www.w3.org/1999/xhtml" class="box${l?' l':''}" style="--f:var(--${c});--b:var(--${c}b)">${t.split('\n').map(x=>esc(x).replace(/^ +/,m=>'&nbsp;'.repeat(m.length*2))).join('<br>')}</div></foreignObject>`;
+    if(v.badges){const lbl='ม. '+refs.map(short).join(', '),bw=lbl.length*7.4+14,bh=22;
+      const spots=[[x+w-bw+8,y-12],[x-8,y-12],[x+w-12,y-12],[x-bw+12,y-12],[x+w-bw+8,y+h-10],[x-8,y+h-10],[x+w-bw-6,y+h-bh-6,3],[x+6,y+h-bh-6,3],[x+w-bw-30,y-12],[x+(w-bw)/2,y-12],[x+(w-bw)/2,y+h-10]];
+      const [bx,by]=spots.find(([px,py,m])=>px>=2&&py>=2&&px+bw<=v.W-2&&py+bh<=v.H-2&&!hits(px,py,bw,bh,m))||spots[0];
+      badges+=`<g class="badge" style="--b:var(--${c}b)" pointer-events="none"><rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="7"/><text x="${bx+bw/2}" y="${by+16}" text-anchor="middle">${esc(lbl)}</text></g>`;}});
+  s+=badges;
+  s+=`<g pointer-events="none">`+v.edges.map(e=>`<path class="edge" d="M${e.p.map(q=>q.join(',')).join('L')}"${e.e?' marker-end="url(#ar)"':''}${e.s?' marker-start="url(#ar)"':''}/>`).join('')+`</g>`;
+  svg.innerHTML=s;
+  /* ป้ายมาตราที่ทับเส้นลูกศร ให้เลื่อนไปอยู่ขวาของเส้น จะได้ไม่บังกัน */
+  const vseg=[];v.edges.forEach(e=>{for(let k=1;k<e.p.length;k++){const [x1,y1]=e.p[k-1],[x2,y2]=e.p[k];if(x1===x2)vseg.push([x1,Math.min(y1,y2),Math.max(y1,y2)])}});
+  const cross=(x0,b)=>vseg.find(([x,a,c])=>x>x0-4&&x<x0+b.width+4&&c>b.y&&a<b.y+b.height);
+  svg.querySelectorAll('text.slab').forEach(tx=>{try{const b=tx.getBBox();const sg=cross(b.x,b);if(!sg)return;
+    const opts=[sg[0]+9,sg[0]-b.width-9];const nx=opts.find(x=>!cross(x,b));tx.setAttribute('x',nx!==undefined?nx:opts[0])}catch(_){}});
+  if(zoom===null)fit();else applyZoom();
+  chartMeta();
+}
+
+function applyZoom(){const v=V[cur];svg.style.width=v.W*zoom+'px';svg.style.height=v.H*zoom+'px';$('zl').textContent=Math.round(zoom*100)+'%'}
+function fit(){const v=V[cur];zoom=Math.max(.3,Math.min(1,(board.clientWidth-40)/v.W));applyZoom()}
+function chartMeta(){
+  const D={bankruptcy:['คดีล้มละลาย','ตั้งแต่เจ้าหนี้ฟ้องหรือผู้มีอำนาจร้องขอ ศาลสั่งพิทักษ์ทรัพย์เด็ดขาด ประชุมเจ้าหนี้ พิพากษาให้ล้มละลาย รวบรวมและแบ่งทรัพย์ จนถึงหลุดพ้นจากล้มละลาย'],
+    rehab:['คดีฟื้นฟูกิจการ','ตั้งแต่ยื่นคำร้องขอและพักการชำระหนี้ (Automatic Stay) ตั้งผู้ทำแผน ประชุมเจ้าหนี้ลงมติ ศาลเห็นชอบแผน ดำเนินการตามแผน จนถึงศาลสั่งยกเลิกการฟื้นฟูกิจการ']}[cur];
+  $('ht').textContent=D[0];$('hd').textContent=D[1];
+  document.querySelectorAll('[data-view=chart] .seg button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===cur));
+}
+const nodeTitle=t=>t.replace(/\n/g,' ').replace(/(^|\s)[-•]\s+/g,'$1').replace(/\s+/g,' ').trim();
+function psec(k){const l=k[0],n=k.slice(1),isB=l==='B';
+  return `<article class="psec"><h3><span>${esc(lab(k))}</span><small>${esc(LN[l])}</small></h3><div class="txt">${paras(LAW[k],null,isB?'ba':null)}</div>${WARN[k]?`<div class="warn">${esc(WARN[k])}</div>`:''}${isB?`<a class="openlaw" href="#${slug('ba',n)}">เปิดในตัวบท พร้อมมาตราที่เกี่ยวข้อง →</a>`:''}</article>`}
+function show(id){
+  const n=V[cur].nodes.find(x=>x[0]===id);if(!n)return;sel=id;hideTip();
+  svg.querySelectorAll('.node').forEach(e=>e.classList.toggle('on',e.dataset.id===id));
+  const [,,,,,,t,refs,note]=n;
+  pbody.innerHTML=`<h2>${esc(nodeTitle(t))}</h2>${note?`<p class="note">${esc(note)}</p>`:''}`+refs.map(psec).join('');
+  pbody.scrollTop=0;panel.classList.add('open');
+}
+const closeP=()=>{panel.classList.remove('open');sel=null;svg.querySelectorAll('.node.on').forEach(e=>e.classList.remove('on'))};
+$('close').onclick=closeP;
+svg.addEventListener('click',e=>{const g=e.target.closest('.node');if(g)show(g.dataset.id)});
+svg.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('node')){e.preventDefault();show(e.target.dataset.id)}});
+document.querySelectorAll('[data-view=chart] .seg button').forEach(b=>b.addEventListener('click',()=>{location.hash=b.dataset.v==='rehab'?'chart-rehab':'chart'}));
+$('zi').onclick=()=>{zoom=Math.min(1.6,zoom*1.2);applyZoom()};
+$('zo').onclick=()=>{zoom=Math.max(.25,zoom/1.2);applyZoom()};
+$('zf').onclick=fit;
+let pendingNode=null;
+function focusNode(id){const g=svg.querySelector(`.node[data-id="${id}"]`);if(!g)return;
+  const r=g.getBoundingClientRect(),b=board.getBoundingClientRect();board.scrollBy({left:r.left-b.left-b.width/2+r.width/2,top:r.top-b.top-b.height/2+r.height/2,behavior:'smooth'});
+  g.classList.add('pulse');setTimeout(()=>g.classList.remove('pulse'),3800);show(id)}
+
+/* ---------- กล่องลอย (ใช้ทั้งผังและลิงก์มาตรา) ---------- */
+const tip=$('tip');let tipKey=null,hideT=null,showT=null;
+const hideTip=()=>{tip.classList.remove('on');tipKey=null};
+const later=()=>{clearTimeout(hideT);hideT=setTimeout(hideTip,350)};
+const keep=()=>clearTimeout(hideT);
+const canHover=matchMedia('(hover:hover)').matches;
+function anchorTip(el){const r=el.getBoundingClientRect(),t=tip.getBoundingClientRect(),W=innerWidth,H=innerHeight;
+  let L=r.right+10;if(L+t.width>W-8)L=r.left-t.width-10;if(L<8){L=Math.min(W-t.width-8,Math.max(8,r.left));var below=true}
+  let T=below?r.bottom+8:r.top;if(T+t.height>H-8)T=below?Math.max(8,r.top-t.height-8):Math.max(8,H-t.height-8);tip.style.left=L+'px';tip.style.top=T+'px'}
+function tipNode(n){const [,,,,,,t,refs]=n;tip.removeAttribute('data-l');
+  return `<h4>${esc(nodeTitle(t))}</h4>`+refs.map(k=>`<div class="t"><b class="lt">${esc(lab(k))} · ${esc(LN[k[0]])}</b>${paras(LAW[k])}</div>`).join('')+`<div class="fade">คลิกที่กล่องเพื่อเปิดแฟ้มตัวบท</div>`}
+function tipSec(l,n){const o=getSec(l,n);if(!o)return '';tip.dataset.l=l;
+  const ps=o.t.split('\n');const body=ps.slice(0,6).join('\n')+(ps.length>6?'\n…':'');
+  return `<h4>${lb(l)} ${esc(label(o))}</h4><div class="t">${paras(body)}</div><div class="fade">${esc(o.h)} · คลิกเพื่อเปิด</div>`}
+if(canHover){
+  document.addEventListener('mouseover',e=>{
+    const g=e.target.closest&&e.target.closest('.node, .xref');
+    if(!g){return}
+    const key=g.classList.contains('node')?'node:'+g.dataset.id:'x:'+g.dataset.l+'|'+g.dataset.n;
+    clearTimeout(showT);if(key===tipKey){keep();return}
+    showT=setTimeout(()=>{let h;
+      if(key.startsWith('node:')){const n=V[cur].nodes.find(x=>x[0]===g.dataset.id);if(!n)return;h=tipNode(n)}else h=tipSec(g.dataset.l,g.dataset.n);
+      if(!h)return;keep();tipKey=key;tip.innerHTML=h;tip.scrollTop=0;tip.classList.add('on');anchorTip(g)},tipKey?260:key.startsWith('x:')?220:60)});
+  document.addEventListener('mouseout',e=>{const g=e.target.closest&&e.target.closest('.node, .xref');if(g&&!g.contains(e.relatedTarget)){clearTimeout(showT);later()}});
+  tip.addEventListener('mouseenter',()=>{clearTimeout(showT);keep()});
+  tip.addEventListener('mouseleave',later);
+  tip.addEventListener('click',()=>{if(!tipKey)return;if(tipKey.startsWith('node:'))show(tipKey.slice(5));else{const [l,n]=tipKey.slice(2).split('|');location.hash=slug(l,n)}hideTip()});
+  board.addEventListener('scroll',hideTip,{passive:true});addEventListener('scroll',()=>{if(tipKey&&tipKey.startsWith('x:'))hideTip()},{passive:true});
+}
+
+/* ================= ตัวบท ================= */
+const qEl=$('q'),res=$('res'),meta=$('meta'),toc=$('toc'),hideRep=$('hiderep');
+let CL=null,CUR={kind:'home'},LIMIT=40;
+function card(o,l,terms,full,focus){
+  let mk=null;
+  if(terms&&terms.length){const re=new RegExp('('+terms.map(t=>esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![^<]*>)','g');mk=h=>h.replace(re,'<mark>$1</mark>');}
+  const long=!full&&o.t.length>520,key=l+'|'+o.n,sv=SAVED.has(key);
+  const back=REV[l][o.n]||[];
+  const fn=o.f&&o.f.length?`<details><summary>ประวัติการแก้ไข (${o.f.length})</summary><ul>${o.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details>`:'';
+  const bk=back.length?`<details${full?' open':''}><summary>มาตราที่อ้างถึงมาตรานี้ (${back.length})</summary><div class="mini">${back.map(([bl,bn])=>`<button data-go="${slug(bl,bn)}">${bl!==l?LAWS[bl].short+' ':''}ม.${esc(bn)}</button>`).join('')}</div></details>`:'';
+  const fl=l==='ba'&&FLOW[o.n]?`<div class="mini">${FLOW[o.n].map(([vn,id,t])=>`<button class="flow" data-flow="${vn}|${id}">◆ ในแผนผัง${vn==='rehab'?'ฟื้นฟูกิจการ':'ล้มละลาย'}: ${esc(t.length>34?t.slice(0,34)+'…':t)}</button>`).join('')}</div>`:'';
+  return `<article class="sec${isRep(o)?' rep':''}${focus?' focus':''}" data-l="${l}"><div class="sh"><h3>${CL==='all'||!focus&&CL!==l?lb(l):''}<button data-go="${slug(l,o.n)}">${esc(label(o))}</button></h3><div class="tools"><button class="star" data-star="${esc(key)}" aria-pressed="${sv}" aria-label="บันทึก">${sv?'★':'☆'}</button><button data-copy="${esc(key)}">คัดลอก</button><button data-link="${slug(l,o.n)}">ลิงก์</button></div></div><div class="crumb">${esc(LAWS[l].short)} › ${esc(o.h)}${isRep(o)?' · ยกเลิกแล้ว':''}</div><div class="txt${o.tbl?' tb':''}${long?' clip':''}">${paras(o.t,mk,l)}</div>${long?'<button class="more">อ่านทั้งมาตรา</button>':''}${fn||bk||fl?`<div class="extra">${fl}${bk}${fn}</div>`:''}</article>`;
+}
+function setLaw(k){
+  CL=k;document.querySelectorAll('#lawsw button').forEach(b=>b.setAttribute('aria-selected',b.dataset.l===k));
+  const L=LAWS[k];
+  $('lname').textContent=k==='all'?'ค้นทุกฉบับพร้อมกัน':L.name;
+  $('lkick').textContent=k==='all'?'ค้นพร้อมกัน '+LKEYS.length+' ฉบับ':'ฉบับปรับปรุงล่าสุด · '+L.amend;
+  const qs=k==='all'?['14','55','ฟ้องแย้ง','ไต่สวน','ปล่อยชั่วคราว','อุทธรณ์ ข้อเท็จจริง']:L.quick;
+  $('lq').innerHTML='<span>ลองค้น:</span>'+qs.map(s=>`<button data-q="${s}">${/^\d/.test(s)?'ม.'+s:s}</button>`).join('');
+  buildToc();
+}
+function setQ(v){qEl.value=v;$('lform').classList.toggle('has',!!v)}
+function parseNo(raw){let s=toA(raw).trim().replace(/^(ม\.?|มาตรา)\s*/,'').replace(/\s+/g,' ').replace('อัฎฐ','อัฏฐ');
+  for(const sf of SUF)s=s.replace(new RegExp('(\\d)\\s*'+sf+'$'),'$1 '+sf);
+  return /^\d+(\/\d+)?( (ทวิ|ตรี|จัตวา|เบญจ|ฉ|สัตต|อัฏฐ|นว|ทศ))?$/.test(s)?s:null}
+function openSec(l,n){
+  const o=getSec(l,n);if(!o){meta.textContent='ไม่พบมาตรานี้';return}
+  if(CL!==l)setLaw(l);
+  const i=POS[l][n],D=DATA[l],base=toA(n).split(/[\s\/]/)[0];
+  let sibs=D.filter(x=>!x.tbl&&toA(x.n).split(/[\s\/]/)[0]===base);const prev=D[i-1],next=D[i+1];
+  if(sibs.length>11){const j=sibs.indexOf(o);sibs=sibs.slice(Math.max(0,j-5),j+6)}
+  res.innerHTML=(sibs.length>1?`<div class="sib">${sibs.map(x=>`<button data-go="${slug(l,x.n)}" aria-current="${x.n===n}">${esc(label(x))}</button>`).join('')}</div>`:'')+card(o,l,null,true,true)+
+    `<div class="nav2">${prev?`<button data-go="${slug(l,prev.n)}">← ${esc(label(prev))}</button>`:'<span></span>'}${next?`<button data-go="${slug(l,next.n)}">${esc(label(next))} →</button>`:''}</div>`;
+  meta.innerHTML=`${lb(l)} <b>${esc(label(o))}</b> · ${esc(o.h)}`;
+  CUR={kind:'one',l,n,prev:prev&&prev.n,next:next&&next.n};markToc(o.h);pushRecent(l,n);if(document.activeElement!==qEl)setQ('');
+}
+function list(items,heading,terms){
+  const vis=hideRep.checked?items.filter(([o])=>!isRep(o)):items;let last=null,h='';
+  vis.slice(0,LIMIT).forEach(([o,l])=>{if(CL==='all'&&l!==last){h+=`<div class="grp">${lb(l)} ${esc(LAWS[l].name)}</div>`;last=l}h+=card(o,l,terms)});
+  res.innerHTML=h+(vis.length>LIMIT?`<button class="loadmore" id="lm">แสดงเพิ่ม (เหลืออีก ${vis.length-LIMIT} มาตรา)</button>`:'');
+  meta.innerHTML=heading.replace('{n}',`<b>${vis.length}</b>`);
+}
+const hitOf=(o,words)=>words.every(w=>o.t.includes(w)||o.t.includes(toT(w))||o.h.includes(w));
+function run(){
+  const raw=qEl.value.trim();$('lform').classList.toggle('has',!!raw);
+  if(!raw){if(CUR.kind==='node')return showNode(CUR.h,true);return lawHome()}
+  const laws=CL==='all'?LKEYS:[CL];const n=parseNo(raw);
+  if(n){
+    if(CL!=='all'&&getSec(CL,n)){location.hash=slug(CL,n);return}
+    const found=laws.map(l=>[getSec(l,n),l]).filter(x=>x[0]);
+    const base=n.split(/[\s\/]/)[0],near=found.length?found:laws.flatMap(l=>DATA[l].filter(o=>!o.tbl&&toA(o.n).split(/[\s\/]/)[0]===base).map(o=>[o,l]));
+    CUR={kind:'q'};list(near,found.length?`มาตรา ${esc(n)} พบใน {n} ฉบับ`:`ไม่พบมาตรา ${esc(n)}`+(near.length?' · มาตราที่ใกล้เคียง {n} มาตรา':''));return}
+  const words=raw.split(/\s+/).filter(Boolean),terms=[...new Set(words.flatMap(w=>[w,toT(w)]))];
+  const hit=laws.flatMap(l=>DATA[l].filter(o=>hitOf(o,words)).map(o=>[o,l]));
+  CUR={kind:'q'};markToc('');
+  list(hit,hit.length?`พบ {n} มาตรา${CL==='all'?'':' ใน '+LAWS[CL].short} ที่มีคำว่า “${esc(raw)}”`:`ไม่พบคำว่า “${esc(raw)}”${CL==='all'?'':' ใน '+LAWS[CL].short} ลองใช้คำที่สั้นลง`,terms);
+  if(CL!=='all'){const oth=LKEYS.filter(k=>k!==CL).map(k=>[k,DATA[k].filter(o=>hitOf(o,words)).length]).filter(x=>x[1]);
+    if(oth.length)res.insertAdjacentHTML('afterbegin',`<div class="other">คำนี้มีในฉบับอื่นด้วย:${oth.map(([k,c])=>`<button data-sw="${k}">${esc(LAWS[k].short)} (${c})</button>`).join('')}<button data-sw="all">ดูทุกฉบับ</button></div>`)}
+}
+function showNode(h,keep){
+  const arr=DATA[CL].filter(o=>o.h===h||o.h.startsWith(h+' › ')).map(o=>[o,CL]);
+  if(!keep){LIMIT=60;setQ('')}CUR={kind:'node',h};markToc(h);
+  list(arr,`${lb(CL)} ${esc(h.split(' › ').pop())} · {n} มาตรา`);
+  if(!keep)res.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function lawHome(){CUR={kind:'home'};markToc('');
+  if(CL==='all'){meta.textContent='ค้นพร้อมกันทั้ง '+LKEYS.length+' ฉบับ';res.innerHTML=`<div class="empty"><h2>ค้นทุกฉบับพร้อมกัน</h2><ul><li>พิมพ์เลขมาตรา เช่น <b>14</b> จะเห็นมาตรา 14 ของทุกฉบับเรียงกัน</li><li>พิมพ์คำ เช่น <b>ไต่สวน</b> ผลจะแยกกลุ่มตามกฎหมาย</li></ul></div>`;return}
+  const D=DATA[CL];meta.textContent=`${LAWS[CL].short} · ${D.filter(o=>!o.tbl).length} มาตรา`;
+  res.innerHTML=`<div class="empty"><h2>${esc(LAWS[CL].name)}</h2><ul>
+  <li>พิมพ์เลขมาตรา เช่น <b>${esc(LAWS[CL].quick[0])}</b>, <b>${esc(LAWS[CL].quick[3])}</b> หรือ <b>ม.${esc(LAWS[CL].quick[1])}</b> แล้วกด Enter</li>
+  <li>พิมพ์คำเพื่อค้นทั้งฉบับ เว้นวรรค = ต้องมีทุกคำ</li>
+  <li>เลือกภาค ลักษณะ หมวด หรือส่วนจากสารบัญ เพื่ออ่านทุกมาตราในส่วนนั้นเรียงกัน</li>
+  <li>คำว่า <span class="xref" style="cursor:default">มาตรา …</span> ที่ขีดเส้นใต้กดได้ ส่วนป้ายสีหลังลิงก์คือมาตราในกฎหมายอีกฉบับ</li></ul></div>`}
+/* สารบัญ */
+function buildToc(){
+  if(CL==='all'){toc.innerHTML='<h2>สารบัญ</h2><div class="muted" style="padding:6px 10px 12px">เลือกกฎหมายฉบับใดฉบับหนึ่งเพื่อดูสารบัญ</div>';return}
+  const tree={k:{},n:0};DATA[CL].forEach(o=>{let t=tree;o.h.split(' › ').forEach(p=>{t.k[p]=t.k[p]||{k:{},n:0};t=t.k[p];t.n++})});
+  const rec=(t,path,lv)=>Object.entries(t.k).map(([name,c])=>{const p=path?path+' › '+name:name,kids=Object.keys(c.k).length;
+    return kids?`<details class="lv${lv}"><summary><span class="t">${esc(name)}</span><span class="c">${c.n}</span></summary><div class="kids"><button class="leaf all" data-h="${esc(p)}"><span class="t">ทุกมาตราใน${esc(name.split(' ').slice(0,2).join(' '))}</span><span class="c">${c.n}</span></button>${rec(c,p,lv+1)}</div></details>`
+      :`<button class="leaf" data-h="${esc(p)}"><span class="t">${esc(name)}</span><span class="c">${c.n}</span></button>`}).join('');
+  toc.innerHTML=`<h2>สารบัญ ${esc(LAWS[CL].short)}</h2>`+rec(tree,'',0);
+}
+function markToc(h){toc.querySelectorAll('.on').forEach(e=>e.classList.remove('on'));if(!h)return;
+  const b=[...toc.querySelectorAll('button.leaf')].find(e=>e.dataset.h===h&&!e.classList.contains('all'))||[...toc.querySelectorAll('button.leaf.all')].find(e=>e.dataset.h===h);
+  if(b){b.classList.add('on');let p=b.parentElement;while(p&&p!==toc){if(p.tagName==='DETAILS')p.open=true;p=p.parentElement}}}
+
+/* ---------- เหตุการณ์ของตัวบท ---------- */
+let tm;qEl.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{LIMIT=40;run()},200)});
+$('lform').addEventListener('submit',e=>{e.preventDefault();clearTimeout(tm);LIMIT=40;run()});
+$('clr').onclick=()=>{setQ('');lawHome();qEl.focus()};
+hideRep.addEventListener('change',()=>{if(CUR.kind==='node')showNode(CUR.h,true);else if(CUR.kind==='q')run()});
+$('lq').addEventListener('click',e=>{const b=e.target.closest('button');if(b){setQ(b.dataset.q);LIMIT=40;run()}});
+$('lawsw').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=qEl.value;location.hash='law-'+b.dataset.l;if(q.trim())setTimeout(()=>{setQ(q);run()},0)});
+toc.addEventListener('click',e=>{const b=e.target.closest('button.leaf');if(b){showNode(b.dataset.h);if(innerWidth<=960){toc.classList.remove('show');$('tocbtn').setAttribute('aria-expanded','false')}}});
+$('tocbtn').onclick=()=>{const s=toc.classList.toggle('show');$('tocbtn').setAttribute('aria-expanded',s)};
+$('fsm').onclick=()=>{FS=Math.max(14,FS-1);store.set('fs',FS);applyFs()};
+$('fsp').onclick=()=>{FS=Math.min(24,FS+1);store.set('fs',FS);applyFs()};
+function cardClicks(e){
+  const x=e.target.closest('.xref');if(x){e.preventDefault();hideTip();location.hash=slug(x.dataset.l,x.dataset.n);return true}
+  const g=e.target.closest('[data-go]');if(g){location.hash=g.dataset.go;return true}
+  const f=e.target.closest('[data-flow]');if(f){const [vn,id]=f.dataset.flow.split('|');pendingNode=id;location.hash=vn==='rehab'?'chart-rehab':'chart';return true}
+  const m=e.target.closest('.more');if(m){m.previousElementSibling.classList.remove('clip');m.remove();return true}
+  const s=e.target.closest('[data-star]');if(s){const k=s.dataset.star;SAVED.has(k)?SAVED.delete(k):SAVED.add(k);saveSaved();const on=SAVED.has(k);document.querySelectorAll(`[data-star="${CSS.escape(k)}"]`).forEach(b=>{b.setAttribute('aria-pressed',on);b.textContent=on?'★':'☆'});return true}
+  const c=e.target.closest('[data-copy]');if(c){const [l,n]=c.dataset.copy.split('|'),o=getSec(l,n);copy(c,toA(o.t)+'\n('+LAWS[l].short+' › '+o.h+')');return true}
+  const k=e.target.closest('[data-link]');if(k){copy(k,location.href.split('#')[0]+'#'+k.dataset.link);return true}
+  return false}
+function copy(btn,txt){const done=t=>{const o=btn.textContent;btn.textContent=t;btn.classList.add('copied');setTimeout(()=>{btn.textContent=o;btn.classList.remove('copied')},1400)};
+  try{navigator.clipboard.writeText(txt).then(()=>done('คัดลอกแล้ว'),()=>done('คัดลอกไม่ได้'))}catch(_){done('คัดลอกไม่ได้')}}
+res.addEventListener('click',e=>{if(e.target.id==='lm'){LIMIT+=40;CUR.kind==='node'?showNode(CUR.h,true):run();return}
+  const sw=e.target.closest('[data-sw]');if(sw){const q=qEl.value;location.hash='law-'+sw.dataset.sw;setTimeout(()=>{setQ(q);run()},0);return}cardClicks(e)});
+pbody.addEventListener('click',e=>{const x=e.target.closest('.xref');if(x){e.preventDefault();closeP();location.hash=slug(x.dataset.l,x.dataset.n)}});
+$('savedres').addEventListener('click',cardClicks);
+
+/* ================= ทบทวน ================= */
+let QM='guess',QS={ok:0,n:0,st:0},QCUR=null;
+const qlaw=$('qlaw'),qch=$('qch');
+function qPool(){const l=qlaw.value,h=qch.value;return DATA[l].filter(o=>!o.tbl&&!isRep(o)&&o.t.length>80&&(!h||o.h.startsWith(h)))}
+function fillCh(){const l=qlaw.value;const cs=[...new Set(DATA[l].filter(o=>!o.tbl).map(o=>o.h.split(' › ')[0]))];
+  qch.innerHTML='<option value="">ทุกหมวด/ภาค</option>'+cs.map(h=>`<option value="${esc(h)}">${esc(h.length>46?h.slice(0,46)+'…':h)}</option>`).join('')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function nextQ(){
+  const l=qlaw.value,pool=qPool();if(pool.length<4){$('qbox').innerHTML='<div class="empty">หมวดนี้มีมาตราน้อยเกินไป ลองเลือกหมวดอื่น</div>';return}
+  const o=pool[Math.floor(Math.random()*pool.length)];QCUR={l,o};
+  if(QM==='guess'){
+    const near=pool.filter(x=>x!==o&&x.h===o.h),far=pool.filter(x=>x!==o&&x.h!==o.h);
+    const opts=shuffle([o,...shuffle(near).slice(0,3),...shuffle(far)].filter((x,i,a)=>a.indexOf(x)===i).slice(0,4));
+    const masked=o.t.replace(new RegExp('^มาตรา\\s+\\S+(?:\\s'+SUFRX+')?'),'มาตรา ⎵⎵⎵');
+    $('qbox').innerHTML=`<div class="qcard" data-l="${l}"><div class="q">${lb(l)} ตัวบทนี้คือมาตราใด? <span class="muted">(${esc(o.h.split(' › ').slice(-1)[0])})</span></div><div class="txt">${paras(masked).replace('มาตรา ⎵⎵⎵','มาตรา <span class="blank">?</span>')}</div>
+      <div class="choices">${opts.map(x=>`<button data-ans="${esc(x.n)}">มาตรา ${esc(x.n)}</button>`).join('')}</div>
+      <div class="qfoot"><span class="msg" id="qmsg"></span><span><button class="btn ghost" id="qskip">ข้ามข้อนี้</button></span></div></div>`;
+  }else{
+    $('qbox').innerHTML=`<div class="qcard" data-l="${l}"><div class="flip"><div class="q">${lb(l)} ${esc(o.h)}</div><div class="big">มาตรา ${esc(o.n)}</div><div class="muted">นึกเนื้อหาของมาตรานี้ แล้วกดพลิกดูตัวบท</div><button class="btn" id="qflip">พลิกดูตัวบท</button></div></div>`;
+  }
+  scoreUI();
+}
+function scoreUI(){$('sc1').textContent=QS.ok;$('sc2').textContent=QS.n;$('sc3').textContent=QS.st}
+$('qbox').addEventListener('click',e=>{
+  const a=e.target.closest('[data-ans]');
+  if(a&&!a.disabled){const ok=a.dataset.ans===QCUR.o.n;QS.n++;if(ok){QS.ok++;QS.st++}else QS.st=0;
+    document.querySelectorAll('.choices button').forEach(b=>{b.disabled=true;if(b.dataset.ans===QCUR.o.n)b.classList.add('ok');else if(b===a)b.classList.add('no')});
+    const t=$('qbox').querySelector('.blank');if(t)t.textContent=QCUR.o.n;
+    $('qmsg').innerHTML=(ok?'ถูกต้อง 🎯':'ยังไม่ใช่ — คำตอบคือมาตรา '+esc(QCUR.o.n))+` · <a href="#${slug(QCUR.l,QCUR.o.n)}">เปิดมาตรานี้</a>`;
+    $('qskip').textContent='ข้อต่อไป →';$('qskip').className='btn';scoreUI();return}
+  if(e.target.id==='qskip'){nextQ();return}
+  if(e.target.id==='qflip'){const {l,o}=QCUR;$('qbox').innerHTML=`<div class="qcard" data-l="${l}"><div class="q">${lb(l)} ${esc(o.h)}</div><div class="txt">${paras(o.t,null,l)}</div><div class="qfoot"><span class="msg">จำได้ไหม?</span><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn ghost" data-self="0">ยังจำไม่ได้</button><button class="btn" data-self="1">จำได้</button></span></div></div>`;return}
+  const sf=e.target.closest('[data-self]');if(sf){QS.n++;if(sf.dataset.self==='1'){QS.ok++;QS.st++}else QS.st=0;nextQ();return}
+  const x=e.target.closest('.xref');if(x){e.preventDefault();location.hash=slug(x.dataset.l,x.dataset.n)}
+});
+qlaw.addEventListener('change',()=>{fillCh();nextQ()});qch.addEventListener('change',nextQ);
+document.querySelectorAll('[data-view=quiz] .seg button').forEach(b=>b.addEventListener('click',()=>{QM=b.dataset.m;document.querySelectorAll('[data-view=quiz] .seg button').forEach(x=>x.setAttribute('aria-selected',x===b));nextQ()}));
+
+/* ================= หน้าแรก / บันทึก ================= */
+function homeUI(){
+  $('lawcards').innerHTML=LKEYS.map(l=>{const L=LAWS[l],D=DATA[l]||[];return `<a class="drawer" data-l="${l}" href="#law-${l}"><span class="ab">${esc(L.short)}</span><h3>${esc(L.name)}</h3><span class="m">${esc(L.amend)}</span><span class="row"><span><b>${D.filter(o=>!o.tbl).length}</b> มาตรา</span><span class="go">เปิดตัวบท →</span></span></a>`}).join('');
+  $('recent').innerHTML=RECENT.length?RECENT.map(([l,n])=>`<a class="rchip" href="#${slug(l,n)}" style="text-decoration:none">${lb(l)} ม.${esc(n)}</a>`).join(''):'<span class="muted">ยังไม่มี — มาตราที่เปิดดูจะแสดงที่นี่</span>';
+}
+$('hchips').insertAdjacentHTML('beforeend',['ม.14','ฟ้องแย้ง','90/12','ไต่สวนมูลฟ้อง','ปลดจากล้มละลาย','อุทธรณ์ ข้อเท็จจริง'].map(s=>`<button data-q="${s}">${s}</button>`).join(''));
+const gsearch=q=>{location.hash='law-all';setTimeout(()=>{setQ(q);LIMIT=40;run()},0)};
+$('hchips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)gsearch(b.dataset.q)});
+$('gform').addEventListener('submit',e=>{e.preventDefault();const q=$('gq').value.trim();if(q)gsearch(q)});
+function savedUI(){const items=[...SAVED].map(k=>k.split('|')).filter(([l,n])=>getSec(l,n));
+  $('savedres').innerHTML=items.length?items.map(([l,n])=>card(getSec(l,n),l,null,false)).join(''):'<div class="empty"><h2>ยังไม่มีมาตราที่บันทึก</h2><ul><li>กดปุ่ม ☆ ที่มุมขวาของมาตราใดก็ได้ในหน้าค้นตัวบท</li></ul></div>'}
+
+/* ================= เส้นทาง (hash) ================= */
+let lastView='';
+function view(v){document.querySelectorAll('.view').forEach(s=>s.hidden=s.dataset.view!==v);
+  document.querySelectorAll('.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v)||a.setAttribute('aria-current','page'));
+  document.querySelectorAll('.tabs a').forEach(a=>{if(a.dataset.v===v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(v!=='chart')closeP();hideTip();const changed=v!==lastView;lastView=v;return changed}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||'home';
+  if(h==='home'){view('home');homeUI();scrollTo(0,0);document.title='ตู้ตัวบท · กฎหมายวิธีพิจารณาและศาล';return}
+  if(h==='chart'||h==='chart-rehab'){const ch=view('chart');const nc=h==='chart-rehab'?'rehab':'bankruptcy';if(nc!==cur){cur=nc;zoom=null}sel=null;render();
+    if(pendingNode){const id=pendingNode;pendingNode=null;setTimeout(()=>focusNode(id),120)}else if(ch)scrollTo(0,0);document.title='แผนผัง'+(cur==='rehab'?'คดีฟื้นฟูกิจการ':'คดีล้มละลาย');return}
+  if(h==='quiz'){view('quiz');if(!qch.options.length){fillCh()}nextQ();scrollTo(0,0);document.title='โหมดทบทวน';return}
+  if(h==='saved'){view('saved');savedUI();scrollTo(0,0);document.title='มาตราที่บันทึก';return}
+  let m=h.match(/^law-(ba|cpc|crpc|cou|dist|juv|all)$/);
+  if(m){const ch=view('law');if(CL!==m[1]||ch)setLaw(m[1]);setQ('');lawHome();if(ch)scrollTo(0,0);document.title='ค้นตัวบท '+(m[1]==='all'?'ทุกฉบับ':LAWS[m[1]].short);return}
+  m=h.match(/^(ba|cpc|crpc|cou|dist|juv)-(.+)$/);
+  if(m){const l=m[1],n=Object.keys(POS[l]).find(k=>slug(l,k)===h);view('law');if(CL!==l)setLaw(l);else if(!toc.children.length)buildToc();
+    if(n){openSec(l,n);document.title=LAWS[l].short+' มาตรา '+n;const top=document.querySelector('[data-view=law] .main').offsetTop-70;if(scrollY>top+40||scrollY<top-400)scrollTo({top,behavior:'smooth'})}else lawHome();return}
+  view('home');homeUI();
+}
+addEventListener('hashchange',route);
+addEventListener('keydown',e=>{
+  if(e.key==='Escape'){closeP();hideTip()}
+  const typing=/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName);
+  if(e.key==='/'&&!typing){e.preventDefault();if(lastView==='law')qEl.focus();else{location.hash='home';setTimeout(()=>$('gq').focus(),0)}}
+  if(!typing&&lastView==='law'&&CUR.kind==='one'){if(e.key==='ArrowLeft'&&CUR.prev)location.hash=slug(CUR.l,CUR.prev);if(e.key==='ArrowRight'&&CUR.next)location.hash=slug(CUR.l,CUR.next)}
+});
+
+/* ================= เลขอารบิกทั้งหน้า ================= */
+const arab=root=>{const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentNode&&n.parentNode.nodeName;return(p==='SCRIPT'||p==='STYLE')?NodeFilter.FILTER_REJECT:(/[๐-๙]/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP)}});const l=[];while(w.nextNode())l.push(w.currentNode);l.forEach(n=>n.nodeValue=toA(n.nodeValue))};
+new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData'){if(/[๐-๙]/.test(m.target.nodeValue))m.target.nodeValue=toA(m.target.nodeValue)}else m.addedNodes.forEach(n=>{if(n.nodeType===3){if(/[๐-๙]/.test(n.nodeValue))n.nodeValue=toA(n.nodeValue)}else if(n.nodeType===1&&n.nodeName!=='SCRIPT'&&n.nodeName!=='STYLE')arab(n)})}}).observe(document.body,{childList:true,subtree:true,characterData:true});
+arab(document.body);
+
+/* ================= เริ่ม ================= */
+const firstH=location.hash.slice(1);
+if(!firstH||/^(home|chart|chart-rehab)$/.test(firstH))route();
+ready.then(()=>{homeUI();route()}).catch(()=>{document.querySelectorAll('#meta').forEach(m=>m.textContent='โหลดตัวบทไม่สำเร็จ ลองรีเฟรชหน้า')});
+
+}
+</script>
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));</script>
+</body>
+</html>
